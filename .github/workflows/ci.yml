@@ -20,8 +20,9 @@ jobs:
       - run: npm run validate
       - run: npm test
       - run: npm run build
-      - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e
+        env:
+          PW_CHANNEL: chrome # auf GitHub-Runnern vorinstalliert, kein Download nötig
 
   rust:
     name: Rust (clippy)

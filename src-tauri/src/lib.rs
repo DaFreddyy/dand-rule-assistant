@@ -14,13 +14,14 @@ mod hotkey {
         app.handle().plugin(
             tauri_plugin_global_shortcut::Builder::new()
                 .with_handler(move |app, shortcut, event| {
-                    if shortcut == &kuerzel && event.state() == ShortcutState::Pressed {
-                        if let Some(fenster) = app.get_webview_window("main") {
-                            let _ = fenster.unminimize();
-                            let _ = fenster.show();
-                            let _ = fenster.set_focus();
-                            let _ = fenster.emit("fokus-suche", ());
-                        }
+                    if shortcut == &kuerzel
+                        && event.state() == ShortcutState::Pressed
+                        && let Some(fenster) = app.get_webview_window("main")
+                    {
+                        let _ = fenster.unminimize();
+                        let _ = fenster.show();
+                        let _ = fenster.set_focus();
+                        let _ = fenster.emit("fokus-suche", ());
                     }
                 })
                 .build(),
