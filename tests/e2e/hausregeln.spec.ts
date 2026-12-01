@@ -1,10 +1,11 @@
 import { expect, test, type Page } from "@playwright/test";
+import { bereit } from "./hilfen";
 
 test.beforeEach(async ({ page }) => {
   await page.goto("/");
   await page.evaluate(() => localStorage.clear());
   await page.reload();
-  await expect(page.locator(".suche")).toBeVisible();
+  await bereit(page);
 });
 
 async function legePatzerAn(page: Page) {
@@ -37,6 +38,7 @@ test("anlegen, finden, Bezug sehen, übersteht Neuladen", async ({ page }) => {
   await expect(page.locator(".banner")).toContainText("Patzer");
 
   await page.reload();
+  await bereit(page);
   await page.keyboard.type("patz");
   await expect(page.locator("#karte-titel")).toHaveText("Patzer");
   await page.getByRole("button", { name: /^Hausregeln/ }).click();
@@ -111,6 +113,7 @@ test("kaputte Einträge in der Datei: Warnung statt Absturz", async ({
     ),
   );
   await page.reload();
+  await bereit(page);
   await expect(page.locator(".fuss .warnung")).toContainText("1 ungültige");
   await page.keyboard.type("gute regel");
   await expect(page.locator("#karte-titel")).toHaveText("Gute Regel");

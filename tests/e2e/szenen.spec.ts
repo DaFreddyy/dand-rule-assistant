@@ -1,10 +1,11 @@
 import { expect, test } from "@playwright/test";
+import { bereit } from "./hilfen";
 
 test.beforeEach(async ({ page }) => {
   await page.goto("/");
   await page.evaluate(() => localStorage.clear());
   await page.reload();
-  await expect(page.locator(".suche")).toBeVisible();
+  await bereit(page);
 });
 
 const pins = (page: import("@playwright/test").Page) =>
@@ -27,6 +28,7 @@ test("Strg+P heftet an, Alt+1 öffnet, Pins überstehen Neuladen", async ({
 
   await page.waitForTimeout(400); // Speichern ist um 300 ms verzögert
   await page.reload();
+  await bereit(page);
   await expect(pins(page)).toHaveCount(2);
   await expect(pins(page).nth(1)).toContainText("Deckung");
 });

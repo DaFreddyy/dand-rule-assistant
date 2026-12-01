@@ -1,8 +1,9 @@
 import { expect, test } from "@playwright/test";
+import { bereit } from "./hilfen";
 
 test.beforeEach(async ({ page }) => {
   await page.goto("/");
-  await expect(page.locator(".suche")).toBeVisible();
+  await bereit(page);
 });
 
 test("tippen → Karte erscheint in unter 1 Sekunde", async ({ page }) => {
