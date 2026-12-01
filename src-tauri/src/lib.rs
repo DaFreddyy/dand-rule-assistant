@@ -35,6 +35,16 @@ fn datenordner_pfad(app: AppHandle) -> Result<String, String> {
     Ok(datenordner(&app)?.to_string_lossy().into_owned())
 }
 
+#[tauri::command]
+fn oeffne_datenordner(app: AppHandle) -> Result<(), String> {
+    use tauri_plugin_opener::OpenerExt;
+    let ordner = datenordner(&app)?;
+    std::fs::create_dir_all(&ordner).map_err(|e| e.to_string())?;
+    app.opener()
+        .open_path(ordner.to_string_lossy(), None::<&str>)
+        .map_err(|e| e.to_string())
+}
+
 #[cfg(desktop)]
 mod hotkey {
     use tauri::{App, Emitter, Manager};
@@ -75,7 +85,8 @@ pub fn run() {
         .invoke_handler(tauri::generate_handler![
             lies_nutzerdatei,
             schreibe_nutzerdatei,
-            datenordner_pfad
+            datenordner_pfad,
+            oeffne_datenordner
         ])
         .setup(|_app| {
             #[cfg(desktop)]

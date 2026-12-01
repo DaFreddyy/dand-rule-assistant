@@ -16,6 +16,17 @@
     type Szene,
   } from "$lib/szenen";
   import { ladeJson, speichereJson } from "$lib/speicher";
+  import HausregelEditor from "$lib/components/HausregelEditor.svelte";
+  import {
+    ausFormular,
+    einfuegen,
+    ladeHausregeln,
+    leereDatei,
+    neueId,
+    type Formular,
+  } from "$lib/hausregeln";
+  import type { Hausregeln } from "$lib/daten";
+  import { oeffneDatenordner } from "$lib/tauri";
   import { lies, speichere } from "$lib/einstellungen";
   import {
     istTauri,
@@ -23,7 +34,13 @@
     aufGlobalenHotkey,
   } from "$lib/tauri";
 
-  const werke = ladeRegelwerke();
+  let hausregeln = $state<Hausregeln>({ de: [], en: [] });
+  const werke = $derived(ladeRegelwerke(hausregeln));
+  let hausFehler = $state<
+    { sprache: Sprache; id: string; meldungen: string[] }[]
+  >([]);
+  let fehlerOffen = $state(false);
+  let editor = $state<{ regel?: Regel; zuSrd?: string } | null>(null);
   const FILTER: Exclude<Filter, null>[] = [
     "zustand",
     "aktion",
@@ -94,13 +111,17 @@
   let letzteAnfrage = "";
   $effect(() => {
     const anfrage = `${filter}|${suche}`;
-    if (anfrage !== letzteAnfrage) {
-      letzteAnfrage = anfrage;
-      if (treffer.length) {
-        ausgewaehlt = treffer[0].id;
-        volltextOffen = false;
-        liste?.scrollTo({ top: 0 });
-      }
+    const neueAnfrage = anfrage !== letzteAnfrage;
+    letzteAnfrage = anfrage;
+    if (!aktiv || !treffer.length) return;
+    // Neue Eingabe → bester Treffer. Gleiche Eingabe, aber Trefferliste hat sich geändert
+    // (z. B. Hausregeln nachgeladen) und die Auswahl ist nicht mehr drin → ebenfalls bester Treffer.
+    const auswahlWeg =
+      !ausgewaehlt || !treffer.some((tr) => tr.id === ausgewaehlt);
+    if (neueAnfrage || auswahlWeg) {
+      ausgewaehlt = treffer[0].id;
+      volltextOffen = false;
+      if (neueAnfrage) liste?.scrollTo({ top: 0 });
     }
   });
 
@@ -124,7 +145,25 @@
     speicherTimer = setTimeout(() => speichereJson("szenen.json", datei), 300);
   });
 
+  async function ladeAlleHausregeln() {
+    const [de, en] = await Promise.all([
+      ladeJson("custom_rules.de.json"),
+      ladeJson("custom_rules.en.json"),
+    ]);
+    const erg = { de: ladeHausregeln(de), en: ladeHausregeln(en) };
+    hausregeln = { de: erg.de.eintraege, en: erg.en.eintraege };
+    hausFehler = (["de", "en"] as Sprache[]).flatMap((sp) =>
+      erg[sp].fehler.map((f) => ({ sprache: sp, ...f })),
+    );
+  }
+
   onMount(() => {
+    // Hausregeln laden – und erneut, wenn man ins Fenster zurückkehrt (z. B. nach Bearbeiten im Editor)
+    ladeAlleHausregeln();
+    const beiFokus = () => {
+      if (!editor) ladeAlleHausregeln();
+    };
+    window.addEventListener("focus", beiFokus);
     ladeJson("szenen.json").then((roh) => {
       const datei = bereinige(roh, istGueltig);
       pins = datei.aktiv;
@@ -132,12 +171,16 @@
       szenenGeladen = true;
     });
     suchfeld.focus();
-    if (!istTauri()) return;
+    if (!istTauri()) return () => window.removeEventListener("focus", beiFokus);
     import("@tauri-apps/api/app").then(
       async ({ getVersion }) => (version = await getVersion()),
     );
     if (vordergrund) setzeImmerImVordergrund(true);
-    return aufGlobalenHotkey(fokussiereSuche);
+    const abmelden = aufGlobalenHotkey(fokussiereSuche);
+    return () => {
+      abmelden();
+      window.removeEventListener("focus", beiFokus);
+    };
   });
 
   function fokussiereSuche() {
@@ -243,12 +286,64 @@
     });
   }
 
+  // ---------------------------------------------------------------- Hausregeln
+
+  function oeffneEditor() {
+    if (regel?.quelle.typ === "custom") editor = { regel };
+    else if (regel) editor = { zuSrd: regel.id };
+    else editor = {};
+  }
+
+  async function speichereHausregel(f: Formular) {
+    const bestehend = editor?.regel;
+    const vergeben = (id: string) =>
+      werke.de.regeln.has(id) || werke.en.regeln.has(id);
+    const id = bestehend?.id ?? neueId(f.titel, f.kategorie, vergeben);
+    const neu = ausFormular(f, id);
+    const liste = einfuegen(hausregeln[sprache], neu);
+    hausregeln = { ...hausregeln, [sprache]: liste };
+    await speichereJson(`custom_rules.${sprache}.json`, {
+      ...leereDatei(sprache),
+      eintraege: liste,
+    });
+    editor = null;
+    await oeffne(id);
+    zeigeMeldung(t(sprache, "haus.gespeichert").replace("{titel}", neu.titel));
+  }
+
+  async function loescheHausregel(id: string) {
+    const vorher = $state.snapshot(hausregeln) as Hausregeln;
+    const titel = werk.regeln.get(id)?.titel ?? id;
+    const ohne = {
+      de: hausregeln.de.filter((r) => r.id !== id),
+      en: hausregeln.en.filter((r) => r.id !== id),
+    };
+    const schreibe = async (h: Hausregeln) => {
+      hausregeln = h;
+      for (const sp of ["de", "en"] as Sprache[]) {
+        await speichereJson(`custom_rules.${sp}.json`, {
+          ...leereDatei(sp),
+          eintraege: h[sp],
+        });
+      }
+    };
+    editor = null;
+    ausgewaehlt = null;
+    pins = pins.filter((p) => p !== id);
+    await schreibe(ohne);
+    suchfeld.focus();
+    zeigeMeldung(t(sprache, "haus.geloescht").replace("{titel}", titel), () => {
+      schreibe(vorher);
+    });
+  }
+
   function setzeFilter(f: Filter) {
     filter = filter === f ? null : f;
     suchfeld.focus();
   }
 
   function tasten(e: KeyboardEvent) {
+    if (editor) return; // der Editor behandelt seine Tasten selbst
     const strg = e.ctrlKey || e.metaKey;
     const taste = e.key.toLowerCase();
     const imSuchfeld = document.activeElement === suchfeld;
@@ -257,6 +352,11 @@
       document.activeElement instanceof HTMLElement &&
       document.activeElement.matches("input, textarea");
 
+    if (fehlerOffen && e.key === "Escape") {
+      e.preventDefault();
+      fehlerOffen = false;
+      return;
+    }
     if (hilfeOffen && (e.key === "Escape" || e.key === "?")) {
       e.preventDefault();
       hilfeOffen = false;
@@ -283,6 +383,18 @@
       }
     }
     if (inAnderemFeld) return; // z. B. Szenenname tippen – nichts abfangen
+    if (strg && taste === "n") {
+      e.preventDefault();
+      szenenOffen = false;
+      editor = {};
+      return;
+    }
+    if (strg && taste === "e") {
+      e.preventDefault();
+      szenenOffen = false;
+      oeffneEditor();
+      return;
+    }
     if (strg && taste === "p") {
       e.preventDefault(); // verhindert auch den Druckdialog
       if (regel) umschaltenPin(regel.id);
@@ -515,7 +627,24 @@
     </section>
 
     <section class="detail" aria-live="polite">
-      {#if regel}
+      {#if editor}
+        {#key editor}
+          <HausregelEditor
+            {sprache}
+            {werk}
+            regel={editor.regel}
+            zuSrd={editor.zuSrd}
+            speichere={speichereHausregel}
+            loesche={editor.regel
+              ? () => loescheHausregel(editor!.regel!.id)
+              : undefined}
+            abbrechen={() => {
+              editor = null;
+              suchfeld.focus();
+            }}
+          />
+        {/key}
+      {:else if regel}
         <RegelKarte
           {regel}
           {sprache}
@@ -527,6 +656,11 @@
           umschaltenVolltext={() => (volltextOffen = !volltextOffen)}
           angeheftet={pins.includes(regel.id)}
           umschaltenPin={() => umschaltenPin(regel!.id)}
+          hausregeln={werk.hausregelnZu.get(regel.id) ?? []}
+          bezug={regel.ueberschreibt
+            ? werk.regeln.get(regel.ueberschreibt)
+            : undefined}
+          bearbeiten={oeffneEditor}
         />
       {/if}
     </section>
@@ -536,6 +670,19 @@
     <span>
       v{version} · {werk.regeln.size}
       {sprache === "de" ? "Regeln" : "rules"} · <kbd>?</kbd>
+      {#if hausFehler.length}
+        · <button class="fusslink warnung" onclick={() => (fehlerOffen = true)}>
+          ⚠ {t(sprache, "haus.ungueltig").replace(
+            "{n}",
+            String(hausFehler.length),
+          )}
+        </button>
+      {/if}
+      {#if istTauri()}
+        · <button class="fusslink" onclick={oeffneDatenordner}>
+          {t(sprache, "haus.ordner")}
+        </button>
+      {/if}
     </span>
     <span>{t(sprache, "lizenz")}</span>
   </footer>
@@ -564,6 +711,25 @@
           {t(sprache, "meldung.rueckgaengig")} <kbd>Strg+Z</kbd>
         </button>
       {/if}
+    </div>
+  {/if}
+
+  {#if fehlerOffen}
+    <div
+      class="hilfe"
+      role="dialog"
+      aria-label={t(sprache, "haus.ungueltig_titel")}
+    >
+      <h2>{t(sprache, "haus.ungueltig_titel")}</h2>
+      {#each hausFehler as f (f.sprache + f.id)}
+        <p><strong>custom_rules.{f.sprache}.json · {f.id}</strong></p>
+        <ul>
+          {#each f.meldungen as m (m)}<li>{m}</li>{/each}
+        </ul>
+      {/each}
+      <button onclick={() => (fehlerOffen = false)}>
+        {t(sprache, "hilfe.schliessen")}
+      </button>
     </div>
   {/if}
 
@@ -597,6 +763,10 @@
         <dd>{t(sprache, "taste.pin_oeffnen")}</dd>
         <dt><kbd>Alt</kbd>+<kbd>S</kbd> → <kbd>1–9</kbd></dt>
         <dd>{t(sprache, "taste.szene")}</dd>
+        <dt><kbd>Strg</kbd>+<kbd>N</kbd></dt>
+        <dd>{t(sprache, "taste.neu")}</dd>
+        <dt><kbd>Strg</kbd>+<kbd>E</kbd></dt>
+        <dd>{t(sprache, "taste.bearbeiten")}</dd>
         <dt>z: verg</dt>
         <dd>{t(sprache, "taste.praefix")}</dd>
       </dl>
@@ -830,6 +1000,18 @@
     font-size: 0.75rem;
     color: var(--text-leise);
     border-top: 1px solid var(--rahmen);
+  }
+  .fusslink {
+    font: inherit;
+    color: var(--text-leise);
+    background: none;
+    border: none;
+    padding: 0;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+  .warnung {
+    color: var(--k-zustand);
   }
   .meldung {
     position: fixed;

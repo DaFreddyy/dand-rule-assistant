@@ -44,6 +44,8 @@ export interface Regel {
   daten?: Record<string, unknown>;
   quelle: Quelle;
   geaendert?: string;
+  /** nur zur Laufzeit: Hausregel liegt nur in dieser anderen Sprache vor */
+  fallbackSprache?: Sprache;
 }
 
 export interface RegelDatei {

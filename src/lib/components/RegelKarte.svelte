@@ -16,6 +16,11 @@
     umschaltenVolltext: () => void;
     angeheftet: boolean;
     umschaltenPin: () => void;
+    /** Hausregeln, die diese (SRD-)Regel ergänzen/ersetzen */
+    hausregeln: Regel[];
+    /** bei Hausregeln: die SRD-Regel, auf die sie sich bezieht */
+    bezug?: Regel;
+    bearbeiten: () => void;
   }
 
   let {
@@ -29,7 +34,12 @@
     umschaltenVolltext,
     angeheftet,
     umschaltenPin,
+    hausregeln,
+    bezug,
+    bearbeiten,
   }: Props = $props();
+  let originalOffen = $state(false);
+  const istHaus = $derived(regel.quelle.typ === "custom");
 
   const html = $derived(
     regel.details
@@ -64,6 +74,15 @@
   <header>
     <h1 id="karte-titel">{regel.titel}</h1>
     <span class="kategorie kat-{regel.kategorie}">{kategorieText}</span>
+    <button class="aktion" title="Strg+E" onclick={bearbeiten}>
+      {istHaus
+        ? t(
+            sprache,
+            regel.fallbackSprache ? "karte.uebersetzen" : "karte.bearbeiten",
+          )
+        : t(sprache, "karte.hausregel_dazu")}
+      <kbd>Strg+E</kbd>
+    </button>
     <button
       class="pin"
       aria-pressed={angeheftet}
@@ -73,10 +92,56 @@
       {angeheftet ? t(sprache, "pins.angeheftet") : t(sprache, "pins.anheften")}
       <kbd>Strg+P</kbd>
     </button>
-    {#if regel.quelle.typ === "custom"}<span class="badge">
-        {t(sprache, "karte.hausregel")}
+    {#if istHaus}<span class="badge">{t(sprache, "karte.hausregel")}</span>{/if}
+    {#if regel.fallbackSprache}<span class="badge leise">
+        {t(sprache, "karte.nur").replace(
+          "{sprache}",
+          regel.fallbackSprache.toUpperCase(),
+        )}
       </span>{/if}
   </header>
+
+  {#each hausregeln as h (h.id)}
+    <button
+      class="banner"
+      class:ersetzt={h.ueberschreibModus === "ersetzt"}
+      onclick={() => oeffne(h.id)}
+    >
+      ⚑ {t(
+        sprache,
+        h.ueberschreibModus === "ersetzt"
+          ? "karte.ersetzt_durch"
+          : "karte.ergaenzt_durch",
+      )}
+      <strong>{h.titel}</strong>
+    </button>
+  {/each}
+  {#if bezug}
+    <div class="bezug">
+      {t(
+        sprache,
+        regel.ueberschreibModus === "ersetzt"
+          ? "karte.ersetzt"
+          : "karte.ergaenzt",
+      )}
+      <button class="verweis" onclick={() => oeffne(bezug.id)}>
+        {bezug.titel}
+      </button>
+      <button
+        class="klein"
+        aria-expanded={originalOffen}
+        onclick={() => (originalOffen = !originalOffen)}
+      >
+        {originalOffen ? "▾" : "▸"}
+        {t(sprache, "karte.original")}
+      </button>
+      {#if originalOffen}
+        <ul>
+          {#each bezug.kurzfassung as p, i (i)}<li>{p}</li>{/each}
+        </ul>
+      {/if}
+    </div>
+  {/if}
 
   <ul class="kurzfassung">
     {#each regel.kurzfassung as punkt, i (i)}
@@ -186,8 +251,57 @@
   .badge {
     color: var(--akzent);
   }
-  .pin {
+  .leise {
+    color: var(--text-leise);
+  }
+  .aktion {
     margin-left: auto;
+    font: inherit;
+    font-size: 0.85rem;
+    padding: 0.1rem 0.6rem;
+    color: var(--text-leise);
+    background: none;
+    border: 1px solid var(--rahmen);
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  .banner {
+    display: block;
+    width: 100%;
+    margin-top: 0.75rem;
+    padding: 0.4rem 0.75rem;
+    font: inherit;
+    text-align: left;
+    color: var(--text);
+    background: var(--hg-auswahl);
+    border: 1px solid var(--akzent);
+    border-left-width: 4px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  .banner.ersetzt {
+    border-color: var(--k-zustand);
+  }
+  .bezug {
+    margin-top: 0.75rem;
+    padding: 0.4rem 0.75rem;
+    color: var(--text-leise);
+    background: var(--hg-flaeche);
+    border-radius: 6px;
+  }
+  .bezug ul {
+    margin: 0.3rem 0 0;
+    color: var(--text);
+  }
+  .klein {
+    font: inherit;
+    font-size: 0.85rem;
+    color: var(--text-leise);
+    background: none;
+    border: none;
+    cursor: pointer;
+  }
+  .pin {
     font: inherit;
     font-size: 0.85rem;
     padding: 0.1rem 0.6rem;

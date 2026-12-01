@@ -53,7 +53,7 @@ Jede Phase endet mit etwas, das **am echten Spieltisch testbar** ist. Ab Phase 3
 
 **DoD:** Eine Szene ist mit 2 Tastendrücken geladen und übersteht einen Neustart.
 
-## Phase 5 – Hausregeln (2 Tage)
+## Phase 5 – Hausregeln (2 Tage) ✅ v0.3.0
 
 - Rust: Nutzerordner ermitteln (portabel vs. `%APPDATA%`), CRUD-Commands, Schema-Validierung, atomares Schreiben, Backups, File-Watcher
 - UI: Formular in der Seitenleiste, Badge „Hausregel“, Overlay-Logik `ueberschreibt`, Fallback-Badge „nur DE/EN“

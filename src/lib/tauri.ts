@@ -25,3 +25,10 @@ export function aufGlobalenHotkey(rueckruf: () => void): () => void {
     abmelden?.();
   };
 }
+
+/** Öffnet den Nutzerordner (Hausregeln, Szenen, Backups) im Explorer. */
+export async function oeffneDatenordner(): Promise<void> {
+  if (!istTauri()) return;
+  const { invoke } = await import("@tauri-apps/api/core");
+  await invoke("oeffne_datenordner");
+}

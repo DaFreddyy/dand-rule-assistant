@@ -235,7 +235,7 @@ Zauber, Ausrüstung und Waffenmeisterschaften haben strukturierte Felder unter `
   ```
 - Hausregeln werden **in der Sprache angelegt, in der man gerade arbeitet**. Die Übersetzung ist optional: Eine Hausregel mit derselben ID in der anderen Datei ist die zweite Fassung. Fehlt sie, erscheint die vorhandene Fassung mit Badge.
 - Formular in der Seitenleiste (`Strg+N`) mit den Feldern Titel, Kategorie, Tags, Kurzfassung, Details (Markdown) und optional „ergänzt/ersetzt SRD-Regel“ mit Auto-Suggest.
-- Das Rust-Backend validiert gegen das Schema, schreibt atomar (temp + rename), hält 20 Backups und beobachtet die Dateien. Wer sie direkt im Editor bearbeitet, sieht die Änderungen sofort. Ungültige Einträge erscheinen als Warnung und blockieren nicht.
+- Das Rust-Backend prüft gültiges JSON, schreibt atomar (temp + rename) und hält 20 Backups je Hausregel-Datei (`backup\`). Wer die Dateien direkt im Editor bearbeitet: Die App lädt sie neu, sobald man ins Fenster zurückkehrt. Ungültige Einträge erscheinen als Warnung in der Fußzeile (mit Details) und werden übersprungen, statt die App zu blockieren.
 - Updates der App (neue .exe) ersetzen nur die eingebetteten SRD-Daten. **Hausregeln werden nie angefasst.**
 
 ---

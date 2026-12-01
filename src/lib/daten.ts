@@ -18,30 +18,66 @@ export interface Regelwerk {
   sprache: Sprache;
   regeln: Map<string, Regel>;
   suche: RegelSuche;
+  /** SRD-ID → Hausregeln, die sie ergänzen oder ersetzen */
+  hausregelnZu: Map<string, Regel[]>;
 }
 
-function regelnDerSprache(sprache: Sprache): Regel[] {
+export type Hausregeln = Record<Sprache, Regel[]>;
+const KEINE: Hausregeln = { de: [], en: [] };
+
+function srdDerSprache(sprache: Sprache): Regel[] {
   return Object.values(dateien)
     .filter((d) => d.sprache === sprache)
     .flatMap((d) => d.eintraege);
 }
 
-/** Baut die Regelwerke beider Sprachen inkl. sprachübergreifender Titel. */
-export function ladeRegelwerke(): Record<Sprache, Regelwerk> {
-  const roh = { de: regelnDerSprache("de"), en: regelnDerSprache("en") };
-  const titel = (liste: Regel[]) => new Map(liste.map((r) => [r.id, r.titel]));
-  const titelDe = titel(roh.de);
-  const titelEn = titel(roh.en);
+/** Hausregeln einer Sprache + die nur in der anderen Sprache vorhandenen (als Fallback markiert). */
+function hausregelnFuer(sprache: Sprache, haus: Hausregeln): Regel[] {
+  const andere: Sprache = sprache === "de" ? "en" : "de";
+  const eigene = new Set(haus[sprache].map((r) => r.id));
+  return [
+    ...haus[sprache],
+    ...haus[andere]
+      .filter((r) => !eigene.has(r.id))
+      .map((r) => ({ ...r, fallbackSprache: andere })),
+  ];
+}
+
+/** Baut die Regelwerke beider Sprachen inkl. Hausregeln und sprachübergreifender Titel. */
+export function ladeRegelwerke(
+  haus: Hausregeln = KEINE,
+): Record<Sprache, Regelwerk> {
+  const liste = {
+    de: [...srdDerSprache("de"), ...hausregelnFuer("de", haus)],
+    en: [...srdDerSprache("en"), ...hausregelnFuer("en", haus)],
+  };
+  const titel = (l: Regel[]) =>
+    new Map(l.filter((r) => !r.fallbackSprache).map((r) => [r.id, r.titel]));
+  const titelDe = titel(liste.de);
+  const titelEn = titel(liste.en);
+
+  const werk = (
+    sprache: Sprache,
+    regeln: Regel[],
+    fremd: Map<string, string>,
+  ): Regelwerk => {
+    const hausregelnZu = new Map<string, Regel[]>();
+    for (const r of regeln) {
+      if (r.ueberschreibt)
+        hausregelnZu.set(r.ueberschreibt, [
+          ...(hausregelnZu.get(r.ueberschreibt) ?? []),
+          r,
+        ]);
+    }
+    return {
+      sprache,
+      regeln: new Map(regeln.map((r) => [r.id, r])),
+      suche: new RegelSuche(sprache, regeln, fremd, SYNONYME[sprache]),
+      hausregelnZu,
+    };
+  };
   return {
-    de: {
-      sprache: "de",
-      regeln: new Map(roh.de.map((r) => [r.id, r])),
-      suche: new RegelSuche("de", roh.de, titelEn, SYNONYME.de),
-    },
-    en: {
-      sprache: "en",
-      regeln: new Map(roh.en.map((r) => [r.id, r])),
-      suche: new RegelSuche("en", roh.en, titelDe, SYNONYME.en),
-    },
+    de: werk("de", liste.de, titelEn),
+    en: werk("en", liste.en, titelDe),
   };
 }

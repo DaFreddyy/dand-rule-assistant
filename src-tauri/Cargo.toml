@@ -1,6 +1,6 @@
 [package]
 name = "dand-rule-assistant"
-version = "0.2.0"
+version = "0.3.0"
 description = "D&D Regel-Assistent"
 authors = ["DaFreddyy"]
 edition = "2024"
