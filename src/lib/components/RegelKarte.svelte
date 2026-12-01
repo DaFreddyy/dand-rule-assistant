@@ -14,6 +14,8 @@
     titelVon: (id: string) => string | undefined;
     oeffne: (id: string) => void;
     umschaltenVolltext: () => void;
+    angeheftet: boolean;
+    umschaltenPin: () => void;
   }
 
   let {
@@ -25,6 +27,8 @@
     titelVon,
     oeffne,
     umschaltenVolltext,
+    angeheftet,
+    umschaltenPin,
   }: Props = $props();
 
   const html = $derived(
@@ -60,6 +64,15 @@
   <header>
     <h1 id="karte-titel">{regel.titel}</h1>
     <span class="kategorie kat-{regel.kategorie}">{kategorieText}</span>
+    <button
+      class="pin"
+      aria-pressed={angeheftet}
+      title={`${t(sprache, angeheftet ? "pins.loesen" : "pins.anheften")} (Strg+P)`}
+      onclick={umschaltenPin}
+    >
+      {angeheftet ? t(sprache, "pins.angeheftet") : t(sprache, "pins.anheften")}
+      <kbd>Strg+P</kbd>
+    </button>
     {#if regel.quelle.typ === "custom"}<span class="badge">
         {t(sprache, "karte.hausregel")}
       </span>{/if}
@@ -172,6 +185,22 @@
   }
   .badge {
     color: var(--akzent);
+  }
+  .pin {
+    margin-left: auto;
+    font: inherit;
+    font-size: 0.85rem;
+    padding: 0.1rem 0.6rem;
+    color: var(--text-leise);
+    background: none;
+    border: 1px solid var(--rahmen);
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  .pin[aria-pressed="true"] {
+    color: var(--hg);
+    background: var(--akzent);
+    border-color: var(--akzent);
   }
   .kurzfassung {
     margin: 0.75rem 0 0;

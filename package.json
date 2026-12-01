@@ -1,6 +1,6 @@
 {
   "name": "dand-rule-assistant",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Blitzschnelle D&D-Regel-Nachschlage-App (SRD 5.2.1 DE/EN) als Windows-.exe",
   "type": "module",
   "scripts": {

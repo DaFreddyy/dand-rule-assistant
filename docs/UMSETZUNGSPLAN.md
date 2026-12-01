@@ -4,7 +4,7 @@ Jede Phase endet mit etwas, das **am echten Spieltisch testbar** ist. Ab Phase 3
 
 ---
 
-## Phase 0 – Fundament (1 Tag)
+## Phase 0 – Fundament (1 Tag) ✅
 
 - Tauri-2-Projekt mit Svelte 5 + TS (`npm create tauri-app`), npm-Workspaces nicht nötig
 - Prettier, svelte-check, Vitest, `cargo clippy`
@@ -15,7 +15,7 @@ Jede Phase endet mit etwas, das **am echten Spieltisch testbar** ist. Ab Phase 3
 
 **DoD:** Tag `v0.0.1` erzeugt eine .exe, die unter Windows ein leeres Fenster öffnet.
 
-## Phase 1 – Schema & Startdaten DE + EN (1–2 Tage)
+## Phase 1 – Schema & Startdaten DE + EN (1–2 Tage) ✅
 
 - Schema 1.1 finalisieren (Entwurf liegt vor), TS-Typen generieren, Rust-Structs mit `serde`
 - `tools/validate.ts`: Schema, eindeutige IDs, auflösbare Verweise, **Paritätsbericht** (welche IDs fehlen in DE bzw. EN)
@@ -24,7 +24,7 @@ Jede Phase endet mit etwas, das **am echten Spieltisch testbar** ist. Ab Phase 3
 
 **DoD:** `npm run validate` grün, 100 % Parität für die 30 Kern-Einträge.
 
-## Phase 2 – Suchkern (1 Tag)
+## Phase 2 – Suchkern (1 Tag) ✅
 
 - MiniSearch-Konfiguration je Sprache (Normalisierung, Präfix, Fuzzy, N-Gramme, `fremdtitel`)
 - `tools/build-index.ts`: vorberechnete Indizes `index.de.json` / `index.en.json`
@@ -35,7 +35,7 @@ Jede Phase endet mit etwas, das **am echten Spieltisch testbar** ist. Ab Phase 3
 
 **DoD:** Alle Suchfälle grün.
 
-## Phase 3 – Spieltisch-UI als .exe = **MVP** (2–3 Tage)
+## Phase 3 – Spieltisch-UI als .exe = **MVP** (2–3 Tage) ✅ v0.1.0
 
 - Suchleiste mit Autofokus, Trefferliste, Detailkarte, Tastatursteuerung
 - Sprachumschalter `DE | EN` + `Strg+L` (Karte bleibt offen), UI-Texte i18n
@@ -45,7 +45,7 @@ Jede Phase endet mit etwas, das **am echten Spieltisch testbar** ist. Ab Phase 3
 
 **DoD:** Release `v0.1.0` (.exe) in einer echten Session benutzt. Findings kommen als GitHub-Issues ins Repo.
 
-## Phase 4 – Aktive Szene / Pins (1 Tag)
+## Phase 4 – Aktive Szene / Pins (1 Tag) ✅ v0.2.0
 
 - Pin-Leiste, Shortcuts, Verdrängung mit „Rückgängig“
 - Szenen-Presets, gespeichert vom Rust-Backend in `szenen.json` im Nutzerordner

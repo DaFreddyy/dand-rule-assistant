@@ -5,6 +5,17 @@
   import type { Filter, Treffer } from "$lib/search/suche";
   import type { Kategorie, Regel, Sprache } from "$lib/types";
   import RegelKarte from "$lib/components/RegelKarte.svelte";
+  import PinLeiste from "$lib/components/PinLeiste.svelte";
+  import SzenenPanel from "$lib/components/SzenenPanel.svelte";
+  import {
+    VORLAGEN,
+    bereinige,
+    pinUmschalten,
+    szeneSpeichern,
+    szenenName,
+    type Szene,
+  } from "$lib/szenen";
+  import { ladeJson, speichereJson } from "$lib/speicher";
   import { lies, speichere } from "$lib/einstellungen";
   import {
     istTauri,
@@ -34,15 +45,29 @@
   let zeigeAndere = $state(false);
   let hilfeOffen = $state(false);
   let version = $state("dev");
+  let pins = $state<string[]>([]);
+  let eigeneSzenen = $state<Szene[]>([]);
+  let szenenOffen = $state(false);
+  let szenenGeladen = false;
+  let meldung = $state<{ text: string; rueckgaengig?: () => void } | null>(
+    null,
+  );
+  let meldungTimer: ReturnType<typeof setTimeout> | undefined;
   let suchfeld: HTMLInputElement;
   let liste: HTMLElement | undefined = $state();
 
   const werk = $derived(werke[sprache]);
   const andereSprache = $derived<Sprache>(sprache === "de" ? "en" : "de");
   const aktiv = $derived(suche.trim() !== "" || filter !== null);
+  const bevorzugt = $derived(new Set(pins));
   const treffer = $derived<Treffer[]>(
-    aktiv ? werk.suche.suche(suche, { filter, limit: 60 }) : [],
+    aktiv ? werk.suche.suche(suche, { filter, limit: 60, bevorzugt }) : [],
   );
+  const alleSzenen = $derived<Szene[]>(
+    [...eigeneSzenen].reverse().concat(VORLAGEN),
+  );
+  const istGueltig = (id: string) =>
+    werke.de.regeln.has(id) || werke.en.regeln.has(id);
   const regel = $derived<Regel | undefined>(
     ausgewaehlt ? werk.regeln.get(ausgewaehlt) : undefined,
   );
@@ -86,7 +111,26 @@
     speichere({ sprache, thema, zoom, vordergrund });
   });
 
+  // Pins und Szenen speichern (kurz verzögert, damit schnelles Umpinnen nur einmal schreibt)
+  let speicherTimer: ReturnType<typeof setTimeout> | undefined;
+  $effect(() => {
+    const datei = {
+      version: 1 as const,
+      aktiv: [...pins],
+      szenen: $state.snapshot(eigeneSzenen),
+    };
+    if (!szenenGeladen) return;
+    clearTimeout(speicherTimer);
+    speicherTimer = setTimeout(() => speichereJson("szenen.json", datei), 300);
+  });
+
   onMount(() => {
+    ladeJson("szenen.json").then((roh) => {
+      const datei = bereinige(roh, istGueltig);
+      pins = datei.aktiv;
+      eigeneSzenen = datei.szenen;
+      szenenGeladen = true;
+    });
     suchfeld.focus();
     if (!istTauri()) return;
     import("@tauri-apps/api/app").then(
@@ -133,6 +177,72 @@
       });
   }
 
+  function zeigeMeldung(text: string, rueckgaengig?: () => void) {
+    clearTimeout(meldungTimer);
+    meldung = { text, rueckgaengig };
+    meldungTimer = setTimeout(() => (meldung = null), 6000);
+  }
+
+  function rueckgaengig() {
+    meldung?.rueckgaengig?.();
+    meldung = null;
+  }
+
+  function titelVon(id: string): string | undefined {
+    return (
+      werk.regeln.get(id)?.titel ?? werke[andereSprache].regeln.get(id)?.titel
+    );
+  }
+
+  function umschaltenPin(id: string) {
+    const vorher = [...pins];
+    const erg = pinUmschalten(pins, id);
+    pins = erg.pins;
+    if (erg.verdraengt) {
+      zeigeMeldung(
+        t(sprache, "pins.verdraengt").replace(
+          "{titel}",
+          titelVon(erg.verdraengt) ?? "",
+        ),
+        () => {
+          pins = vorher;
+        },
+      );
+    }
+  }
+
+  function ladeSzene(szene: Szene) {
+    const vorher = [...pins];
+    pins = szene.ids.filter(istGueltig);
+    szenenOffen = false;
+    if (pins.length) oeffne(pins[0]);
+    zeigeMeldung(
+      t(sprache, "szenen.geladen").replace(
+        "{name}",
+        szenenName(szene, sprache),
+      ),
+      () => {
+        pins = vorher;
+      },
+    );
+    suchfeld.focus();
+  }
+
+  function speichereSzene(name: string) {
+    eigeneSzenen = szeneSpeichern(eigeneSzenen, name, pins);
+    zeigeMeldung(
+      t(sprache, "szenen.gespeichert").replace("{name}", name.trim()),
+    );
+  }
+
+  function loescheSzene(name: string) {
+    const vorher = [...eigeneSzenen];
+    eigeneSzenen = eigeneSzenen.filter((s) => s.name !== name);
+    zeigeMeldung(t(sprache, "szenen.geloescht").replace("{name}", name), () => {
+      eigeneSzenen = vorher;
+    });
+  }
+
   function setzeFilter(f: Filter) {
     filter = filter === f ? null : f;
     suchfeld.focus();
@@ -142,13 +252,56 @@
     const strg = e.ctrlKey || e.metaKey;
     const taste = e.key.toLowerCase();
     const imSuchfeld = document.activeElement === suchfeld;
+    const inAnderemFeld =
+      !imSuchfeld &&
+      document.activeElement instanceof HTMLElement &&
+      document.activeElement.matches("input, textarea");
 
     if (hilfeOffen && (e.key === "Escape" || e.key === "?")) {
       e.preventDefault();
       hilfeOffen = false;
       return;
     }
-    if (strg && taste === "l") {
+    if (szenenOffen && e.key === "Escape") {
+      e.preventDefault();
+      szenenOffen = false;
+      suchfeld.focus();
+      return;
+    }
+    if (
+      szenenOffen &&
+      !inAnderemFeld &&
+      !e.altKey &&
+      !strg &&
+      /^Digit[1-9]$/.test(e.code)
+    ) {
+      const szene = alleSzenen[Number(e.code.slice(5)) - 1];
+      if (szene) {
+        e.preventDefault();
+        ladeSzene(szene);
+        return;
+      }
+    }
+    if (inAnderemFeld) return; // z. B. Szenenname tippen – nichts abfangen
+    if (strg && taste === "p") {
+      e.preventDefault(); // verhindert auch den Druckdialog
+      if (regel) umschaltenPin(regel.id);
+    } else if (
+      e.altKey &&
+      !strg &&
+      !e.shiftKey &&
+      /^Digit[1-6]$/.test(e.code)
+    ) {
+      e.preventDefault();
+      const id = pins[Number(e.code.slice(5)) - 1];
+      if (id) oeffne(id);
+    } else if (e.altKey && !strg && taste === "s") {
+      e.preventDefault();
+      szenenOffen = !szenenOffen;
+    } else if (strg && taste === "z" && meldung?.rueckgaengig) {
+      e.preventDefault();
+      rueckgaengig();
+    } else if (strg && taste === "l") {
       e.preventDefault();
       sprache = andereSprache;
     } else if (e.altKey && !strg && taste === "l") {
@@ -295,6 +448,17 @@
     {/each}
   </nav>
 
+  <PinLeiste
+    {pins}
+    {sprache}
+    {ausgewaehlt}
+    {szenenOffen}
+    {titelVon}
+    {oeffne}
+    loese={umschaltenPin}
+    umschaltenSzenen={() => (szenenOffen = !szenenOffen)}
+  />
+
   <main class="inhalt">
     <section
       class="liste"
@@ -361,6 +525,8 @@
           titelVon={(id) => werk.regeln.get(id)?.titel}
           {oeffne}
           umschaltenVolltext={() => (volltextOffen = !volltextOffen)}
+          angeheftet={pins.includes(regel.id)}
+          umschaltenPin={() => umschaltenPin(regel!.id)}
         />
       {/if}
     </section>
@@ -373,6 +539,33 @@
     </span>
     <span>{t(sprache, "lizenz")}</span>
   </footer>
+
+  {#if szenenOffen}
+    <SzenenPanel
+      szenen={alleSzenen}
+      {sprache}
+      pinsVorhanden={pins.length > 0}
+      {titelVon}
+      lade={ladeSzene}
+      speichere={speichereSzene}
+      loesche={loescheSzene}
+      schliesse={() => {
+        szenenOffen = false;
+        suchfeld.focus();
+      }}
+    />
+  {/if}
+
+  {#if meldung}
+    <div class="meldung" role="status">
+      {meldung.text}
+      {#if meldung.rueckgaengig}
+        <button onclick={rueckgaengig}>
+          {t(sprache, "meldung.rueckgaengig")} <kbd>Strg+Z</kbd>
+        </button>
+      {/if}
+    </div>
+  {/if}
 
   {#if hilfeOffen}
     <div class="hilfe" role="dialog" aria-label={t(sprache, "hilfe.titel")}>
@@ -398,6 +591,12 @@
         <dd>{t(sprache, "taste.zoom")}</dd>
         <dt><kbd>Strg</kbd>+<kbd>Alt</kbd>+<kbd>R</kbd></dt>
         <dd>{t(sprache, "taste.global")}</dd>
+        <dt><kbd>Strg</kbd>+<kbd>P</kbd></dt>
+        <dd>{t(sprache, "taste.pin")}</dd>
+        <dt><kbd>Alt</kbd>+<kbd>1–6</kbd></dt>
+        <dd>{t(sprache, "taste.pin_oeffnen")}</dd>
+        <dt><kbd>Alt</kbd>+<kbd>S</kbd> → <kbd>1–9</kbd></dt>
+        <dd>{t(sprache, "taste.szene")}</dd>
         <dt>z: verg</dt>
         <dd>{t(sprache, "taste.praefix")}</dd>
       </dl>
@@ -477,7 +676,7 @@
 
   .app {
     display: grid;
-    grid-template-rows: auto auto 1fr auto;
+    grid-template-rows: auto auto auto 1fr auto;
     height: 100vh;
     overflow: hidden;
   }
@@ -631,6 +830,30 @@
     font-size: 0.75rem;
     color: var(--text-leise);
     border-top: 1px solid var(--rahmen);
+  }
+  .meldung {
+    position: fixed;
+    bottom: 2.5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.5rem 1rem;
+    background: var(--hg-flaeche);
+    border: 1px solid var(--akzent);
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgb(0 0 0 / 0.4);
+    z-index: 20;
+  }
+  .meldung button {
+    font: inherit;
+    color: var(--akzent);
+    background: none;
+    border: 1px solid var(--akzent);
+    border-radius: 6px;
+    padding: 0.1rem 0.6rem;
+    cursor: pointer;
   }
   .hilfe {
     position: fixed;

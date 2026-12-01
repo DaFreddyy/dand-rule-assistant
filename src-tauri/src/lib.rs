@@ -1,7 +1,39 @@
 //! D&D Regel-Assistent – Tauri-Backend.
 //!
-//! Phase 3: Fensterzustand merken, globaler Hotkey (Strg+Alt+R) holt die App nach vorn.
-//! Hausregeln, Szenen, REST-API und Ollama-Proxy folgen (siehe docs/UMSETZUNGSPLAN.md).
+//! - Fensterzustand merken, globaler Hotkey (Strg+Alt+R) holt die App nach vorn
+//! - Nutzerdaten (Szenen, Hausregeln) im Nutzerordner lesen/schreiben
+//!
+//! REST-API und Ollama-Proxy folgen (siehe docs/UMSETZUNGSPLAN.md).
+
+mod nutzerdaten;
+
+use std::path::PathBuf;
+use tauri::{AppHandle, Manager};
+
+fn datenordner(app: &AppHandle) -> Result<PathBuf, String> {
+    if let Some(portabel) = std::env::current_exe()
+        .ok()
+        .and_then(|exe| nutzerdaten::portabler_ordner(&exe))
+    {
+        return Ok(portabel);
+    }
+    app.path().app_data_dir().map_err(|e| e.to_string())
+}
+
+#[tauri::command]
+fn lies_nutzerdatei(app: AppHandle, name: String) -> Result<Option<String>, String> {
+    nutzerdaten::lies(&datenordner(&app)?, &name)
+}
+
+#[tauri::command]
+fn schreibe_nutzerdatei(app: AppHandle, name: String, inhalt: String) -> Result<(), String> {
+    nutzerdaten::schreibe(&datenordner(&app)?, &name, &inhalt)
+}
+
+#[tauri::command]
+fn datenordner_pfad(app: AppHandle) -> Result<String, String> {
+    Ok(datenordner(&app)?.to_string_lossy().into_owned())
+}
 
 #[cfg(desktop)]
 mod hotkey {
@@ -40,6 +72,11 @@ pub fn run() {
     tauri::Builder::default()
         .plugin(tauri_plugin_opener::init())
         .plugin(tauri_plugin_window_state::Builder::default().build())
+        .invoke_handler(tauri::generate_handler![
+            lies_nutzerdatei,
+            schreibe_nutzerdatei,
+            datenordner_pfad
+        ])
         .setup(|_app| {
             #[cfg(desktop)]
             hotkey::einrichten(_app)?;
