@@ -1221,12 +1221,12 @@ def importiere_herkunft(en: Path, de: Path, karte: dict, links: TitelLinks) -> l
             for s, t, b in (("en", t_en, b_en), ("de", t_de, b_de)):
                 text, _ = links(b)
                 kopf = kern_tabelle_fett(text)
-                merkmale = re.findall(r"^\*\*\*(.+?)\.?\*\*\*", text, re.M)
-                kurz = [kuerzen(f"{a}: {w}") for a, w in kopf]
-                if merkmale:
-                    kurz.append(kuerzen(f"{TEXTE_CHAR[s]['merkmale']}: {', '.join(ohne_markdown(m) for m in merkmale)}"))
+                # Merkmale („***Trance.*** …“) je als eigener Stichpunkt, die Kopfwerte stehen in der Mechanik
+                rumpf = "\n\n".join(a for a in absaetze(text) if not re.match(r"^\*\*[^*]", a))
+                merkmale = [k for k in kurzfassung(rumpf) if re.match(r"^[^:]{2,60}: ", k)]
+                kurz = [kuerzen(f"{a}: {w}") for a, w in kopf] + merkmale
                 paar[s] = char_eintrag(eid, t, "herkunft", TEXTE_CHAR[s][art], b, s, "abschnitt_herkunft", links,
-                                       kurz=kurz[:MAX_PUNKTE + 2] or None,
+                                       kurz=kurz[:8] or None,
                                        mechanik=[{"betrifft": a, "effekt": w} for a, w in kopf] or None)
             erg.append(paar)
     return erg

@@ -13,7 +13,10 @@
         "Size: Medium (about 5-7 feet tall)",
         "Speed: 30 feet",
         "Draconic Ancestors: | Dragon | Damage Type | | Dragon | Damage Type |",
-        "Traits: Draconic Ancestry, Breath Weapon, Damage Resistance, Darkvision, Draconic Flight"
+        "Draconic Ancestry: Your lineage stems from a dragon progenitor.",
+        "Breath Weapon: When you take the Attack action on your turn, you can replace one of your attacks with an exhalation of magical energy in either a",
+        "Damage Resistance: You have Resistance to the damage type determined by your Draconic Ancestry trait.",
+        "Darkvision: You have Darkvision with a range of 60 feet."
       ],
       "mechanik": [
         {
@@ -51,7 +54,10 @@
         "Creature Type: Humanoid",
         "Size: Medium (about 4-5 feet tall)",
         "Speed: 30 feet",
-        "Traits: Darkvision, Dwarven Resilience, Dwarven Toughness, Stonecunning"
+        "Darkvision: You have Darkvision with a range of 120 feet.",
+        "Dwarven Resilience: You have Resistance to Poison damage.",
+        "Dwarven Toughness: Your Hit Point maximum increases by 1, and it increases by 1 again whenever you gain a level.",
+        "Stonecunning: As a Bonus Action, you gain Tremorsense with a range of 60 feet for 10 minutes."
       ],
       "mechanik": [
         {
@@ -85,7 +91,11 @@
         "Creature Type: Humanoid",
         "Size: Medium (about 5-6 feet tall)",
         "Speed: 30 feet",
-        "Traits: Darkvision, Elven Lineage, Fey Ancestry, Keen Senses, Trance"
+        "Darkvision: You have Darkvision with a range of 60 feet.",
+        "Elven Lineage: You are part of a lineage that grants you supernatural abilities.",
+        "Fey Ancestry: You have Advantage on saving throws you make to avoid or end the Charmed condition.",
+        "Keen Senses: You have proficiency in the Insight, Perception, or Survival skill.",
+        "Trance: You don't need to sleep, and magic can't put you to sleep."
       ],
       "mechanik": [
         {
@@ -121,7 +131,9 @@
         "Speed: 30 feet",
         "Forest Gnome.: You know the Minor Illusion cantrip. You also always have the Speak with Animals spell prepared. You can cast it without a spell slot a number…",
         "Rock Gnome.: You know the Mending and Prestidigitation cantrips. In addition, you can spend 10 minutes casting Prestidigitation to create a Tiny clockwork…",
-        "Traits: Darkvision, Gnomish Cunning, Gnomish Lineage"
+        "Darkvision: You have Darkvision with a range of 60 feet.",
+        "Gnomish Cunning: You have Advantage on Intelligence, Wisdom, and Charisma saving throws.",
+        "Gnomish Lineage: You are part of a lineage that grants you supernatural abilities."
       ],
       "mechanik": [
         {
@@ -225,7 +237,10 @@
         "Creature Type: Humanoid",
         "Size: Small (about 2-3 feet tall)",
         "Speed: 30 feet",
-        "Traits: Brave, Halfling Nimbleness, Luck, Naturally Stealthy"
+        "Brave: You have Advantage on saving throws you make to avoid or end the Frightened condition.",
+        "Halfling Nimbleness: You can move through the space of any creature that is a size larger than you, but you can't stop in the same space.",
+        "Luck: When you roll a 1 on the d20 of a D20 Test, you can reroll the die, and you must use the new roll.",
+        "Naturally Stealthy: You can take the Hide action even when you are obscured only by a creature that is at least one size larger than you."
       ],
       "mechanik": [
         {
@@ -259,7 +274,9 @@
         "Creature Type: Humanoid",
         "Size: Medium (about 4-7 feet tall) or Small (about 2-4 feet tall), chosen when you select this species",
         "Speed: 30 feet",
-        "Traits: Resourceful, Skillful, Versatile"
+        "Resourceful: You gain Heroic Inspiration whenever you finish a Long Rest.",
+        "Skillful: You gain proficiency in one skill of your choice.",
+        "Versatile: You gain an Origin feat of your choice (see \"Feats\")."
       ],
       "mechanik": [
         {
@@ -293,7 +310,9 @@
         "Creature Type: Humanoid",
         "Size: Medium (about 6-7 feet tall)",
         "Speed: 30 feet",
-        "Traits: Adrenaline Rush, Darkvision, Relentless Endurance"
+        "Adrenaline Rush: You can take the Dash action as a Bonus Action.",
+        "Darkvision: You have Darkvision with a range of 120 feet.",
+        "Relentless Endurance: When you are reduced to"
       ],
       "mechanik": [
         {
@@ -327,7 +346,9 @@
         "Creature Type: Humanoid",
         "Size: Medium (about 4-7 feet tall) or Small (about 3-4 feet tall), chosen when you select this species",
         "Speed: 30 feet",
-        "Traits: Darkvision, Fiendish Legacy, Otherworldly Presence"
+        "Darkvision: You have Darkvision with a range of 60 feet.",
+        "Fiendish Legacy: You are the recipient of a legacy that grants you supernatural abilities.",
+        "Otherworldly Presence: You know the Thaumaturgy cantrip."
       ],
       "mechanik": [
         {

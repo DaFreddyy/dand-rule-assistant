@@ -13,7 +13,10 @@
         "Größe: Mittelgroß (150–210 cm)",
         "Bewegungsrate: 9 m",
         "Drakonische Ahnen: | Drache | Schadensart | | Drache | Schadensart |",
-        "Merkmale: Drakonische Abstammung, Odemwaffe, Schadensresistenz, Dunkelsicht, Drakonischer Flug"
+        "Drakonische Abstammung: Deine Abstammungslinie geht auf einen Drachenvorfahren zurück.",
+        "Odemwaffe: Wenn du in deinem Zug die Angriffsaktion ausführst, kannst du einen der Angriffe durch ein Ausatmen magischer Energie ersetzen, die sich entweder…",
+        "Schadensresistenz: Du bist gegen die Schadensart resistent, die mit deiner drakonischen Abstammung assoziiert ist.",
+        "Dunkelsicht: Du hast Dunkelsicht mit einer Reichweite von 18 Metern."
       ],
       "mechanik": [
         {
@@ -51,7 +54,10 @@
         "Kreaturentyp: Humanoide",
         "Größe: Mittelgroß (120–150 cm)",
         "Bewegungsrate: 9 m",
-        "Merkmale: Dunkelsicht, Steingespür, Zwergische Unverwüstlichkeit, Zwergische Zähigkeit"
+        "Dunkelsicht: Du hast Dunkelsicht mit einer Reichweite von 36 Metern.",
+        "Steingespür: Als Bonusaktion erhältst du zehn Minuten lang Erschütterungssinn mit einer Reichweite von 18 Metern.",
+        "Zwergische Unverwüstlichkeit: Du bist gegen Giftschaden resistent.",
+        "Zwergische Zähigkeit: Dein Trefferpunktemaximum wird um 1 und bei jedem Stufenaufstieg um 1 weiteren Punkt erhöht."
       ],
       "mechanik": [
         {
@@ -85,7 +91,11 @@
         "Kreaturentyp: Humanoide",
         "Größe: Mittelgroß (150–180 cm)",
         "Bewegungsrate: 9 m",
-        "Merkmale: Dunkelsicht, Elfische Abstammung, Feenblut, Scharfe Sinne, Trance"
+        "Dunkelsicht: Du hast Dunkelsicht mit einer Reichweite von 18 Metern.",
+        "Elfische Abstammung: Du bist Teil einer Abstammungslinie, die dir übernatürliche Fähigkeiten gewährt.",
+        "Feenblut: Du bist bei Rettungswürfen zum Vermeiden oder Beenden des Zustands Bezaubert im Vorteil.",
+        "Scharfe Sinne: Du bist in einer der Fertigkeiten Motiv erkennen, Überlebenskunst oder Wahrnehmung geübt.",
+        "Trance: Du musst nicht schlafen und kannst nicht magisch zum Einschlafen gebracht werden."
       ],
       "mechanik": [
         {
@@ -121,7 +131,9 @@
         "Bewegungsrate: 9 m",
         "Felsengnom.: Du kennst die Zaubertricks Ausbessern und Taschenspielerei. Außerdem kannst du zehn Minuten mit dem Zaubertrick Taschenspielerei verbringen, um…",
         "Waldgnom.: Du kennst den Zaubertrick Einfache Illusion. Außerdem hast du den Zauber Mit Tieren sprechen stets vorbereitet. Die Anzahl der Male, die du den…",
-        "Merkmale: Dunkelsicht, Gnomische Gerissenheit, Gnomische Abstammung"
+        "Dunkelsicht: Du hast Dunkelsicht mit einer Reichweite von 18 Metern.",
+        "Gnomische Gerissenheit: Du bist bei Charisma-, Intelligenz- und Weisheitsrettungswürfen im Vorteil.",
+        "Gnomische Abstammung: Du bist Teil einer Abstammungslinie, die dir übernatürliche Fähigkeiten gewährt."
       ],
       "mechanik": [
         {
@@ -225,7 +237,10 @@
         "Kreaturentyp: Humanoide",
         "Größe: Klein (60–90 cm)",
         "Bewegungsrate: 9 m",
-        "Merkmale: Angeborene Verstohlenheit, Halblingsgewandtheit, Halblingsglück, Tapferkeit"
+        "Angeborene Verstohlenheit: Du kannst die Verstecken-Aktion auch dann ausführen, wenn du nur von einer Kreatur verdeckt wirst, die mindestens eine Kategorie…",
+        "Halblingsgewandtheit: Du kannst dich durch den Bereich jeder Kreatur bewegen, die mindestens eine Kategorie größer ist als du.",
+        "Halblingsglück: Wenn du bei einer W20-Prüfung eine 1 würfelst, kannst du erneut würfeln.",
+        "Tapferkeit: Du bist bei Rettungswürfen zum Vermeiden oder Beenden des Zustands Verängstigt im Vorteil."
       ],
       "mechanik": [
         {
@@ -259,7 +274,9 @@
         "Kreaturentyp: Humanoide",
         "Größe: Mittelgroß (120–210 cm) oder klein (60–120 cm) – lege die Größe fest, wenn du diese Spezies auswählst",
         "Bewegungsrate: 9 m",
-        "Merkmale: Einfallsreich, Geschickt, Vielseitig"
+        "Einfallsreich: Du erhältst Heldische Inspiration, wann immer du eine lange Rast beendest.",
+        "Geschickt: Du bist in einer Fertigkeit deiner Wahl geübt.",
+        "Vielseitig: Du erhältst ein Herkunftstalent deiner Wahl (siehe Talente)."
       ],
       "mechanik": [
         {
@@ -293,7 +310,9 @@
         "Kreaturentyp: Humanoide",
         "Größe: Mittelgroß (180–210 cm)",
         "Bewegungsrate: 9 m",
-        "Merkmale: Adrenalinrausch, Dunkelsicht, Durchhaltevermögen"
+        "Adrenalinrausch: Du kannst die Spurt-Aktion als Bonusaktion ausführen.",
+        "Dunkelsicht: Du hast Dunkelsicht mit einer Reichweite von 36 Metern.",
+        "Durchhaltevermögen: Wenn deine Trefferpunkte auf 0 sinken, du aber nicht direkt stirbst, behältst du stattdessen 1 Trefferpunkt."
       ],
       "mechanik": [
         {
@@ -327,7 +346,9 @@
         "Kreaturentyp: Humanoide",
         "Größe: Mittelgroß (120–210 cm) oder klein (90–120 cm) – lege die Größe fest, wenn du diese Spezies auswählst",
         "Bewegungsrate: 9 m",
-        "Merkmale: Dunkelsicht, Unholdisches Erbe, Außerweltliche Präsenz"
+        "Dunkelsicht: Du hast Dunkelsicht mit einer Reichweite von 18 Metern.",
+        "Unholdisches Erbe: Dein Erbe gewährt dir übernatürliche Fähigkeiten.",
+        "Außerweltliche Präsenz: Du kennst den Zaubertrick Thaumaturgie."
       ],
       "mechanik": [
         {
