@@ -11,6 +11,10 @@ Jede Regel in unter 3 Sekunden finden, nur über die Tastatur, ohne Internet.
 - [schema/rule.schema.json](schema/rule.schema.json): JSON-Schema für Regeleinträge (gemeinsam mit dem Kampagnen-Studio genutzt)
 - [data/srd/](data/srd/): SRD 5.2.1 DE + EN (1252 Einträge je Sprache), Herkunft in [QUELLEN.md](data/srd/QUELLEN.md)
 
+> **Rolle seit Dezember 2026:** Das Regel-Nachschlagen ist in den [DM-Assistenten](https://github.com/DaFreddyy/dand-dm-assistant) integriert (Modul „Regeln“, `Alt+R`, `#`-Verweise, Hausregeln pro Kampagne).
+> Dieses Repo bleibt die **Datenquelle**: Import, Bereinigung, Kuratierung und Tests der Regeldaten (`tools/srd-import`, `data/srd`, `schema/`, Suchfälle).
+> Der DM-Assistent übernimmt sie mit `pnpm sync:rules <pfad-zu-diesem-repo>`. Die eigenständige App bleibt als leichtes Zusatzwerkzeug auf Stand v0.7.0, ohne aktive Weiterentwicklung.
+
 ## Download
 
 Fertige Versionen liegen unter [Releases](https://github.com/DaFreddyy/dand-rule-assistant/releases): ein Installer und eine portable `.exe` für Windows 10/11.
