@@ -32,3 +32,78 @@ export async function oeffneDatenordner(): Promise<void> {
   const { invoke } = await import("@tauri-apps/api/core");
   await invoke("oeffne_datenordner");
 }
+
+/** Abonniert ein Tauri-Ereignis; gibt eine Abmeldefunktion zurück (auch wenn das Abo noch lädt). */
+function abonniere<T>(
+  ereignis: string,
+  rueckruf: (nutzlast: T) => void,
+  danach?: () => void,
+): () => void {
+  let abmelden: (() => void) | undefined;
+  let beendet = false;
+  import("@tauri-apps/api/event").then(({ listen }) =>
+    listen<T>(ereignis, (e) => rueckruf(e.payload)).then((fn) => {
+      if (beendet) fn();
+      else {
+        abmelden = fn;
+        danach?.();
+      }
+    }),
+  );
+  return () => {
+    beendet = true;
+    abmelden?.();
+  };
+}
+
+/**
+ * Beantwortet Anfragen der lokalen REST-API (siehe src/lib/api.ts).
+ * Meldet dem Backend erst nach erfolgreichem Abo „bereit“.
+ */
+export function aufApiAnfragen(
+  beantworte: (
+    anfrage: import("./api").ApiAnfrage,
+  ) => import("./api").ApiAntwort,
+): () => void {
+  if (!istTauri()) return () => {};
+  return abonniere<{ id: number; anfrage: import("./api").ApiAnfrage }>(
+    "api-anfrage",
+    async ({ id, anfrage }) => {
+      const { invoke } = await import("@tauri-apps/api/core");
+      let antwort: import("./api").ApiAntwort;
+      try {
+        antwort = beantworte(anfrage);
+      } catch (fehler) {
+        antwort = { status: 500, body: { fehler: String(fehler) } };
+      }
+      await invoke("api_antwort", {
+        id,
+        status: antwort.status,
+        body: antwort.body,
+      });
+    },
+    async () => {
+      const { invoke } = await import("@tauri-apps/api/core");
+      await invoke("api_bereit");
+    },
+  );
+}
+
+/** Deep Links: zuerst die Start-Links abholen, dann neue Links während der Laufzeit. */
+export function aufDeeplinks(rueckruf: (url: string) => void): () => void {
+  if (!istTauri()) return () => {};
+  import("@tauri-apps/api/core").then(({ invoke }) =>
+    invoke<string[]>("start_links").then((links) => links.forEach(rueckruf)),
+  );
+  return abonniere<string[]>("deep-link", (urls) => urls.forEach(rueckruf));
+}
+
+export async function apiInfo(): Promise<{
+  port: number;
+  aktiv: boolean;
+  url: string;
+} | null> {
+  if (!istTauri()) return null;
+  const { invoke } = await import("@tauri-apps/api/core");
+  return invoke("api_info");
+}

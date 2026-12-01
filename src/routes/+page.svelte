@@ -26,7 +26,13 @@
     type Formular,
   } from "$lib/hausregeln";
   import type { Hausregeln } from "$lib/daten";
-  import { oeffneDatenordner } from "$lib/tauri";
+  import {
+    oeffneDatenordner,
+    aufApiAnfragen,
+    aufDeeplinks,
+    apiInfo,
+  } from "$lib/tauri";
+  import { beantworte, leseDeeplink } from "$lib/api";
   import { lies, speichere } from "$lib/einstellungen";
   import {
     istTauri,
@@ -41,6 +47,7 @@
   >([]);
   let fehlerOffen = $state(false);
   let editor = $state<{ regel?: Regel; zuSrd?: string } | null>(null);
+  let api = $state<{ port: number; aktiv: boolean; url: string } | null>(null);
   const FILTER: Exclude<Filter, null>[] = [
     "zustand",
     "aktion",
@@ -188,11 +195,45 @@
     );
     if (vordergrund) setzeImmerImVordergrund(true);
     const abmelden = aufGlobalenHotkey(fokussiereSuche);
+    const abmeldenApi = aufApiAnfragen((anfrage) =>
+      beantworte(anfrage, {
+        werke,
+        sprache,
+        version,
+        pins,
+        eigeneSzenen: $state.snapshot(eigeneSzenen) as Szene[],
+        oeffne: (id, sp) => {
+          if (sp) sprache = sp;
+          editor = null;
+          oeffne(id);
+        },
+        setzePins: (ids) => (pins = ids),
+      }),
+    );
+    const abmeldenLinks = aufDeeplinks(verarbeiteDeeplink);
+    apiInfo().then((info) => (api = info));
     return () => {
       abmelden();
+      abmeldenApi();
+      abmeldenLinks();
       window.removeEventListener("focus", beiFokus);
     };
   });
+
+  function verarbeiteDeeplink(url: string) {
+    const link = leseDeeplink(url);
+    if (!link) return;
+    editor = null;
+    if (link.aktion === "suchen") {
+      filter = null;
+      suche = link.text;
+      fokussiereSuche();
+      return;
+    }
+    if (link.sprache) sprache = link.sprache;
+    if (werke[sprache].regeln.has(link.id)) oeffne(link.id);
+    else zeigeMeldung(t(sprache, "api.unbekannt").replace("{id}", link.id));
+  }
 
   function fokussiereSuche() {
     suchfeld.focus();
@@ -793,6 +834,12 @@
         <dt>z: verg</dt>
         <dd>{t(sprache, "taste.praefix")}</dd>
       </dl>
+      {#if api}
+        <p class="api-info">
+          {t(sprache, api.aktiv ? "api.aktiv" : "api.inaktiv")}
+          <code>{api.url}</code> · <code>dndregel://open/&lt;id&gt;</code>
+        </p>
+      {/if}
       <button onclick={() => (hilfeOffen = false)}>
         {t(sprache, "hilfe.schliessen")} <kbd>Esc</kbd>
       </button>
@@ -1095,6 +1142,10 @@
     border: 2px solid var(--akzent);
     border-radius: 8px;
     box-shadow: 0 8px 30px rgb(0 0 0 / 0.5);
+  }
+  .api-info {
+    font-size: 0.85rem;
+    color: var(--text-leise);
   }
   .hilfe h2 {
     margin-top: 0;

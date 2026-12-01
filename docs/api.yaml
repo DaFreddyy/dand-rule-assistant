@@ -1,0 +1,247 @@
+openapi: 3.1.0
+info:
+  title: D&D Regel-Assistent – lokale API
+  version: 1.0.0
+  description: |
+    Läuft, solange die Regel-Assistent-App geöffnet ist. Nur über `127.0.0.1` erreichbar.
+    Antworten kommen aus derselben Logik wie die Oberfläche (Suche, Hausregeln, Sprach-Fallback).
+
+    **Sicherheit:** Der Host-Header muss `127.0.0.1:<port>` oder `localhost:<port>` sein.
+    Ein mitgesendeter `Origin` muss `http(s)://localhost`, `http(s)://127.0.0.1` (beliebiger Port)
+    oder eine Tauri-App sein. `POST` nur mit `Content-Type: application/json`.
+    Hausregeln lassen sich über die API bewusst **nicht** ändern.
+
+    **Port:** Standard 5174, abweichend über die Umgebungsvariable `REGEL_ASSISTENT_PORT`.
+    Ob die API läuft, zeigt die App unter „?“.
+servers:
+  - url: http://127.0.0.1:5174/api
+paths:
+  /health:
+    get:
+      summary: Lebenszeichen und Version
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              example:
+                app: dand-rule-assistant
+                version: 0.6.0
+                schemaVersion: 1.1.0
+                sprachen: [de, en]
+                uiSprache: de
+                eintraege: { de: 1253, en: 1252 }
+  /rules:
+    get:
+      summary: Regeln auflisten (Kernfelder)
+      parameters:
+        - $ref: "#/components/parameters/lang"
+        - name: kategorie
+          in: query
+          schema: { $ref: "#/components/schemas/Kategorie" }
+        - name: ids
+          in: query
+          description: Kommagetrennte IDs – liefert genau diese (unbekannte werden ausgelassen)
+          schema: { type: string }
+          example: srd521:condition/poisoned,srd521:spell/fireball
+        - name: limit
+          in: query
+          schema: { type: integer, maximum: 5000, default: 5000 }
+      responses:
+        "200":
+          description: Liste
+          content:
+            application/json:
+              schema:
+                type: array
+                items: { $ref: "#/components/schemas/RegelKurz" }
+        "400": { $ref: "#/components/responses/Fehler" }
+  /rules/{id}:
+    get:
+      summary: Eine Regel vollständig
+      description: |
+        Die ID enthält `:` und `/` und darf so im Pfad stehen (`/api/rules/srd521:condition/poisoned`)
+        oder URL-kodiert werden. Gibt es eine Hausregel nur in der anderen Sprache, kommt diese
+        Fassung mit `fallbackSprache`.
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: { type: string }
+          example: srd521:condition/poisoned
+        - $ref: "#/components/parameters/lang"
+      responses:
+        "200":
+          description: Regeleintrag laut `schema/rule.schema.json`, ergänzt um `sprache`, `hausregeln`, `link`
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: "http://127.0.0.1:5174/api/schema#/$defs/eintrag"
+                  - type: object
+                    properties:
+                      sprache: { type: string, enum: [de, en] }
+                      hausregeln:
+                        type: array
+                        description: Hausregeln, die diese Regel ergänzen oder ersetzen
+                        items: { $ref: "#/components/schemas/RegelKurz" }
+                      link:
+                        {
+                          type: string,
+                          example: "dndregel://open/srd521:condition/poisoned",
+                        }
+        "404": { $ref: "#/components/responses/Fehler" }
+  /search:
+    get:
+      summary: Suche wie in der Oberfläche (Präfix, Tippfehler, DE/EN-Titel, Synonyme)
+      parameters:
+        - name: q
+          in: query
+          required: true
+          schema: { type: string }
+          example: verg
+        - $ref: "#/components/parameters/lang"
+        - name: kategorie
+          in: query
+          schema: { $ref: "#/components/schemas/Kategorie" }
+        - name: limit
+          in: query
+          schema: { type: integer, maximum: 50, default: 10 }
+      responses:
+        "200":
+          description: Treffer, bester zuerst
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  allOf:
+                    - $ref: "#/components/schemas/RegelKurz"
+                    - type: object
+                      properties: { score: { type: number } }
+        "400": { $ref: "#/components/responses/Fehler" }
+  /open:
+    post:
+      summary: Regel in der App öffnen und das Fenster nach vorn holen
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [id]
+              properties:
+                id: { type: string }
+                lang:
+                  {
+                    type: string,
+                    enum: [de, en],
+                    description: schaltet die App-Sprache um,
+                  }
+            example: { id: srd521:rule/cover }
+      responses:
+        "200":
+          {
+            description: geöffnet,
+            content:
+              {
+                application/json:
+                  { example: { ok: true, id: srd521:rule/cover } },
+              },
+          }
+        "404": { $ref: "#/components/responses/Fehler" }
+  /scenes:
+    get:
+      summary: Aktive Pins, eigene Szenen und Vorlagen
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              example:
+                aktiv: [srd521:rule/darkness, srd521:condition/blinded]
+                szenen: [{ name: Gruft, ids: [srd521:rule/darkness] }]
+                vorlagen:
+                  [
+                    {
+                      name: Kampf im Dunkeln,
+                      namen: { de: Kampf im Dunkeln, en: Fighting in the Dark },
+                      ids: [],
+                    },
+                  ]
+  /scenes/aktiv:
+    post:
+      summary: Aktive Szene setzen (z. B. beim Start einer Begegnung)
+      description: Max. 6 IDs; unbekannte werden ignoriert und in `ignoriert` gemeldet.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [ids]
+              properties:
+                ids: { type: array, items: { type: string } }
+      responses:
+        "200":
+          description: gesetzt
+          content:
+            {
+              application/json:
+                {
+                  example:
+                    {
+                      aktiv: [srd521:rule/darkness],
+                      ignoriert: [gibts:nicht/x],
+                    },
+                },
+            }
+        "400": { $ref: "#/components/responses/Fehler" }
+  /schema:
+    get:
+      summary: JSON-Schema der Regeleinträge (schema/rule.schema.json)
+      responses:
+        "200": { description: JSON Schema 2020-12 }
+components:
+  parameters:
+    lang:
+      name: lang
+      in: query
+      description: Sprache der Antwort; ohne Angabe die aktuelle App-Sprache
+      schema: { type: string, enum: [de, en] }
+  schemas:
+    Kategorie:
+      type: string
+      enum:
+        [
+          zustand,
+          aktion,
+          mechanik,
+          zauber,
+          ausruestung,
+          magisch,
+          waffenmeisterschaft,
+          kreatur,
+          sonstiges,
+          haus,
+        ]
+      description: "`haus` = nur Hausregeln"
+    RegelKurz:
+      type: object
+      required: [id, titel, kategorie, haus]
+      properties:
+        id: { type: string, example: srd521:condition/poisoned }
+        titel: { type: string, example: Vergiftet }
+        kategorie: { $ref: "#/components/schemas/Kategorie" }
+        unterkategorie: { type: string }
+        haus: { type: boolean, description: Hausregel }
+        fallbackSprache: { type: string, enum: [de, en] }
+  responses:
+    Fehler:
+      description: Fehler mit verständlicher Meldung
+      content:
+        application/json:
+          schema:
+            type: object
+            properties: { fehler: { type: string } }
+          example: { fehler: "Regel „gibts:nicht/x“ nicht gefunden" }

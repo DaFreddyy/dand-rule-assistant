@@ -108,5 +108,8 @@
   "kategorie.magisch": "Magischer Gegenstand",
   "filterchip.magisch": "Magisch",
   "filterchip.kreatur": "Kreaturen",
-  "magie.einstimmung": "Einstimmung"
+  "magie.einstimmung": "Einstimmung",
+  "api.aktiv": "Schnittstelle für das Kampagnen-Studio:",
+  "api.inaktiv": "Schnittstelle nicht verfügbar (Port belegt):",
+  "api.unbekannt": "Regel „{id}“ aus dem Link nicht gefunden."
 }

@@ -242,24 +242,40 @@ Zauber, Ausrüstung und Waffenmeisterschaften haben strukturierte Felder unter `
 
 ## 7. Schnittstelle zum Kampagnen-Studio (DM-Assistent)
 
-1. **Dateien**: Das Studio kann die JSON-Dateien aus dem Repo (`data/srd/**`) selbst einbinden und gegen `schema/rule.schema.json` validieren. Das funktioniert auch ohne laufende Regel-App.
-2. **Lokale REST-API**, solange die .exe läuft (`http://127.0.0.1:5174/api`, Port in den Einstellungen änderbar):
+Umgesetzt in v0.6.0. Anleitung mit Client-Code: [`INTEGRATION.md`](INTEGRATION.md), Referenz: [`api.yaml`](api.yaml).
 
-| Methode         | Pfad                                   | Zweck                                                                |
-| --------------- | -------------------------------------- | -------------------------------------------------------------------- |
-| GET             | `/api/rules?kategorie=zustand&lang=de` | Liste (Kernfelder)                                                   |
-| GET             | `/api/rules/:id?lang=en`               | Ein Eintrag inkl. Hausregel-Overlay, Fallback auf die andere Sprache |
-| GET             | `/api/search?q=verg&lang=de&limit=5`   | Dieselbe Suche wie in der UI                                         |
-| GET/PUT         | `/api/scenes/:name`                    | Szenen-Presets                                                       |
-| POST            | `/api/open` `{ "id": "…" }`            | Holt die Regel-App in den Vordergrund und öffnet die Karte           |
-| POST            | `/api/scenes/aktiv` `{ "ids": [...] }` | Setzt die aktive Szene (z. B. beim Start einer Begegnung)            |
-| POST/PUT/DELETE | `/api/custom/:id?lang=de`              | Hausregeln                                                           |
-| GET             | `/api/schema`                          | JSON-Schema                                                          |
+1. **Deep Links** `dndregel://open/<id>[?lang=en]` und `dndregel://suche/<text>`. Das Schema wird vom
+   Installer und beim Start der portablen .exe registriert. Das Single-Instance-Plugin sorgt dafür,
+   dass ein Link in der **laufenden** Instanz landet und das Fenster nach vorn kommt.
+2. **Lokale REST-API** auf `127.0.0.1:5174` (Port über `REGEL_ASSISTENT_PORT` änderbar):
+   `health`, `rules`, `rules/{id}`, `search`, `open`, `scenes`, `scenes/aktiv`, `schema`.
+3. **JSON-Dateien** `data/srd/**` + `schema/rule.schema.json` zum direkten Einbetten.
 
-- **Deep-Link-Protokoll**: Die .exe registriert `dndregel://open/srd521:condition/poisoned`. So kann das Studio Regeln auch verlinken, wenn es eine reine Web-App ist.
-- Die API bindet nur an `127.0.0.1`. CORS ist nur für den konfigurierten Origin des Studios offen.
+### Aufbau
 
----
+```
+Studio ──HTTP──► axum (Rust, src-tauri/src/api.rs)
+                  │ prüft Host, Origin, CORS-Preflight, Content-Type, Größe
+                  ▼
+                Ereignis „api-anfrage“ ──► Frontend (src/lib/api.ts: beantworte)
+                                            │ dieselbe Suche, Hausregeln, Fallbacks wie die UI
+                ◄── Befehl „api_antwort“ ◄──┘   (Zeitlimit 3 s → 504)
+```
+
+Die Antwortlogik liegt bewusst im Frontend: So gibt es nur **eine** Implementierung von Suche,
+Hausregel-Overlay und Sprach-Fallback. Der Rust-Teil ist unabhängig von Tauri und eigenständig getestet.
+
+### Sicherheit
+
+Die API ist nur lokal erreichbar. Webseiten im Browser des Nutzers könnten aber Anfragen an
+`127.0.0.1` schicken, deshalb gilt:
+
+- Host-Header muss `127.0.0.1:<port>`/`localhost:<port>` sein (Schutz vor DNS-Rebinding).
+- `Origin` (falls gesendet) nur `http(s)://localhost|127.0.0.1[:port]` oder Tauri-Apps.
+- `POST` nur mit `Content-Type: application/json` → Browser müssen einen Preflight senden, den
+  fremde Origins nicht bestehen.
+- **Keine schreibenden Endpunkte für Hausregeln.** Die API kann Regeln öffnen und Pins setzen,
+  aber nichts dauerhaft verändern außer der aktiven Szene.
 
 ## 8. Optional: Lokales LLM mit RAG („Regel-Chat“)
 

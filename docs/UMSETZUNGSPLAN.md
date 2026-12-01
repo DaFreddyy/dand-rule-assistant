@@ -70,7 +70,7 @@ Jede Phase endet mit etwas, das **am echten Spieltisch testbar** ist. Ab Phase 3
 
 **DoD:** Paritätsbericht ≥ 99 %, alle SRD-Regeln in beiden Sprachen auffindbar.
 
-## Phase 7 – Schnittstelle zum Kampagnen-Studio (1–2 Tage)
+## Phase 7 – Schnittstelle zum Kampagnen-Studio (1–2 Tage) ✅ v0.6.0
 
 - axum-API laut ARCHITEKTUR §7, OpenAPI-Datei `docs/api.yaml`
 - Deep-Link-Protokoll `dndregel://`, `/api/open`, `/api/scenes/aktiv`

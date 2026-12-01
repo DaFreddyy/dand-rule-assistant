@@ -108,5 +108,8 @@
   "kategorie.magisch": "Magic Item",
   "filterchip.magisch": "Magic Items",
   "filterchip.kreatur": "Creatures",
-  "magie.einstimmung": "Attunement"
+  "magie.einstimmung": "Attunement",
+  "api.aktiv": "Interface for the campaign studio:",
+  "api.inaktiv": "Interface unavailable (port in use):",
+  "api.unbekannt": "Rule “{id}” from the link was not found."
 }
