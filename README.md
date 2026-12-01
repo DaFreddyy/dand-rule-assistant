@@ -3,7 +3,7 @@
 Blitzschnelle Regel-Nachschlage-App für Dungeon Master als Windows-.exe: D&D 5e (Regeln 2024), SRD 5.2.1 auf Deutsch und Englisch, umschaltbar.
 Jede Regel in unter 3 Sekunden finden, nur über die Tastatur, ohne Internet.
 
-**Status:** Phase 1 – Grundgerüst als .exe und Regeldaten. Siehe:
+**Status:** v0.1.0 (MVP) – Sofortsuche über das Regelglossar DE/EN, Regelkarten, Tastatursteuerung. Siehe:
 
 - [docs/ARCHITEKTUR.md](docs/ARCHITEKTUR.md): Tech-Stack, Suche, Datenmodell, UI, API, optionaler LLM-Chat
 - [docs/UMSETZUNGSPLAN.md](docs/UMSETZUNGSPLAN.md): Phasen, MVP zuerst

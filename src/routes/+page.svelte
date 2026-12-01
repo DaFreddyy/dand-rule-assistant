@@ -1,70 +1,231 @@
 <script lang="ts">
-  import { onMount } from "svelte";
-  import { t, type Sprache } from "$lib/i18n";
+  import { onMount, tick } from "svelte";
+  import { t } from "$lib/i18n";
+  import { ladeRegelwerke } from "$lib/daten";
+  import type { Filter, Treffer } from "$lib/search/suche";
+  import type { Kategorie, Regel, Sprache } from "$lib/types";
+  import RegelKarte from "$lib/components/RegelKarte.svelte";
+  import { lies, speichere } from "$lib/einstellungen";
+  import {
+    istTauri,
+    setzeImmerImVordergrund,
+    aufGlobalenHotkey,
+  } from "$lib/tauri";
 
-  const SPEICHER_SCHLUESSEL = "regel-assistent.sprache";
+  const werke = ladeRegelwerke();
+  const FILTER: Exclude<Filter, null>[] = [
+    "zustand",
+    "aktion",
+    "mechanik",
+    "zauber",
+    "ausruestung",
+    "waffenmeisterschaft",
+    "haus",
+  ];
 
-  let sprache = $state<Sprache>("de");
+  let sprache = $state<Sprache>(lies("sprache", "de"));
+  let thema = $state<"dunkel" | "hell">(lies("thema", "dunkel"));
+  let zoom = $state<number>(lies("zoom", 100));
+  let vordergrund = $state<boolean>(lies("vordergrund", false));
   let suche = $state("");
+  let filter = $state<Filter>(null);
+  let ausgewaehlt = $state<string | null>(null);
+  let volltextOffen = $state(false);
+  let zeigeAndere = $state(false);
+  let hilfeOffen = $state(false);
   let version = $state("dev");
   let suchfeld: HTMLInputElement;
+  let liste: HTMLElement | undefined = $state();
 
-  onMount(async () => {
-    try {
-      const gespeichert = localStorage.getItem(SPEICHER_SCHLUESSEL);
-      if (gespeichert === "de" || gespeichert === "en") sprache = gespeichert;
-    } catch {
-      /* localStorage nicht verfügbar – Standard bleibt DE */
-    }
-    document.documentElement.lang = sprache;
-    suchfeld.focus();
-    if ("__TAURI_INTERNALS__" in window) {
-      const { getVersion } = await import("@tauri-apps/api/app");
-      version = await getVersion();
+  const werk = $derived(werke[sprache]);
+  const andereSprache = $derived<Sprache>(sprache === "de" ? "en" : "de");
+  const aktiv = $derived(suche.trim() !== "" || filter !== null);
+  const treffer = $derived<Treffer[]>(
+    aktiv ? werk.suche.suche(suche, { filter, limit: 60 }) : [],
+  );
+  const regel = $derived<Regel | undefined>(
+    ausgewaehlt ? werk.regeln.get(ausgewaehlt) : undefined,
+  );
+  const anzahlJeFilter = $derived(
+    Object.fromEntries(
+      FILTER.map((f) => [
+        f,
+        [...werk.regeln.values()].filter((r) =>
+          f === "haus" ? r.quelle.typ === "custom" : r.kategorie === f,
+        ).length,
+      ]),
+    ) as Record<Exclude<Filter, null>, number>,
+  );
+  const schnellzugriff = $derived(
+    (["zustand", "aktion"] as Kategorie[]).map((k) => ({
+      kategorie: k,
+      regeln: [...werk.regeln.values()]
+        .filter((r) => r.kategorie === k)
+        .sort((a, b) => a.titel.localeCompare(b.titel, sprache)),
+    })),
+  );
+
+  // Jede neue Eingabe (oder neuer Filter) wählt automatisch den besten Treffer aus.
+  let letzteAnfrage = "";
+  $effect(() => {
+    const anfrage = `${filter}|${suche}`;
+    if (anfrage !== letzteAnfrage) {
+      letzteAnfrage = anfrage;
+      if (treffer.length) {
+        ausgewaehlt = treffer[0].id;
+        volltextOffen = false;
+        liste?.scrollTo({ top: 0 });
+      }
     }
   });
 
-  function setzeSprache(neu: Sprache) {
-    sprache = neu;
-    document.documentElement.lang = neu;
-    try {
-      localStorage.setItem(SPEICHER_SCHLUESSEL, neu);
-    } catch {
-      /* ignorieren */
-    }
+  $effect(() => {
+    document.documentElement.lang = sprache;
+    document.documentElement.dataset.thema = thema;
+    document.documentElement.style.fontSize = `${zoom}%`;
+    speichere({ sprache, thema, zoom, vordergrund });
+  });
+
+  onMount(() => {
+    suchfeld.focus();
+    if (!istTauri()) return;
+    import("@tauri-apps/api/app").then(
+      async ({ getVersion }) => (version = await getVersion()),
+    );
+    if (vordergrund) setzeImmerImVordergrund(true);
+    return aufGlobalenHotkey(fokussiereSuche);
+  });
+
+  function fokussiereSuche() {
+    suchfeld.focus();
+    suchfeld.select();
+  }
+
+  function waehle(id: string) {
+    ausgewaehlt = id;
+    volltextOffen = false;
+    suchfeld.focus();
+  }
+
+  async function oeffne(id: string) {
+    suche = "";
+    filter = null;
+    await tick();
+    waehle(id);
+  }
+
+  async function bewege(schritt: number) {
+    const ids = aktiv
+      ? treffer.map((tr) => tr.id)
+      : schnellzugriff.flatMap((g) => g.regeln.map((r) => r.id));
+    if (!ids.length) return;
+    const i = ids.indexOf(ausgewaehlt ?? "");
+    const neu = i < 0 ? 0 : Math.max(0, Math.min(ids.length - 1, i + schritt));
+    ausgewaehlt = ids[neu];
+    volltextOffen = false;
+    await tick();
+    liste
+      ?.querySelector(
+        '[aria-selected="true"], [aria-pressed="true"].schnell-chip',
+      )
+      ?.scrollIntoView({
+        block: "nearest",
+      });
+  }
+
+  function setzeFilter(f: Filter) {
+    filter = filter === f ? null : f;
+    suchfeld.focus();
   }
 
   function tasten(e: KeyboardEvent) {
-    if (e.ctrlKey && e.key.toLowerCase() === "l") {
+    const strg = e.ctrlKey || e.metaKey;
+    const taste = e.key.toLowerCase();
+    const imSuchfeld = document.activeElement === suchfeld;
+
+    if (hilfeOffen && (e.key === "Escape" || e.key === "?")) {
       e.preventDefault();
-      setzeSprache(sprache === "de" ? "en" : "de");
-    } else if (
-      (e.ctrlKey && e.key.toLowerCase() === "k") ||
-      (e.key === "/" && document.activeElement !== suchfeld)
-    ) {
-      e.preventDefault();
-      suchfeld.focus();
-      suchfeld.select();
-    } else if (e.key === "Escape") {
-      suche = "";
-      suchfeld.focus();
-    } else if (
-      e.key.length === 1 &&
-      !e.ctrlKey &&
-      !e.altKey &&
-      !e.metaKey &&
-      document.activeElement !== suchfeld
-    ) {
-      // Globaler Fokus-Fang: jedes Zeichen landet in der Suche
-      suchfeld.focus();
+      hilfeOffen = false;
+      return;
     }
+    if (strg && taste === "l") {
+      e.preventDefault();
+      sprache = andereSprache;
+    } else if (e.altKey && !strg && taste === "l") {
+      e.preventDefault();
+      zeigeAndere = !zeigeAndere;
+    } else if ((strg && taste === "k") || (e.key === "/" && !imSuchfeld)) {
+      e.preventDefault();
+      fokussiereSuche();
+    } else if (strg && (e.key === "+" || e.key === "=")) {
+      e.preventDefault();
+      zoom = Math.min(200, zoom + 10);
+    } else if (strg && e.key === "-") {
+      e.preventDefault();
+      zoom = Math.max(70, zoom - 10);
+    } else if (strg && e.key === "0") {
+      e.preventDefault();
+      zoom = 100;
+    } else if (e.altKey && e.shiftKey && /^Digit[1-8]$/.test(e.code)) {
+      e.preventDefault();
+      const n = Number(e.code.slice(5));
+      setzeFilter(n === 1 ? null : FILTER[n - 2]);
+    } else if (
+      e.key === "ArrowDown" ||
+      e.key === "ArrowUp" ||
+      e.key === "PageDown" ||
+      e.key === "PageUp"
+    ) {
+      e.preventDefault();
+      bewege({ ArrowDown: 1, ArrowUp: -1, PageDown: 8, PageUp: -8 }[e.key]!);
+    } else if (e.key === "Enter" && regel) {
+      e.preventDefault();
+      volltextOffen = !volltextOffen;
+    } else if (e.key === "Escape") {
+      e.preventDefault();
+      if (aktiv) {
+        suche = "";
+        filter = null;
+      } else if (volltextOffen) volltextOffen = false;
+      else ausgewaehlt = null;
+      fokussiereSuche();
+    } else if (e.key === "?" && !suche) {
+      e.preventDefault();
+      hilfeOffen = true;
+    } else if (e.key.length === 1 && !strg && !e.altKey && !imSuchfeld) {
+      suchfeld.focus(); // globaler Fokus-Fang: das Zeichen landet in der Suche
+    }
+  }
+
+  function hervorheben(
+    titel: string,
+    begriffe: string[],
+  ): { text: string; treffer: boolean }[] {
+    if (!begriffe.length) return [{ text: titel, treffer: false }];
+    return titel.split(/(\s+)/).map((wort) => {
+      const w = wort
+        .toLowerCase()
+        .normalize("NFD")
+        .replace(/\p{Diacritic}/gu, "");
+      return {
+        text: wort,
+        treffer: begriffe.some(
+          (b) => b.length > 1 && w.startsWith(b.slice(0, 3)),
+        ),
+      };
+    });
+  }
+
+  function umschaltenVordergrund() {
+    vordergrund = !vordergrund;
+    setzeImmerImVordergrund(vordergrund);
   }
 </script>
 
 <svelte:window onkeydown={tasten} />
 
-<main>
-  <header>
+<div class="app">
+  <header class="kopf">
     <input
       bind:this={suchfeld}
       bind:value={suche}
@@ -72,88 +233,265 @@
       class="suche"
       placeholder={t(sprache, "suche.platzhalter")}
       aria-label={t(sprache, "suche.label")}
+      aria-controls="trefferliste"
       autocomplete="off"
       spellcheck="false"
     />
     <div class="sprache" role="group" aria-label={t(sprache, "sprache.label")}>
-      <button
-        aria-pressed={sprache === "de"}
-        onclick={() => setzeSprache("de")}
-      >
+      <button aria-pressed={sprache === "de"} onclick={() => (sprache = "de")}>
         DE
       </button>
-      <button
-        aria-pressed={sprache === "en"}
-        onclick={() => setzeSprache("en")}
-      >
+      <button aria-pressed={sprache === "en"} onclick={() => (sprache = "en")}>
         EN
       </button>
     </div>
+    <button
+      class="symbol"
+      title={t(sprache, "ansicht.thema")}
+      aria-label={t(sprache, "ansicht.thema")}
+      onclick={() => (thema = thema === "dunkel" ? "hell" : "dunkel")}
+    >
+      {thema === "dunkel" ? "☀" : "☾"}
+    </button>
+    {#if istTauri()}
+      <button
+        class="symbol"
+        aria-pressed={vordergrund}
+        title={t(sprache, "ansicht.vordergrund")}
+        aria-label={t(sprache, "ansicht.vordergrund")}
+        onclick={umschaltenVordergrund}
+      >
+        ⇱
+      </button>
+    {/if}
+    <button
+      class="symbol"
+      title={t(sprache, "hilfe.titel")}
+      aria-label={t(sprache, "hilfe.titel")}
+      onclick={() => (hilfeOffen = !hilfeOffen)}
+    >
+      ?
+    </button>
   </header>
 
-  <section class="leer">
-    {#if suche}
-      <p>{t(sprache, "phase0.suche_folgt")}</p>
-    {:else}
-      <p>{t(sprache, "phase0.hinweis")}</p>
-      <p class="tasten">
-        <kbd>Strg</kbd>+<kbd>K</kbd>
-        {t(sprache, "taste.suche")} · <kbd>Strg</kbd>+<kbd>L</kbd>
-        {t(sprache, "taste.sprache")} · <kbd>Esc</kbd>
-        {t(sprache, "taste.leeren")}
-      </p>
-    {/if}
-  </section>
+  <nav class="filter" aria-label={t(sprache, "filter.label")}>
+    <button
+      class="chip"
+      aria-pressed={filter === null}
+      onclick={() => setzeFilter(null)}
+    >
+      {t(sprache, "filter.alle")}
+    </button>
+    {#each FILTER as f (f)}
+      <button
+        class="chip"
+        aria-pressed={filter === f}
+        disabled={anzahlJeFilter[f] === 0}
+        onclick={() => setzeFilter(f)}
+      >
+        {t(sprache, `filterchip.${f}`)}
+        <span class="anzahl">{anzahlJeFilter[f]}</span>
+      </button>
+    {/each}
+  </nav>
 
-  <footer>
-    <span>v{version}</span>
+  <main class="inhalt">
+    <section
+      class="liste"
+      id="trefferliste"
+      aria-label={t(sprache, "suche.label")}
+      bind:this={liste}
+    >
+      {#if aktiv}
+        <div role="listbox" aria-label={t(sprache, "suche.label")}>
+          {#each treffer as tr (tr.id)}
+            <button
+              role="option"
+              aria-selected={tr.id === ausgewaehlt}
+              class="treffer"
+              onclick={() => waehle(tr.id)}
+            >
+              <span class="titel">
+                {#each hervorheben(tr.titel, tr.begriffe) as teil, i (i)}{#if teil.treffer}<b>
+                      {teil.text}
+                    </b>{:else}{teil.text}{/if}{/each}
+              </span>
+              <span class="kat kat-{tr.kategorie}">
+                {t(sprache, `kategorie.${tr.kategorie}`)}
+              </span>
+            </button>
+          {:else}
+            <p class="leer">{t(sprache, "suche.keine_treffer")}</p>
+          {/each}
+        </div>
+      {:else}
+        <h2 class="start">{t(sprache, "start.titel")}</h2>
+        {#each schnellzugriff as gruppe (gruppe.kategorie)}
+          <h3 class="kat-{gruppe.kategorie}">
+            {t(
+              sprache,
+              gruppe.kategorie === "zustand"
+                ? "start.zustaende"
+                : "start.aktionen",
+            )}
+          </h3>
+          <div class="schnell">
+            {#each gruppe.regeln as r (r.id)}
+              <button
+                class="chip schnell-chip"
+                aria-pressed={r.id === ausgewaehlt}
+                onclick={() => waehle(r.id)}
+              >
+                {r.titel}
+              </button>
+            {/each}
+          </div>
+        {/each}
+      {/if}
+    </section>
+
+    <section class="detail" aria-live="polite">
+      {#if regel}
+        <RegelKarte
+          {regel}
+          {sprache}
+          andere={werke[andereSprache].regeln.get(regel.id)}
+          {zeigeAndere}
+          {volltextOffen}
+          titelVon={(id) => werk.regeln.get(id)?.titel}
+          {oeffne}
+          umschaltenVolltext={() => (volltextOffen = !volltextOffen)}
+        />
+      {/if}
+    </section>
+  </main>
+
+  <footer class="fuss">
+    <span>
+      v{version} · {werk.regeln.size}
+      {sprache === "de" ? "Regeln" : "rules"} · <kbd>?</kbd>
+    </span>
     <span>{t(sprache, "lizenz")}</span>
   </footer>
-</main>
+
+  {#if hilfeOffen}
+    <div class="hilfe" role="dialog" aria-label={t(sprache, "hilfe.titel")}>
+      <h2>{t(sprache, "hilfe.titel")}</h2>
+      <dl>
+        <dt>A–Z</dt>
+        <dd>{t(sprache, "taste.tippen")}</dd>
+        <dt><kbd>Strg</kbd>+<kbd>K</kbd> · <kbd>/</kbd></dt>
+        <dd>{t(sprache, "taste.suche")}</dd>
+        <dt><kbd>↑</kbd> <kbd>↓</kbd></dt>
+        <dd>{t(sprache, "taste.pfeile")}</dd>
+        <dt><kbd>Enter</kbd></dt>
+        <dd>{t(sprache, "taste.enter")}</dd>
+        <dt><kbd>Esc</kbd></dt>
+        <dd>{t(sprache, "taste.esc")}</dd>
+        <dt><kbd>Strg</kbd>+<kbd>L</kbd></dt>
+        <dd>{t(sprache, "taste.sprache")}</dd>
+        <dt><kbd>Alt</kbd>+<kbd>L</kbd></dt>
+        <dd>{t(sprache, "taste.andere")}</dd>
+        <dt><kbd>Alt</kbd>+<kbd>⇧</kbd>+<kbd>1–8</kbd></dt>
+        <dd>{t(sprache, "taste.filter")}</dd>
+        <dt><kbd>Strg</kbd>+<kbd>+</kbd> <kbd>-</kbd> <kbd>0</kbd></dt>
+        <dd>{t(sprache, "taste.zoom")}</dd>
+        <dt><kbd>Strg</kbd>+<kbd>Alt</kbd>+<kbd>R</kbd></dt>
+        <dd>{t(sprache, "taste.global")}</dd>
+        <dt>z: verg</dt>
+        <dd>{t(sprache, "taste.praefix")}</dd>
+      </dl>
+      <button onclick={() => (hilfeOffen = false)}>
+        {t(sprache, "hilfe.schliessen")} <kbd>Esc</kbd>
+      </button>
+    </div>
+  {/if}
+</div>
 
 <style>
   :global(:root) {
     --hg: #121212;
-    --hg-flaeche: #1e1e1e;
+    --hg-flaeche: #1f1f1f;
+    --hg-auswahl: #2c2a24;
     --text: #e8e6e3;
-    --text-leise: #a8a6a3;
+    --text-leise: #a9a7a3;
     --akzent: #f0b429;
     --rahmen: #3a3a3a;
+    --k-zustand: #ff8f8f;
+    --k-aktion: #7cc7ff;
+    --k-mechanik: #b7e07a;
+    --k-zauber: #d3a6ff;
+    --k-ausruestung: #f5c27a;
+    --k-waffenmeisterschaft: #ffb3d9;
     font-family: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
-    font-size: 17px;
     line-height: 1.5;
     color: var(--text);
     background: var(--hg);
+    color-scheme: dark;
   }
-  @media (prefers-color-scheme: light) {
-    :global(:root) {
-      --hg: #fafaf8;
-      --hg-flaeche: #ffffff;
-      --text: #1a1a1a;
-      --text-leise: #555;
-      --akzent: #8a5a00;
-      --rahmen: #c8c8c8;
-    }
+  :global(:root[data-thema="hell"]) {
+    --hg: #fafaf8;
+    --hg-flaeche: #efeee9;
+    --hg-auswahl: #fff3d1;
+    --text: #161616;
+    --text-leise: #545454;
+    --akzent: #8a5a00;
+    --rahmen: #c4c4c4;
+    --k-zustand: #b3261e;
+    --k-aktion: #0b5cad;
+    --k-mechanik: #3f6b00;
+    --k-zauber: #6b2fb3;
+    --k-ausruestung: #8a4b00;
+    --k-waffenmeisterschaft: #a1145f;
+    color-scheme: light;
   }
   :global(body) {
     margin: 0;
+    font-size: 1.0625rem;
   }
-  main {
+  :global(.kat-zustand) {
+    color: var(--k-zustand);
+  }
+  :global(.kat-aktion) {
+    color: var(--k-aktion);
+  }
+  :global(.kat-mechanik) {
+    color: var(--k-mechanik);
+  }
+  :global(.kat-zauber) {
+    color: var(--k-zauber);
+  }
+  :global(.kat-ausruestung) {
+    color: var(--k-ausruestung);
+  }
+  :global(.kat-waffenmeisterschaft) {
+    color: var(--k-waffenmeisterschaft);
+  }
+  :global(kbd) {
+    padding: 0 0.3em;
+    border: 1px solid var(--rahmen);
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 0.85em;
+  }
+
+  .app {
     display: grid;
-    grid-template-rows: auto 1fr auto;
-    min-height: 100vh;
+    grid-template-rows: auto auto 1fr auto;
+    height: 100vh;
+    overflow: hidden;
   }
-  header {
+  .kopf {
     display: flex;
-    gap: 0.75rem;
-    padding: 0.75rem 1rem;
-    border-bottom: 1px solid var(--rahmen);
+    gap: 0.5rem;
+    padding: 0.6rem 0.75rem 0.4rem;
   }
   .suche {
     flex: 1;
+    min-width: 0;
     font: inherit;
-    font-size: 1.25rem;
-    padding: 0.5rem 0.75rem;
+    font-size: 1.3rem;
+    padding: 0.45rem 0.75rem;
     color: var(--text);
     background: var(--hg-flaeche);
     border: 2px solid var(--rahmen);
@@ -166,13 +504,16 @@
   .sprache {
     display: flex;
   }
-  .sprache button {
+  .sprache button,
+  .symbol {
     font: inherit;
     font-weight: 700;
-    padding: 0 0.75rem;
+    min-width: 2.6rem;
+    padding: 0 0.6rem;
     color: var(--text-leise);
     background: var(--hg-flaeche);
     border: 2px solid var(--rahmen);
+    border-radius: 6px;
     cursor: pointer;
   }
   .sprache button:first-child {
@@ -182,28 +523,157 @@
     border-radius: 0 6px 6px 0;
     border-left: none;
   }
-  .sprache button[aria-pressed="true"] {
+  .sprache button[aria-pressed="true"],
+  .symbol[aria-pressed="true"] {
     color: var(--hg);
     background: var(--akzent);
     border-color: var(--akzent);
   }
-  .leer {
-    padding: 2rem 1rem;
-    color: var(--text-leise);
-    text-align: center;
+  .filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    padding: 0 0.75rem 0.5rem;
+    border-bottom: 1px solid var(--rahmen);
   }
-  kbd {
-    padding: 0 0.3em;
+  .chip {
+    font: inherit;
+    font-size: 0.85rem;
+    padding: 0.1rem 0.65rem;
+    color: var(--text);
+    background: var(--hg-flaeche);
     border: 1px solid var(--rahmen);
-    border-radius: 4px;
-    font-family: inherit;
+    border-radius: 999px;
+    cursor: pointer;
   }
-  footer {
+  .chip[aria-pressed="true"] {
+    color: var(--hg);
+    background: var(--akzent);
+    border-color: var(--akzent);
+  }
+  .chip:disabled {
+    opacity: 0.4;
+    cursor: default;
+  }
+  .anzahl {
+    opacity: 0.7;
+    font-size: 0.8em;
+  }
+  .inhalt {
+    display: grid;
+    grid-template-columns: minmax(16rem, 22rem) 1fr;
+    min-height: 0;
+  }
+  .liste,
+  .detail {
+    overflow-y: auto;
+    min-height: 0;
+  }
+  .liste {
+    border-right: 1px solid var(--rahmen);
+    padding: 0.35rem 0;
+  }
+  .detail {
+    padding: 1rem 1.5rem 2rem;
+  }
+  .treffer {
     display: flex;
     justify-content: space-between;
-    padding: 0.4rem 1rem;
+    align-items: baseline;
+    gap: 0.5rem;
+    width: 100%;
+    padding: 0.3rem 0.75rem;
+    font: inherit;
+    text-align: left;
+    color: var(--text);
+    background: none;
+    border: none;
+    border-left: 4px solid transparent;
+    cursor: pointer;
+  }
+  .treffer[aria-selected="true"] {
+    background: var(--hg-auswahl);
+    border-left-color: var(--akzent);
+  }
+  .treffer .titel b {
+    color: var(--akzent);
+  }
+  .kat {
+    font-size: 0.75rem;
+    white-space: nowrap;
+  }
+  .leer {
+    padding: 0.5rem 0.75rem;
+    color: var(--text-leise);
+  }
+  .start {
+    margin: 0.25rem 0.75rem;
     font-size: 0.8rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-leise);
+  }
+  h3 {
+    margin: 0.6rem 0.75rem 0.3rem;
+    font-size: 0.95rem;
+  }
+  .schnell {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+    padding: 0 0.75rem;
+  }
+  .fuss {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.3rem 0.75rem;
+    font-size: 0.75rem;
     color: var(--text-leise);
     border-top: 1px solid var(--rahmen);
+  }
+  .hilfe {
+    position: fixed;
+    top: 8%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(34rem, 90vw);
+    max-height: 84vh;
+    overflow-y: auto;
+    padding: 1rem 1.5rem;
+    background: var(--hg-flaeche);
+    border: 2px solid var(--akzent);
+    border-radius: 8px;
+    box-shadow: 0 8px 30px rgb(0 0 0 / 0.5);
+  }
+  .hilfe h2 {
+    margin-top: 0;
+  }
+  .hilfe dl {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.3rem 1rem;
+  }
+  .hilfe dd {
+    margin: 0;
+  }
+  .hilfe button {
+    font: inherit;
+    color: var(--text);
+    background: none;
+    border: 1px solid var(--rahmen);
+    border-radius: 6px;
+    padding: 0.2rem 0.75rem;
+    cursor: pointer;
+  }
+  @media (max-width: 900px) {
+    .inhalt {
+      grid-template-columns: 1fr;
+      grid-template-rows: minmax(8rem, 35%) 1fr;
+    }
+    .liste {
+      border-right: none;
+      border-bottom: 1px solid var(--rahmen);
+    }
   }
 </style>

@@ -16,3 +16,5 @@ data/custom_rules*.json
 data/szenen.json
 data/backup/
 data/.cache/
+test-results/
+playwright-report/
