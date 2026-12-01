@@ -61,7 +61,7 @@ Jede Phase endet mit etwas, das **am echten Spieltisch testbar** ist. Ab Phase 3
 
 **DoD:** Eine Hausregel lässt sich anlegen, ist sofort auffindbar und übersteht ein App-Update (neue .exe) ohne Verlust.
 
-## Phase 6 – Vollständige SRD-Daten DE + EN (4–6 Tage, parallel zu 4/5 möglich)
+## Phase 6 – Vollständige SRD-Daten DE + EN (4–6 Tage, parallel zu 4/5 möglich) ✅ v0.4.0 (ohne magische Gegenstände/Monster)
 
 - `tools/srd-import` (Python, PyMuPDF): beide PDFs → Rohtext je Abschnitt → Einträge
 - Automatische DE↔EN-Zuordnung (Position, strukturelle Merkmale), Prüfliste für Mehrdeutiges, `id-map.csv` final

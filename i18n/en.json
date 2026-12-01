@@ -101,5 +101,8 @@
   "haus.ungueltig_titel": "Invalid house rules (ignored)",
   "haus.ordner": "Open data folder",
   "taste.neu": "New house rule",
-  "taste.bearbeiten": "Edit house rule / add one to an SRD rule"
+  "taste.bearbeiten": "Edit house rule / add one to an SRD rule",
+  "zauber.konzentration": "Concentration",
+  "zauber.ritual": "Ritual",
+  "zauber.k": "C"
 }

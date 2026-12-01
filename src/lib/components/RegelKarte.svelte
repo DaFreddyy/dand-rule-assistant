@@ -74,6 +74,12 @@
   <header>
     <h1 id="karte-titel">{regel.titel}</h1>
     <span class="kategorie kat-{regel.kategorie}">{kategorieText}</span>
+    {#if regel.daten?.konzentration === true}<span class="badge zauber">
+        {t(sprache, "zauber.konzentration")}
+      </span>{/if}
+    {#if regel.daten?.ritual === true}<span class="badge zauber">
+        {t(sprache, "zauber.ritual")}
+      </span>{/if}
     <button class="aktion" title="Strg+E" onclick={bearbeiten}>
       {istHaus
         ? t(
@@ -250,6 +256,9 @@
   }
   .badge {
     color: var(--akzent);
+  }
+  .badge.zauber {
+    color: var(--k-zauber);
   }
   .leise {
     color: var(--text-leise);

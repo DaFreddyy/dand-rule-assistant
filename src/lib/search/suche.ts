@@ -35,6 +35,9 @@ export interface Treffer {
   kategorie: Kategorie;
   unterkategorie?: string;
   haus: boolean;
+  /** Zauber: Konzentration / Ritual */
+  konzentration?: boolean;
+  ritual?: boolean;
   score: number;
   /** normalisierte Suchbegriffe, die getroffen haben (für Hervorhebung) */
   begriffe: string[];
@@ -52,6 +55,8 @@ interface Dokument {
   kategorie: Kategorie;
   unterkategorie?: string;
   haus: boolean;
+  konzentration?: boolean;
+  ritual?: boolean;
 }
 
 export interface SuchOptionen {
@@ -62,18 +67,22 @@ export interface SuchOptionen {
 }
 
 export class RegelSuche {
-  private index: MiniSearch<Dokument>;
+  private _index: MiniSearch<Dokument> | null = null;
   private titelNorm = new Map<string, string>();
 
   constructor(
     readonly sprache: Sprache,
-    regeln: Regel[],
+    private regeln: Regel[],
     /** Titel derselben IDs in der anderen Sprache (für sprachübergreifende Suche) */
-    fremdtitel: Map<string, string> = new Map(),
+    private fremdtitel: Map<string, string> = new Map(),
     private synonyme: Record<string, string[]> = {},
-  ) {
-    const proc = (t: string) => normalisiere(t, sprache);
-    this.index = new MiniSearch<Dokument>({
+  ) {}
+
+  /** Baut den Index beim ersten Gebrauch (oder vorab per `vorbereiten()` im Leerlauf). */
+  private get index(): MiniSearch<Dokument> {
+    if (this._index) return this._index;
+    const proc = (t: string) => normalisiere(t, this.sprache);
+    const index = new MiniSearch<Dokument>({
       fields: [
         "titel",
         "aliase",
@@ -83,19 +92,26 @@ export class RegelSuche {
         "details",
         "titelTeile",
       ],
-      storeFields: ["titel", "kategorie", "unterkategorie", "haus"],
+      storeFields: [
+        "titel",
+        "kategorie",
+        "unterkategorie",
+        "haus",
+        "konzentration",
+        "ritual",
+      ],
       tokenize: tokenisiere,
       processTerm: proc,
       searchOptions: { processTerm: proc },
     });
-    this.index.addAll(
-      regeln.map((r) => {
+    index.addAll(
+      this.regeln.map((r) => {
         this.titelNorm.set(r.id, this.normText(r.titel));
         return {
           id: r.id,
           titel: r.titel,
           aliase: (r.aliase ?? []).join(" · "),
-          fremdtitel: fremdtitel.get(r.id) ?? "",
+          fremdtitel: this.fremdtitel.get(r.id) ?? "",
           tags: (r.tags ?? []).join(" "),
           kurzfassung: r.kurzfassung.join(" "),
           details: r.details ?? "",
@@ -103,9 +119,18 @@ export class RegelSuche {
           kategorie: r.kategorie,
           unterkategorie: r.unterkategorie,
           haus: r.quelle.typ === "custom",
+          konzentration: r.daten?.konzentration === true,
+          ritual: r.daten?.ritual === true,
         };
       }),
     );
+    this._index = index;
+    return index;
+  }
+
+  /** Index jetzt aufbauen (z. B. im Leerlauf), damit die erste Suche sofort antwortet. */
+  vorbereiten(): void {
+    void this.index;
   }
 
   get anzahl(): number {
@@ -208,6 +233,8 @@ export class RegelSuche {
       kategorie: r.kategorie as Kategorie,
       unterkategorie: r.unterkategorie as string | undefined,
       haus: r.haus as boolean,
+      konzentration: r.konzentration as boolean,
+      ritual: r.ritual as boolean,
       score: r.score,
       begriffe: r.terms,
     }));

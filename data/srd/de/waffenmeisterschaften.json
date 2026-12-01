@@ -1,0 +1,272 @@
+{
+  "schemaVersion": "1.1.0",
+  "quelle": "srd-5.2.1",
+  "sprache": "de",
+  "eintraege": [
+    {
+      "id": "srd521:mastery/cleave",
+      "titel": "Spalten",
+      "kategorie": "waffenmeisterschaft",
+      "unterkategorie": "Waffenmeisterschaft",
+      "kurzfassung": [
+        "Wenn du eine Kreatur mit einem Nahkampfangriffswurf triffst, den du mit dieser Waffe ausführst, kannst du mit der Waffe einen weiteren Nahkampfangriff auf…",
+        "Bei einem Treffer erleidet die Kreatur den Waffenschaden."
+      ],
+      "details": "Wenn du eine Kreatur mit einem Nahkampfangriffswurf triffst, den du mit dieser Waffe ausführst, kannst du mit der Waffe einen weiteren Nahkampfangriff auf eine zweite Kreatur im Abstand von bis zu 1,5 Metern von der ersten ausführen, sofern die zweite sich ebenfalls in Reichweite befindet. Bei einem Treffer erleidet die Kreatur den Waffenschaden. Du fügst dem Schaden jedoch nicht deinen Attributsmodifikator hinzu, sofern dieser Modifikator nicht negativ ist. Du kannst diesen zusätzlichen Angriff nur einmal pro Zug ausführen.",
+      "verweise": [
+        "srd521:weapon/greataxe",
+        "srd521:weapon/halberd"
+      ],
+      "daten": {
+        "waffen": [
+          "srd521:weapon/greataxe",
+          "srd521:weapon/halberd"
+        ]
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:mastery/graze",
+      "titel": "Streifen",
+      "kategorie": "waffenmeisterschaft",
+      "unterkategorie": "Waffenmeisterschaft",
+      "kurzfassung": [
+        "Wenn dein Angriffswurf mit dieser Waffe eine Kreatur verfehlt, kannst du der Kreatur Schaden in Höhe des Attributsmodifikators zufügen, den du für den…",
+        "Die Schadensart entspricht der Waffe."
+      ],
+      "details": "Wenn dein Angriffswurf mit dieser Waffe eine Kreatur verfehlt, kannst du der Kreatur Schaden in Höhe des Attributsmodifikators zufügen, den du für den Angriffswurf verwendet hast. Die Schadensart entspricht der Waffe. Der Schaden kann nur durch Erhöhen des Attributsmodifikators erhöht werden.",
+      "verweise": [
+        "srd521:weapon/glaive",
+        "srd521:weapon/greatsword"
+      ],
+      "daten": {
+        "waffen": [
+          "srd521:weapon/glaive",
+          "srd521:weapon/greatsword"
+        ]
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:mastery/nick",
+      "titel": "Einkerben",
+      "kategorie": "waffenmeisterschaft",
+      "unterkategorie": "Waffenmeisterschaft",
+      "kurzfassung": [
+        "Wenn du den zusätzlichen Angriff der Eigenschaft Leicht ausführst, kannst du dies als Teil der Angriffsaktion statt als Bonusaktion tun.",
+        "Du kannst diesen zusätzlichen Angriff nur einmal pro Zug ausführen."
+      ],
+      "details": "Wenn du den zusätzlichen Angriff der Eigenschaft Leicht ausführst, kannst du dies als Teil der Angriffsaktion statt als Bonusaktion tun. Du kannst diesen zusätzlichen Angriff nur einmal pro Zug ausführen.",
+      "verweise": [
+        "srd521:weapon/dagger",
+        "srd521:weapon/light-hammer",
+        "srd521:weapon/sickle",
+        "srd521:weapon/scimitar"
+      ],
+      "daten": {
+        "waffen": [
+          "srd521:weapon/dagger",
+          "srd521:weapon/light-hammer",
+          "srd521:weapon/sickle",
+          "srd521:weapon/scimitar"
+        ]
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:mastery/push",
+      "titel": "Stoßen",
+      "kategorie": "waffenmeisterschaft",
+      "unterkategorie": "Waffenmeisterschaft",
+      "kurzfassung": [
+        "Wenn du eine Kreatur mit dieser Waffe triffst, kannst du sie bis zu drei Meter weit in gerader Linie von dir wegstoßen, sofern sie von höchstens großer Größe…"
+      ],
+      "details": "Wenn du eine Kreatur mit dieser Waffe triffst, kannst du sie bis zu drei Meter weit in gerader Linie von dir wegstoßen, sofern sie von höchstens großer Größe ist.",
+      "verweise": [
+        "srd521:weapon/greatclub",
+        "srd521:weapon/pike",
+        "srd521:weapon/warhammer",
+        "srd521:weapon/heavy-crossbow"
+      ],
+      "daten": {
+        "waffen": [
+          "srd521:weapon/greatclub",
+          "srd521:weapon/pike",
+          "srd521:weapon/warhammer",
+          "srd521:weapon/heavy-crossbow"
+        ]
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:mastery/sap",
+      "titel": "Auslaugen",
+      "kategorie": "waffenmeisterschaft",
+      "unterkategorie": "Waffenmeisterschaft",
+      "kurzfassung": [
+        "Wenn du eine Kreatur mit dieser Waffe triffst, ist diese Kreatur bei ihrem nächsten Angriffswurf vor Beginn deines nächsten Zugs im Nachteil."
+      ],
+      "details": "Wenn du eine Kreatur mit dieser Waffe triffst, ist diese Kreatur bei ihrem nächsten Angriffswurf vor Beginn deines nächsten Zugs im Nachteil.",
+      "verweise": [
+        "srd521:weapon/mace",
+        "srd521:weapon/spear",
+        "srd521:weapon/flail",
+        "srd521:weapon/longsword",
+        "srd521:weapon/morningstar",
+        "srd521:weapon/war-pick"
+      ],
+      "daten": {
+        "waffen": [
+          "srd521:weapon/mace",
+          "srd521:weapon/spear",
+          "srd521:weapon/flail",
+          "srd521:weapon/longsword",
+          "srd521:weapon/morningstar",
+          "srd521:weapon/war-pick"
+        ]
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:mastery/slow",
+      "titel": "Verlangsamen",
+      "kategorie": "waffenmeisterschaft",
+      "unterkategorie": "Waffenmeisterschaft",
+      "kurzfassung": [
+        "Wenn du eine Kreatur mit dieser Waffe triffst und ihr Schaden zufügst, kannst du ihre Bewegungsrate bis zum Beginn deines nächsten Zugs um drei Meter…",
+        "Wird die Kreatur mehrfach von Waffen mit dieser Eigenschaft getroffen, so wird ihre Bewegungsrate dennoch nur um drei Meter verringert."
+      ],
+      "details": "Wenn du eine Kreatur mit dieser Waffe triffst und ihr Schaden zufügst, kannst du ihre Bewegungsrate bis zum Beginn deines nächsten Zugs um drei Meter verringern. Wird die Kreatur mehrfach von Waffen mit dieser Eigenschaft getroffen, so wird ihre Bewegungsrate dennoch nur um drei Meter verringert.",
+      "verweise": [
+        "srd521:weapon/club",
+        "srd521:weapon/javelin",
+        "srd521:weapon/light-crossbow",
+        "srd521:weapon/sling",
+        "srd521:weapon/whip",
+        "srd521:weapon/longbow",
+        "srd521:weapon/musket"
+      ],
+      "daten": {
+        "waffen": [
+          "srd521:weapon/club",
+          "srd521:weapon/javelin",
+          "srd521:weapon/light-crossbow",
+          "srd521:weapon/sling",
+          "srd521:weapon/whip",
+          "srd521:weapon/longbow",
+          "srd521:weapon/musket"
+        ]
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:mastery/topple",
+      "titel": "Umstoßen",
+      "kategorie": "waffenmeisterschaft",
+      "unterkategorie": "Waffenmeisterschaft",
+      "kurzfassung": [
+        "Wenn du eine Kreatur mit dieser Waffe triffst, kannst du sie zu einem Konstitutionsrettungswurf (SG 8 plus Attributsmodifikator für den Angriffswurf plus dein…",
+        "Misslingt der Wurf, so wird die Kreatur umgestoßen und hat den Zustand Liegend."
+      ],
+      "details": "Wenn du eine Kreatur mit dieser Waffe triffst, kannst du sie zu einem Konstitutionsrettungswurf (SG 8 plus Attributsmodifikator für den Angriffswurf plus dein Übungsbonus) zwingen. Misslingt der Wurf, so wird die Kreatur umgestoßen und hat den Zustand Liegend.",
+      "verweise": [
+        "srd521:weapon/quarterstaff",
+        "srd521:weapon/battleaxe",
+        "srd521:weapon/lance",
+        "srd521:weapon/maul",
+        "srd521:weapon/trident"
+      ],
+      "daten": {
+        "waffen": [
+          "srd521:weapon/quarterstaff",
+          "srd521:weapon/battleaxe",
+          "srd521:weapon/lance",
+          "srd521:weapon/maul",
+          "srd521:weapon/trident"
+        ]
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:mastery/vex",
+      "titel": "Plagen",
+      "kategorie": "waffenmeisterschaft",
+      "unterkategorie": "Waffenmeisterschaft",
+      "kurzfassung": [
+        "Wenn du eine Kreatur mit dieser Waffe triffst und ihr Schaden zufügst, bist du beim nächsten Angriffswurf gegen diese Kreatur vor Ende deines nächsten Zugs im…"
+      ],
+      "details": "Wenn du eine Kreatur mit dieser Waffe triffst und ihr Schaden zufügst, bist du beim nächsten Angriffswurf gegen diese Kreatur vor Ende deines nächsten Zugs im Vorteil.",
+      "verweise": [
+        "srd521:weapon/handaxe",
+        "srd521:weapon/dart",
+        "srd521:weapon/shortbow",
+        "srd521:weapon/rapier",
+        "srd521:weapon/shortsword",
+        "srd521:weapon/blowgun",
+        "srd521:weapon/hand-crossbow",
+        "srd521:weapon/pistol"
+      ],
+      "daten": {
+        "waffen": [
+          "srd521:weapon/handaxe",
+          "srd521:weapon/dart",
+          "srd521:weapon/shortbow",
+          "srd521:weapon/rapier",
+          "srd521:weapon/shortsword",
+          "srd521:weapon/blowgun",
+          "srd521:weapon/hand-crossbow",
+          "srd521:weapon/pistol"
+        ]
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    }
+  ]
+}

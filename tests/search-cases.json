@@ -26,7 +26,19 @@
     ["packen", "srd521:rule/grappling"],
     ["sturz", "srd521:hazard/falling"],
     ["komplett versch", "srd521:rule/heavily-obscured"],
-    ["z: bl", "srd521:condition/blinded"]
+    ["z: bl", "srd521:condition/blinded"],
+    ["feuerb", "srd521:spell/fireball"],
+    ["fireball", "srd521:spell/fireball"],
+    ["segnen", "srd521:spell/bless"],
+    ["wunden heil", "srd521:spell/cure-wounds"],
+    ["langschw", "srd521:weapon/longsword"],
+    ["auslaug", "srd521:mastery/sap"],
+    ["weitreichend", "srd521:property/reach"],
+    ["ritterr", "srd521:armor/plate-armor"],
+    ["krahenf", "srd521:item/caltrops"],
+    ["diebeswerk", "srd521:tool/thieves-tools"],
+    ["zb: feuerb", "srd521:spell/fireball"],
+    ["w: plag", "srd521:mastery/vex"]
   ],
   "en": [
     ["pois", "srd521:condition/poisoned"],
@@ -46,6 +58,16 @@
     ["grappling", "srd521:rule/grappling"],
     ["long jump", "srd521:rule/long-jump"],
     ["exhaus", "srd521:condition/exhaustion"],
-    ["c: bl", "srd521:condition/blinded"]
+    ["c: bl", "srd521:condition/blinded"],
+    ["firebal", "srd521:spell/fireball"],
+    ["feuerball", "srd521:spell/fireball"],
+    ["bless", "srd521:spell/bless"],
+    ["longsw", "srd521:weapon/longsword"],
+    ["sap", "srd521:mastery/sap"],
+    ["plate armor", "srd521:armor/plate-armor"],
+    ["caltrops", "srd521:item/caltrops"],
+    ["thieves", "srd521:tool/thieves-tools"],
+    ["s: fireb", "srd521:spell/fireball"],
+    ["w: vex", "srd521:mastery/vex"]
   ]
 }

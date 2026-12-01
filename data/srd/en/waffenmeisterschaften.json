@@ -1,0 +1,272 @@
+{
+  "schemaVersion": "1.1.0",
+  "quelle": "srd-5.2.1",
+  "sprache": "en",
+  "eintraege": [
+    {
+      "id": "srd521:mastery/cleave",
+      "titel": "Cleave",
+      "kategorie": "waffenmeisterschaft",
+      "unterkategorie": "Weapon Mastery",
+      "kurzfassung": [
+        "If you hit a creature with a melee attack roll using this weapon, you can make a melee attack roll with the weapon against a second creature within 5 feet of…",
+        "On a hit, the second creature takes the weapon's damage, but don't add your ability modifier to that damage unless that modifier is negative."
+      ],
+      "details": "If you hit a creature with a melee attack roll using this weapon, you can make a melee attack roll with the weapon against a second creature within 5 feet of the first that is also within your reach. On a hit, the second creature takes the weapon's damage, but don't add your ability modifier to that damage unless that modifier is negative. You can make this extra attack only once per turn.",
+      "verweise": [
+        "srd521:weapon/greataxe",
+        "srd521:weapon/halberd"
+      ],
+      "daten": {
+        "waffen": [
+          "srd521:weapon/greataxe",
+          "srd521:weapon/halberd"
+        ]
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:mastery/graze",
+      "titel": "Graze",
+      "kategorie": "waffenmeisterschaft",
+      "unterkategorie": "Weapon Mastery",
+      "kurzfassung": [
+        "If your attack roll with this weapon misses a creature, you can deal damage to that creature equal to the ability modifier you used to make the attack roll.",
+        "This damage is the same type dealt by the weapon, and the damage can be increased only by increasing the ability modifier."
+      ],
+      "details": "If your attack roll with this weapon misses a creature, you can deal damage to that creature equal to the ability modifier you used to make the attack roll. This damage is the same type dealt by the weapon, and the damage can be increased only by increasing the ability modifier.",
+      "verweise": [
+        "srd521:weapon/glaive",
+        "srd521:weapon/greatsword"
+      ],
+      "daten": {
+        "waffen": [
+          "srd521:weapon/glaive",
+          "srd521:weapon/greatsword"
+        ]
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:mastery/nick",
+      "titel": "Nick",
+      "kategorie": "waffenmeisterschaft",
+      "unterkategorie": "Weapon Mastery",
+      "kurzfassung": [
+        "When you make the extra attack of the Light property, you can make it as part of the Attack action instead of as a Bonus Action.",
+        "You can make this extra attack only once per turn."
+      ],
+      "details": "When you make the extra attack of the Light property, you can make it as part of the Attack action instead of as a Bonus Action. You can make this extra attack only once per turn.",
+      "verweise": [
+        "srd521:weapon/dagger",
+        "srd521:weapon/light-hammer",
+        "srd521:weapon/sickle",
+        "srd521:weapon/scimitar"
+      ],
+      "daten": {
+        "waffen": [
+          "srd521:weapon/dagger",
+          "srd521:weapon/light-hammer",
+          "srd521:weapon/sickle",
+          "srd521:weapon/scimitar"
+        ]
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:mastery/push",
+      "titel": "Push",
+      "kategorie": "waffenmeisterschaft",
+      "unterkategorie": "Weapon Mastery",
+      "kurzfassung": [
+        "If you hit a creature with this weapon, you can push the creature up to 10 feet straight away from yourself if it is Large or smaller."
+      ],
+      "details": "If you hit a creature with this weapon, you can push the creature up to 10 feet straight away from yourself if it is Large or smaller.",
+      "verweise": [
+        "srd521:weapon/greatclub",
+        "srd521:weapon/pike",
+        "srd521:weapon/warhammer",
+        "srd521:weapon/heavy-crossbow"
+      ],
+      "daten": {
+        "waffen": [
+          "srd521:weapon/greatclub",
+          "srd521:weapon/pike",
+          "srd521:weapon/warhammer",
+          "srd521:weapon/heavy-crossbow"
+        ]
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:mastery/sap",
+      "titel": "Sap",
+      "kategorie": "waffenmeisterschaft",
+      "unterkategorie": "Weapon Mastery",
+      "kurzfassung": [
+        "If you hit a creature with this weapon, that creature has Disadvantage on its next attack roll before the start of your next turn."
+      ],
+      "details": "If you hit a creature with this weapon, that creature has Disadvantage on its next attack roll before the start of your next turn.",
+      "verweise": [
+        "srd521:weapon/mace",
+        "srd521:weapon/spear",
+        "srd521:weapon/flail",
+        "srd521:weapon/longsword",
+        "srd521:weapon/morningstar",
+        "srd521:weapon/war-pick"
+      ],
+      "daten": {
+        "waffen": [
+          "srd521:weapon/mace",
+          "srd521:weapon/spear",
+          "srd521:weapon/flail",
+          "srd521:weapon/longsword",
+          "srd521:weapon/morningstar",
+          "srd521:weapon/war-pick"
+        ]
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:mastery/slow",
+      "titel": "Slow",
+      "kategorie": "waffenmeisterschaft",
+      "unterkategorie": "Weapon Mastery",
+      "kurzfassung": [
+        "If you hit a creature with this weapon and deal damage to it, you can reduce its Speed by 10 feet until the start of your next turn.",
+        "If the creature is hit more than once by weapons that have this property, the Speed reduction doesn't exceed 10 feet."
+      ],
+      "details": "If you hit a creature with this weapon and deal damage to it, you can reduce its Speed by 10 feet until the start of your next turn. If the creature is hit more than once by weapons that have this property, the Speed reduction doesn't exceed 10 feet.",
+      "verweise": [
+        "srd521:weapon/club",
+        "srd521:weapon/javelin",
+        "srd521:weapon/light-crossbow",
+        "srd521:weapon/sling",
+        "srd521:weapon/whip",
+        "srd521:weapon/longbow",
+        "srd521:weapon/musket"
+      ],
+      "daten": {
+        "waffen": [
+          "srd521:weapon/club",
+          "srd521:weapon/javelin",
+          "srd521:weapon/light-crossbow",
+          "srd521:weapon/sling",
+          "srd521:weapon/whip",
+          "srd521:weapon/longbow",
+          "srd521:weapon/musket"
+        ]
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:mastery/topple",
+      "titel": "Topple",
+      "kategorie": "waffenmeisterschaft",
+      "unterkategorie": "Weapon Mastery",
+      "kurzfassung": [
+        "If you hit a creature with this weapon, you can force the creature to make a Constitution saving throw (DC 8 plus the ability modifier used to make the attack…",
+        "On a failed save, the creature has the Prone condition."
+      ],
+      "details": "If you hit a creature with this weapon, you can force the creature to make a Constitution saving throw (DC 8 plus the ability modifier used to make the attack roll and your Proficiency Bonus). On a failed save, the creature has the Prone condition.",
+      "verweise": [
+        "srd521:weapon/quarterstaff",
+        "srd521:weapon/battleaxe",
+        "srd521:weapon/lance",
+        "srd521:weapon/maul",
+        "srd521:weapon/trident"
+      ],
+      "daten": {
+        "waffen": [
+          "srd521:weapon/quarterstaff",
+          "srd521:weapon/battleaxe",
+          "srd521:weapon/lance",
+          "srd521:weapon/maul",
+          "srd521:weapon/trident"
+        ]
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:mastery/vex",
+      "titel": "Vex",
+      "kategorie": "waffenmeisterschaft",
+      "unterkategorie": "Weapon Mastery",
+      "kurzfassung": [
+        "If you hit a creature with this weapon and deal damage to the creature, you have Advantage on your next attack roll against that creature before the end of…"
+      ],
+      "details": "If you hit a creature with this weapon and deal damage to the creature, you have Advantage on your next attack roll against that creature before the end of your next turn.",
+      "verweise": [
+        "srd521:weapon/handaxe",
+        "srd521:weapon/dart",
+        "srd521:weapon/shortbow",
+        "srd521:weapon/rapier",
+        "srd521:weapon/shortsword",
+        "srd521:weapon/blowgun",
+        "srd521:weapon/hand-crossbow",
+        "srd521:weapon/pistol"
+      ],
+      "daten": {
+        "waffen": [
+          "srd521:weapon/handaxe",
+          "srd521:weapon/dart",
+          "srd521:weapon/shortbow",
+          "srd521:weapon/rapier",
+          "srd521:weapon/shortsword",
+          "srd521:weapon/blowgun",
+          "srd521:weapon/hand-crossbow",
+          "srd521:weapon/pistol"
+        ]
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    }
+  ]
+}

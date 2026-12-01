@@ -101,5 +101,8 @@
   "haus.ungueltig_titel": "Ungültige Hausregeln (werden ignoriert)",
   "haus.ordner": "Datenordner öffnen",
   "taste.neu": "Neue Hausregel",
-  "taste.bearbeiten": "Hausregel bearbeiten / zu SRD-Regel anlegen"
+  "taste.bearbeiten": "Hausregel bearbeiten / zu SRD-Regel anlegen",
+  "zauber.konzentration": "Konzentration",
+  "zauber.ritual": "Ritual",
+  "zauber.k": "K"
 }

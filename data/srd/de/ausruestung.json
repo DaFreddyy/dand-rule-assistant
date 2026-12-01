@@ -1,0 +1,5480 @@
+{
+  "schemaVersion": "1.1.0",
+  "quelle": "srd-5.2.1",
+  "sprache": "de",
+  "eintraege": [
+    {
+      "id": "srd521:weapon/club",
+      "titel": "Knüppel",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Einfache Nahkampfwaffen",
+      "kurzfassung": [
+        "Schaden: 1W4 Wucht",
+        "Eigenschaften: Leicht",
+        "Meisterschaft Verlangsamen: Wenn du eine Kreatur mit dieser Waffe triffst und ihr Schaden zufügst, kannst du ihre Bewegungsrate bis zum Beginn deines nächsten…",
+        "Gewicht: 1 kg · Kosten: 1 SM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W4 Wucht"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Leicht"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Verlangsamen"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "1 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "1 SM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/light",
+        "srd521:mastery/slow"
+      ],
+      "daten": {
+        "typ": "Einfache Nahkampfwaffen",
+        "schaden": "1W4 Wucht",
+        "eigenschaften": [
+          "Leicht"
+        ],
+        "meisterschaft": "srd521:mastery/slow",
+        "gewicht": "1 kg",
+        "kosten": "1 SM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/dagger",
+      "titel": "Dolch",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Einfache Nahkampfwaffen",
+      "kurzfassung": [
+        "Schaden: 1W4 Stich",
+        "Eigenschaften: Finesse, Leicht, Wurfwaffe (Reichweite 6/18)",
+        "Meisterschaft Einkerben: Wenn du den zusätzlichen Angriff der Eigenschaft Leicht ausführst, kannst du dies als Teil der Angriffsaktion statt als Bonusaktion…",
+        "Gewicht: 0,5 kg · Kosten: 2 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W4 Stich"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Finesse, Leicht, Wurfwaffe (Reichweite 6/18)"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Einkerben"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "0,5 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "2 GM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/finesse",
+        "srd521:property/light",
+        "srd521:property/thrown",
+        "srd521:property/range",
+        "srd521:mastery/nick"
+      ],
+      "daten": {
+        "typ": "Einfache Nahkampfwaffen",
+        "schaden": "1W4 Stich",
+        "eigenschaften": [
+          "Finesse",
+          "Leicht",
+          "Wurfwaffe (Reichweite 6/18)"
+        ],
+        "meisterschaft": "srd521:mastery/nick",
+        "gewicht": "0,5 kg",
+        "kosten": "2 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/greatclub",
+      "titel": "Zweihandknüppel",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Einfache Nahkampfwaffen",
+      "kurzfassung": [
+        "Schaden: 1W8 Wucht",
+        "Eigenschaften: Zweihändig",
+        "Meisterschaft Stoßen: Wenn du eine Kreatur mit dieser Waffe triffst, kannst du sie bis zu drei Meter weit in gerader Linie von dir wegstoßen, sofern sie von…",
+        "Gewicht: 5 kg · Kosten: 2 SM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W8 Wucht"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Zweihändig"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Stoßen"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "5 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "2 SM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/two-handed",
+        "srd521:mastery/push"
+      ],
+      "daten": {
+        "typ": "Einfache Nahkampfwaffen",
+        "schaden": "1W8 Wucht",
+        "eigenschaften": [
+          "Zweihändig"
+        ],
+        "meisterschaft": "srd521:mastery/push",
+        "gewicht": "5 kg",
+        "kosten": "2 SM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/handaxe",
+      "titel": "Beil",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Einfache Nahkampfwaffen",
+      "kurzfassung": [
+        "Schaden: 1W6 Hieb",
+        "Eigenschaften: Leicht, Wurfwaffe (Reichweite 6/18)",
+        "Meisterschaft Plagen: Wenn du eine Kreatur mit dieser Waffe triffst und ihr Schaden zufügst, bist du beim nächsten Angriffswurf gegen diese Kreatur vor Ende…",
+        "Gewicht: 1 kg · Kosten: 5 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W6 Hieb"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Leicht, Wurfwaffe (Reichweite 6/18)"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Plagen"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "1 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "5 GM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/light",
+        "srd521:property/thrown",
+        "srd521:property/range",
+        "srd521:mastery/vex"
+      ],
+      "daten": {
+        "typ": "Einfache Nahkampfwaffen",
+        "schaden": "1W6 Hieb",
+        "eigenschaften": [
+          "Leicht",
+          "Wurfwaffe (Reichweite 6/18)"
+        ],
+        "meisterschaft": "srd521:mastery/vex",
+        "gewicht": "1 kg",
+        "kosten": "5 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/javelin",
+      "titel": "Wurfspeer",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Einfache Nahkampfwaffen",
+      "kurzfassung": [
+        "Schaden: 1W6 Stich",
+        "Eigenschaften: Wurfwaffe (Reichweite 9/36)",
+        "Meisterschaft Verlangsamen: Wenn du eine Kreatur mit dieser Waffe triffst und ihr Schaden zufügst, kannst du ihre Bewegungsrate bis zum Beginn deines nächsten…",
+        "Gewicht: 1 kg · Kosten: 5 SM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W6 Stich"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Wurfwaffe (Reichweite 9/36)"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Verlangsamen"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "1 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "5 SM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/thrown",
+        "srd521:property/range",
+        "srd521:mastery/slow"
+      ],
+      "daten": {
+        "typ": "Einfache Nahkampfwaffen",
+        "schaden": "1W6 Stich",
+        "eigenschaften": [
+          "Wurfwaffe (Reichweite 9/36)"
+        ],
+        "meisterschaft": "srd521:mastery/slow",
+        "gewicht": "1 kg",
+        "kosten": "5 SM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/light-hammer",
+      "titel": "Leichter Hammer",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Einfache Nahkampfwaffen",
+      "kurzfassung": [
+        "Schaden: 1W4 Wucht",
+        "Eigenschaften: Leicht, Wurfwaffe (Reichweite 6/18)",
+        "Meisterschaft Einkerben: Wenn du den zusätzlichen Angriff der Eigenschaft Leicht ausführst, kannst du dies als Teil der Angriffsaktion statt als Bonusaktion…",
+        "Gewicht: 1 kg · Kosten: 2 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W4 Wucht"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Leicht, Wurfwaffe (Reichweite 6/18)"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Einkerben"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "1 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "2 GM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/light",
+        "srd521:property/thrown",
+        "srd521:property/range",
+        "srd521:mastery/nick"
+      ],
+      "daten": {
+        "typ": "Einfache Nahkampfwaffen",
+        "schaden": "1W4 Wucht",
+        "eigenschaften": [
+          "Leicht",
+          "Wurfwaffe (Reichweite 6/18)"
+        ],
+        "meisterschaft": "srd521:mastery/nick",
+        "gewicht": "1 kg",
+        "kosten": "2 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/mace",
+      "titel": "Streitkolben",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Einfache Nahkampfwaffen",
+      "kurzfassung": [
+        "Schaden: 1W6 Wucht",
+        "Meisterschaft Auslaugen: Wenn du eine Kreatur mit dieser Waffe triffst, ist diese Kreatur bei ihrem nächsten Angriffswurf vor Beginn deines nächsten Zugs im…",
+        "Gewicht: 2 kg · Kosten: 5 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W6 Wucht"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "–"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Auslaugen"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "2 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "5 GM"
+        }
+      ],
+      "verweise": [
+        "srd521:mastery/sap"
+      ],
+      "daten": {
+        "typ": "Einfache Nahkampfwaffen",
+        "schaden": "1W6 Wucht",
+        "eigenschaften": [],
+        "meisterschaft": "srd521:mastery/sap",
+        "gewicht": "2 kg",
+        "kosten": "5 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/quarterstaff",
+      "titel": "Kampfstab",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Einfache Nahkampfwaffen",
+      "kurzfassung": [
+        "Schaden: 1W6 Wucht",
+        "Eigenschaften: Vielseitig (1W8)",
+        "Meisterschaft Umstoßen: Wenn du eine Kreatur mit dieser Waffe triffst, kannst du sie zu einem Konstitutionsrettungswurf (SG 8 plus Attributsmodifikator für…",
+        "Gewicht: 2 kg · Kosten: 2 SM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W6 Wucht"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Vielseitig (1W8)"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Umstoßen"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "2 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "2 SM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/versatile",
+        "srd521:mastery/topple"
+      ],
+      "daten": {
+        "typ": "Einfache Nahkampfwaffen",
+        "schaden": "1W6 Wucht",
+        "eigenschaften": [
+          "Vielseitig (1W8)"
+        ],
+        "meisterschaft": "srd521:mastery/topple",
+        "gewicht": "2 kg",
+        "kosten": "2 SM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/sickle",
+      "titel": "Sichel",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Einfache Nahkampfwaffen",
+      "kurzfassung": [
+        "Schaden: 1W4 Hieb",
+        "Eigenschaften: Leicht",
+        "Meisterschaft Einkerben: Wenn du den zusätzlichen Angriff der Eigenschaft Leicht ausführst, kannst du dies als Teil der Angriffsaktion statt als Bonusaktion…",
+        "Gewicht: 1 kg · Kosten: 1 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W4 Hieb"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Leicht"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Einkerben"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "1 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "1 GM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/light",
+        "srd521:mastery/nick"
+      ],
+      "daten": {
+        "typ": "Einfache Nahkampfwaffen",
+        "schaden": "1W4 Hieb",
+        "eigenschaften": [
+          "Leicht"
+        ],
+        "meisterschaft": "srd521:mastery/nick",
+        "gewicht": "1 kg",
+        "kosten": "1 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/spear",
+      "titel": "Speer",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Einfache Nahkampfwaffen",
+      "kurzfassung": [
+        "Schaden: 1W6 Stich",
+        "Eigenschaften: Vielseitig (1W8), Wurfwaffe (Reichweite 6/18)",
+        "Meisterschaft Auslaugen: Wenn du eine Kreatur mit dieser Waffe triffst, ist diese Kreatur bei ihrem nächsten Angriffswurf vor Beginn deines nächsten Zugs im…",
+        "Gewicht: 1,5 kg · Kosten: 1 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W6 Stich"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Vielseitig (1W8), Wurfwaffe (Reichweite 6/18)"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Auslaugen"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "1,5 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "1 GM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/versatile",
+        "srd521:property/thrown",
+        "srd521:property/range",
+        "srd521:mastery/sap"
+      ],
+      "daten": {
+        "typ": "Einfache Nahkampfwaffen",
+        "schaden": "1W6 Stich",
+        "eigenschaften": [
+          "Vielseitig (1W8)",
+          "Wurfwaffe (Reichweite 6/18)"
+        ],
+        "meisterschaft": "srd521:mastery/sap",
+        "gewicht": "1,5 kg",
+        "kosten": "1 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/dart",
+      "titel": "Wurfpfeil",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Einfache Fernkampfwaffen",
+      "kurzfassung": [
+        "Schaden: 1W4 Stich",
+        "Eigenschaften: Finesse, Wurfwaffe (Reichweite 6/18)",
+        "Meisterschaft Plagen: Wenn du eine Kreatur mit dieser Waffe triffst und ihr Schaden zufügst, bist du beim nächsten Angriffswurf gegen diese Kreatur vor Ende…",
+        "Gewicht: 125 g · Kosten: 5 KM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W4 Stich"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Finesse, Wurfwaffe (Reichweite 6/18)"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Plagen"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "125 g"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "5 KM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/finesse",
+        "srd521:property/thrown",
+        "srd521:property/range",
+        "srd521:mastery/vex"
+      ],
+      "daten": {
+        "typ": "Einfache Fernkampfwaffen",
+        "schaden": "1W4 Stich",
+        "eigenschaften": [
+          "Finesse",
+          "Wurfwaffe (Reichweite 6/18)"
+        ],
+        "meisterschaft": "srd521:mastery/vex",
+        "gewicht": "125 g",
+        "kosten": "5 KM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/light-crossbow",
+      "titel": "Leichte Armbrust",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Einfache Fernkampfwaffen",
+      "kurzfassung": [
+        "Schaden: 1W8 Stich",
+        "Eigenschaften: Geschosse (Reichweite 24/96, Bolzen), Laden, Zweihändig",
+        "Meisterschaft Verlangsamen: Wenn du eine Kreatur mit dieser Waffe triffst und ihr Schaden zufügst, kannst du ihre Bewegungsrate bis zum Beginn deines nächsten…",
+        "Gewicht: 2,5 kg · Kosten: 25 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W8 Stich"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Geschosse (Reichweite 24/96, Bolzen), Laden, Zweihändig"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Verlangsamen"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "2,5 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "25 GM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/ammunition",
+        "srd521:property/range",
+        "srd521:property/loading",
+        "srd521:property/two-handed",
+        "srd521:mastery/slow"
+      ],
+      "daten": {
+        "typ": "Einfache Fernkampfwaffen",
+        "schaden": "1W8 Stich",
+        "eigenschaften": [
+          "Geschosse (Reichweite 24/96, Bolzen)",
+          "Laden",
+          "Zweihändig"
+        ],
+        "meisterschaft": "srd521:mastery/slow",
+        "gewicht": "2,5 kg",
+        "kosten": "25 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/shortbow",
+      "titel": "Kurzbogen",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Einfache Fernkampfwaffen",
+      "kurzfassung": [
+        "Schaden: 1W6 Stich",
+        "Eigenschaften: Geschosse (Reichweite 24/96, Pfeil), Zweihändig",
+        "Meisterschaft Plagen: Wenn du eine Kreatur mit dieser Waffe triffst und ihr Schaden zufügst, bist du beim nächsten Angriffswurf gegen diese Kreatur vor Ende…",
+        "Gewicht: 1 kg · Kosten: 25 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W6 Stich"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Geschosse (Reichweite 24/96, Pfeil), Zweihändig"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Plagen"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "1 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "25 GM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/ammunition",
+        "srd521:property/range",
+        "srd521:property/two-handed",
+        "srd521:mastery/vex"
+      ],
+      "daten": {
+        "typ": "Einfache Fernkampfwaffen",
+        "schaden": "1W6 Stich",
+        "eigenschaften": [
+          "Geschosse (Reichweite 24/96, Pfeil)",
+          "Zweihändig"
+        ],
+        "meisterschaft": "srd521:mastery/vex",
+        "gewicht": "1 kg",
+        "kosten": "25 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/sling",
+      "titel": "Schleuder",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Einfache Fernkampfwaffen",
+      "kurzfassung": [
+        "Schaden: 1W4 Wucht",
+        "Eigenschaften: Geschosse (Reichweite 9/36, Kugel)",
+        "Meisterschaft Verlangsamen: Wenn du eine Kreatur mit dieser Waffe triffst und ihr Schaden zufügst, kannst du ihre Bewegungsrate bis zum Beginn deines nächsten…",
+        "Gewicht: − · Kosten: 1 SM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W4 Wucht"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Geschosse (Reichweite 9/36, Kugel)"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Verlangsamen"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "−"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "1 SM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/ammunition",
+        "srd521:property/range",
+        "srd521:mastery/slow"
+      ],
+      "daten": {
+        "typ": "Einfache Fernkampfwaffen",
+        "schaden": "1W4 Wucht",
+        "eigenschaften": [
+          "Geschosse (Reichweite 9/36, Kugel)"
+        ],
+        "meisterschaft": "srd521:mastery/slow",
+        "gewicht": "−",
+        "kosten": "1 SM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/battleaxe",
+      "titel": "Streitaxt",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Nahkampf-Kriegswaffen",
+      "kurzfassung": [
+        "Schaden: 1W8 Hieb",
+        "Eigenschaften: Vielseitig (1W10)",
+        "Meisterschaft Umstoßen: Wenn du eine Kreatur mit dieser Waffe triffst, kannst du sie zu einem Konstitutionsrettungswurf (SG 8 plus Attributsmodifikator für…",
+        "Gewicht: 2 kg · Kosten: 10 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W8 Hieb"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Vielseitig (1W10)"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Umstoßen"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "2 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "10 GM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/versatile",
+        "srd521:mastery/topple"
+      ],
+      "daten": {
+        "typ": "Nahkampf-Kriegswaffen",
+        "schaden": "1W8 Hieb",
+        "eigenschaften": [
+          "Vielseitig (1W10)"
+        ],
+        "meisterschaft": "srd521:mastery/topple",
+        "gewicht": "2 kg",
+        "kosten": "10 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/flail",
+      "titel": "Flegel",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Nahkampf-Kriegswaffen",
+      "kurzfassung": [
+        "Schaden: 1W8 Wucht",
+        "Meisterschaft Auslaugen: Wenn du eine Kreatur mit dieser Waffe triffst, ist diese Kreatur bei ihrem nächsten Angriffswurf vor Beginn deines nächsten Zugs im…",
+        "Gewicht: 1 kg · Kosten: 10 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W8 Wucht"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "–"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Auslaugen"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "1 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "10 GM"
+        }
+      ],
+      "verweise": [
+        "srd521:mastery/sap"
+      ],
+      "daten": {
+        "typ": "Nahkampf-Kriegswaffen",
+        "schaden": "1W8 Wucht",
+        "eigenschaften": [],
+        "meisterschaft": "srd521:mastery/sap",
+        "gewicht": "1 kg",
+        "kosten": "10 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/glaive",
+      "titel": "Glefe",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Nahkampf-Kriegswaffen",
+      "kurzfassung": [
+        "Schaden: 1W10 Hieb",
+        "Eigenschaften: Schwer, Weitreichend, Zweihändig",
+        "Meisterschaft Streifen: Wenn dein Angriffswurf mit dieser Waffe eine Kreatur verfehlt, kannst du der Kreatur Schaden in Höhe des Attributsmodifikators…",
+        "Gewicht: 3 kg · Kosten: 20 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W10 Hieb"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Schwer, Weitreichend, Zweihändig"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Streifen"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "3 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "20 GM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/heavy",
+        "srd521:property/reach",
+        "srd521:property/two-handed",
+        "srd521:mastery/graze"
+      ],
+      "daten": {
+        "typ": "Nahkampf-Kriegswaffen",
+        "schaden": "1W10 Hieb",
+        "eigenschaften": [
+          "Schwer",
+          "Weitreichend",
+          "Zweihändig"
+        ],
+        "meisterschaft": "srd521:mastery/graze",
+        "gewicht": "3 kg",
+        "kosten": "20 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/greataxe",
+      "titel": "Zweihandaxt",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Nahkampf-Kriegswaffen",
+      "kurzfassung": [
+        "Schaden: 1W12 Hieb",
+        "Eigenschaften: Schwer, Zweihändig",
+        "Meisterschaft Spalten: Wenn du eine Kreatur mit einem Nahkampfangriffswurf triffst, den du mit dieser Waffe ausführst, kannst du mit der Waffe einen weiteren…",
+        "Gewicht: 3,5 kg · Kosten: 30 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W12 Hieb"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Schwer, Zweihändig"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Spalten"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "3,5 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "30 GM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/heavy",
+        "srd521:property/two-handed",
+        "srd521:mastery/cleave"
+      ],
+      "daten": {
+        "typ": "Nahkampf-Kriegswaffen",
+        "schaden": "1W12 Hieb",
+        "eigenschaften": [
+          "Schwer",
+          "Zweihändig"
+        ],
+        "meisterschaft": "srd521:mastery/cleave",
+        "gewicht": "3,5 kg",
+        "kosten": "30 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/greatsword",
+      "titel": "Zweihandschwert",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Nahkampf-Kriegswaffen",
+      "kurzfassung": [
+        "Schaden: 2W6 Hieb",
+        "Eigenschaften: Schwer, Zweihändig",
+        "Meisterschaft Streifen: Wenn dein Angriffswurf mit dieser Waffe eine Kreatur verfehlt, kannst du der Kreatur Schaden in Höhe des Attributsmodifikators…",
+        "Gewicht: 3 kg · Kosten: 50 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "2W6 Hieb"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Schwer, Zweihändig"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Streifen"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "3 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "50 GM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/heavy",
+        "srd521:property/two-handed",
+        "srd521:mastery/graze"
+      ],
+      "daten": {
+        "typ": "Nahkampf-Kriegswaffen",
+        "schaden": "2W6 Hieb",
+        "eigenschaften": [
+          "Schwer",
+          "Zweihändig"
+        ],
+        "meisterschaft": "srd521:mastery/graze",
+        "gewicht": "3 kg",
+        "kosten": "50 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/halberd",
+      "titel": "Hellebarde",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Nahkampf-Kriegswaffen",
+      "kurzfassung": [
+        "Schaden: 1W10 Hieb",
+        "Eigenschaften: Schwer, Weitreichend, Zweihändig",
+        "Meisterschaft Spalten: Wenn du eine Kreatur mit einem Nahkampfangriffswurf triffst, den du mit dieser Waffe ausführst, kannst du mit der Waffe einen weiteren…",
+        "Gewicht: 3 kg · Kosten: 20 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W10 Hieb"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Schwer, Weitreichend, Zweihändig"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Spalten"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "3 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "20 GM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/heavy",
+        "srd521:property/reach",
+        "srd521:property/two-handed",
+        "srd521:mastery/cleave"
+      ],
+      "daten": {
+        "typ": "Nahkampf-Kriegswaffen",
+        "schaden": "1W10 Hieb",
+        "eigenschaften": [
+          "Schwer",
+          "Weitreichend",
+          "Zweihändig"
+        ],
+        "meisterschaft": "srd521:mastery/cleave",
+        "gewicht": "3 kg",
+        "kosten": "20 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/lance",
+      "titel": "Lanze",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Nahkampf-Kriegswaffen",
+      "kurzfassung": [
+        "Schaden: 1W10 Stich",
+        "Eigenschaften: Schwer, Weitreichend, Zweihändig (sofern nicht beritten)",
+        "Meisterschaft Umstoßen: Wenn du eine Kreatur mit dieser Waffe triffst, kannst du sie zu einem Konstitutionsrettungswurf (SG 8 plus Attributsmodifikator für…",
+        "Gewicht: 3 kg · Kosten: 10 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W10 Stich"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Schwer, Weitreichend, Zweihändig (sofern nicht beritten)"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Umstoßen"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "3 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "10 GM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/heavy",
+        "srd521:property/reach",
+        "srd521:property/two-handed",
+        "srd521:mastery/topple"
+      ],
+      "daten": {
+        "typ": "Nahkampf-Kriegswaffen",
+        "schaden": "1W10 Stich",
+        "eigenschaften": [
+          "Schwer",
+          "Weitreichend",
+          "Zweihändig (sofern nicht beritten)"
+        ],
+        "meisterschaft": "srd521:mastery/topple",
+        "gewicht": "3 kg",
+        "kosten": "10 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/longsword",
+      "titel": "Langschwert",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Nahkampf-Kriegswaffen",
+      "kurzfassung": [
+        "Schaden: 1W8 Hieb",
+        "Eigenschaften: Vielseitig (1W10)",
+        "Meisterschaft Auslaugen: Wenn du eine Kreatur mit dieser Waffe triffst, ist diese Kreatur bei ihrem nächsten Angriffswurf vor Beginn deines nächsten Zugs im…",
+        "Gewicht: 1,5 kg · Kosten: 15 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W8 Hieb"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Vielseitig (1W10)"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Auslaugen"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "1,5 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "15 GM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/versatile",
+        "srd521:mastery/sap"
+      ],
+      "daten": {
+        "typ": "Nahkampf-Kriegswaffen",
+        "schaden": "1W8 Hieb",
+        "eigenschaften": [
+          "Vielseitig (1W10)"
+        ],
+        "meisterschaft": "srd521:mastery/sap",
+        "gewicht": "1,5 kg",
+        "kosten": "15 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/maul",
+      "titel": "Zweihandhammer",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Nahkampf-Kriegswaffen",
+      "kurzfassung": [
+        "Schaden: 2W6 Wucht",
+        "Eigenschaften: Schwer, Zweihändig",
+        "Meisterschaft Umstoßen: Wenn du eine Kreatur mit dieser Waffe triffst, kannst du sie zu einem Konstitutionsrettungswurf (SG 8 plus Attributsmodifikator für…",
+        "Gewicht: 5 kg · Kosten: 10 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "2W6 Wucht"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Schwer, Zweihändig"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Umstoßen"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "5 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "10 GM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/heavy",
+        "srd521:property/two-handed",
+        "srd521:mastery/topple"
+      ],
+      "daten": {
+        "typ": "Nahkampf-Kriegswaffen",
+        "schaden": "2W6 Wucht",
+        "eigenschaften": [
+          "Schwer",
+          "Zweihändig"
+        ],
+        "meisterschaft": "srd521:mastery/topple",
+        "gewicht": "5 kg",
+        "kosten": "10 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/morningstar",
+      "titel": "Morgenstern",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Nahkampf-Kriegswaffen",
+      "kurzfassung": [
+        "Schaden: 1W8 Stich",
+        "Meisterschaft Auslaugen: Wenn du eine Kreatur mit dieser Waffe triffst, ist diese Kreatur bei ihrem nächsten Angriffswurf vor Beginn deines nächsten Zugs im…",
+        "Gewicht: 2 kg · Kosten: 15 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W8 Stich"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "–"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Auslaugen"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "2 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "15 GM"
+        }
+      ],
+      "verweise": [
+        "srd521:mastery/sap"
+      ],
+      "daten": {
+        "typ": "Nahkampf-Kriegswaffen",
+        "schaden": "1W8 Stich",
+        "eigenschaften": [],
+        "meisterschaft": "srd521:mastery/sap",
+        "gewicht": "2 kg",
+        "kosten": "15 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/pike",
+      "titel": "Pike",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Nahkampf-Kriegswaffen",
+      "kurzfassung": [
+        "Schaden: 1W10 Stich",
+        "Eigenschaften: Schwer, Weitreichend, Zweihändig",
+        "Meisterschaft Stoßen: Wenn du eine Kreatur mit dieser Waffe triffst, kannst du sie bis zu drei Meter weit in gerader Linie von dir wegstoßen, sofern sie von…",
+        "Gewicht: 9 kg · Kosten: 5 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W10 Stich"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Schwer, Weitreichend, Zweihändig"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Stoßen"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "9 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "5 GM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/heavy",
+        "srd521:property/reach",
+        "srd521:property/two-handed",
+        "srd521:mastery/push"
+      ],
+      "daten": {
+        "typ": "Nahkampf-Kriegswaffen",
+        "schaden": "1W10 Stich",
+        "eigenschaften": [
+          "Schwer",
+          "Weitreichend",
+          "Zweihändig"
+        ],
+        "meisterschaft": "srd521:mastery/push",
+        "gewicht": "9 kg",
+        "kosten": "5 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/rapier",
+      "titel": "Rapier",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Nahkampf-Kriegswaffen",
+      "kurzfassung": [
+        "Schaden: 1W8 Stich",
+        "Eigenschaften: Finesse",
+        "Meisterschaft Plagen: Wenn du eine Kreatur mit dieser Waffe triffst und ihr Schaden zufügst, bist du beim nächsten Angriffswurf gegen diese Kreatur vor Ende…",
+        "Gewicht: 1 kg · Kosten: 25 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W8 Stich"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Finesse"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Plagen"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "1 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "25 GM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/finesse",
+        "srd521:mastery/vex"
+      ],
+      "daten": {
+        "typ": "Nahkampf-Kriegswaffen",
+        "schaden": "1W8 Stich",
+        "eigenschaften": [
+          "Finesse"
+        ],
+        "meisterschaft": "srd521:mastery/vex",
+        "gewicht": "1 kg",
+        "kosten": "25 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/scimitar",
+      "titel": "Krummsäbel",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Nahkampf-Kriegswaffen",
+      "kurzfassung": [
+        "Schaden: 1W6 Hieb",
+        "Eigenschaften: Finesse, Leicht",
+        "Meisterschaft Einkerben: Wenn du den zusätzlichen Angriff der Eigenschaft Leicht ausführst, kannst du dies als Teil der Angriffsaktion statt als Bonusaktion…",
+        "Gewicht: 1,5 kg · Kosten: 25 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W6 Hieb"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Finesse, Leicht"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Einkerben"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "1,5 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "25 GM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/finesse",
+        "srd521:property/light",
+        "srd521:mastery/nick"
+      ],
+      "daten": {
+        "typ": "Nahkampf-Kriegswaffen",
+        "schaden": "1W6 Hieb",
+        "eigenschaften": [
+          "Finesse",
+          "Leicht"
+        ],
+        "meisterschaft": "srd521:mastery/nick",
+        "gewicht": "1,5 kg",
+        "kosten": "25 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/shortsword",
+      "titel": "Kurzschwert",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Nahkampf-Kriegswaffen",
+      "kurzfassung": [
+        "Schaden: 1W6 Stich",
+        "Eigenschaften: Finesse, Leicht",
+        "Meisterschaft Plagen: Wenn du eine Kreatur mit dieser Waffe triffst und ihr Schaden zufügst, bist du beim nächsten Angriffswurf gegen diese Kreatur vor Ende…",
+        "Gewicht: 1 kg · Kosten: 10 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W6 Stich"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Finesse, Leicht"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Plagen"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "1 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "10 GM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/finesse",
+        "srd521:property/light",
+        "srd521:mastery/vex"
+      ],
+      "daten": {
+        "typ": "Nahkampf-Kriegswaffen",
+        "schaden": "1W6 Stich",
+        "eigenschaften": [
+          "Finesse",
+          "Leicht"
+        ],
+        "meisterschaft": "srd521:mastery/vex",
+        "gewicht": "1 kg",
+        "kosten": "10 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/trident",
+      "titel": "Dreizack",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Nahkampf-Kriegswaffen",
+      "kurzfassung": [
+        "Schaden: 1W8 Stich",
+        "Eigenschaften: Vielseitig (1W10), Wurfwaffe (Reichweite 6/18)",
+        "Meisterschaft Umstoßen: Wenn du eine Kreatur mit dieser Waffe triffst, kannst du sie zu einem Konstitutionsrettungswurf (SG 8 plus Attributsmodifikator für…",
+        "Gewicht: 2 kg · Kosten: 5 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W8 Stich"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Vielseitig (1W10), Wurfwaffe (Reichweite 6/18)"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Umstoßen"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "2 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "5 GM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/versatile",
+        "srd521:property/thrown",
+        "srd521:property/range",
+        "srd521:mastery/topple"
+      ],
+      "daten": {
+        "typ": "Nahkampf-Kriegswaffen",
+        "schaden": "1W8 Stich",
+        "eigenschaften": [
+          "Vielseitig (1W10)",
+          "Wurfwaffe (Reichweite 6/18)"
+        ],
+        "meisterschaft": "srd521:mastery/topple",
+        "gewicht": "2 kg",
+        "kosten": "5 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/warhammer",
+      "titel": "Kriegshammer",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Nahkampf-Kriegswaffen",
+      "kurzfassung": [
+        "Schaden: 1W8 Wucht",
+        "Eigenschaften: Vielseitig (1W10)",
+        "Meisterschaft Stoßen: Wenn du eine Kreatur mit dieser Waffe triffst, kannst du sie bis zu drei Meter weit in gerader Linie von dir wegstoßen, sofern sie von…",
+        "Gewicht: 2,5 kg · Kosten: 15 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W8 Wucht"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Vielseitig (1W10)"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Stoßen"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "2,5 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "15 GM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/versatile",
+        "srd521:mastery/push"
+      ],
+      "daten": {
+        "typ": "Nahkampf-Kriegswaffen",
+        "schaden": "1W8 Wucht",
+        "eigenschaften": [
+          "Vielseitig (1W10)"
+        ],
+        "meisterschaft": "srd521:mastery/push",
+        "gewicht": "2,5 kg",
+        "kosten": "15 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/war-pick",
+      "titel": "Kriegspicke",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Nahkampf-Kriegswaffen",
+      "kurzfassung": [
+        "Schaden: 1W8 Stich",
+        "Eigenschaften: Vielseitig (1W10)",
+        "Meisterschaft Auslaugen: Wenn du eine Kreatur mit dieser Waffe triffst, ist diese Kreatur bei ihrem nächsten Angriffswurf vor Beginn deines nächsten Zugs im…",
+        "Gewicht: 1 kg · Kosten: 5 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W8 Stich"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Vielseitig (1W10)"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Auslaugen"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "1 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "5 GM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/versatile",
+        "srd521:mastery/sap"
+      ],
+      "daten": {
+        "typ": "Nahkampf-Kriegswaffen",
+        "schaden": "1W8 Stich",
+        "eigenschaften": [
+          "Vielseitig (1W10)"
+        ],
+        "meisterschaft": "srd521:mastery/sap",
+        "gewicht": "1 kg",
+        "kosten": "5 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/whip",
+      "titel": "Peitsche",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Nahkampf-Kriegswaffen",
+      "kurzfassung": [
+        "Schaden: 1W4 Hieb",
+        "Eigenschaften: Finesse, Weitreichend",
+        "Meisterschaft Verlangsamen: Wenn du eine Kreatur mit dieser Waffe triffst und ihr Schaden zufügst, kannst du ihre Bewegungsrate bis zum Beginn deines nächsten…",
+        "Gewicht: 1,5 kg · Kosten: 2 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W4 Hieb"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Finesse, Weitreichend"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Verlangsamen"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "1,5 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "2 GM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/finesse",
+        "srd521:property/reach",
+        "srd521:mastery/slow"
+      ],
+      "daten": {
+        "typ": "Nahkampf-Kriegswaffen",
+        "schaden": "1W4 Hieb",
+        "eigenschaften": [
+          "Finesse",
+          "Weitreichend"
+        ],
+        "meisterschaft": "srd521:mastery/slow",
+        "gewicht": "1,5 kg",
+        "kosten": "2 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/blowgun",
+      "titel": "Blasrohr",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Fernkampf-Kriegswaffen",
+      "kurzfassung": [
+        "Schaden: 1 Stich",
+        "Eigenschaften: Geschosse (Reichweite 7,5/30, Blasrohrpfeil), Laden",
+        "Meisterschaft Plagen: Wenn du eine Kreatur mit dieser Waffe triffst und ihr Schaden zufügst, bist du beim nächsten Angriffswurf gegen diese Kreatur vor Ende…",
+        "Gewicht: 0,5 kg · Kosten: 10 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1 Stich"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Geschosse (Reichweite 7,5/30, Blasrohrpfeil), Laden"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Plagen"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "0,5 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "10 GM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/ammunition",
+        "srd521:property/range",
+        "srd521:property/loading",
+        "srd521:mastery/vex"
+      ],
+      "daten": {
+        "typ": "Fernkampf-Kriegswaffen",
+        "schaden": "1 Stich",
+        "eigenschaften": [
+          "Geschosse (Reichweite 7,5/30, Blasrohrpfeil)",
+          "Laden"
+        ],
+        "meisterschaft": "srd521:mastery/vex",
+        "gewicht": "0,5 kg",
+        "kosten": "10 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/hand-crossbow",
+      "titel": "Handarmbrust",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Fernkampf-Kriegswaffen",
+      "kurzfassung": [
+        "Schaden: 1W6 Stich",
+        "Eigenschaften: Geschosse (Reichweite 9/36, Bolzen), Leicht, Laden",
+        "Meisterschaft Plagen: Wenn du eine Kreatur mit dieser Waffe triffst und ihr Schaden zufügst, bist du beim nächsten Angriffswurf gegen diese Kreatur vor Ende…",
+        "Gewicht: 1,5 kg · Kosten: 75 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W6 Stich"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Geschosse (Reichweite 9/36, Bolzen), Leicht, Laden"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Plagen"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "1,5 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "75 GM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/ammunition",
+        "srd521:property/range",
+        "srd521:property/light",
+        "srd521:property/loading",
+        "srd521:mastery/vex"
+      ],
+      "daten": {
+        "typ": "Fernkampf-Kriegswaffen",
+        "schaden": "1W6 Stich",
+        "eigenschaften": [
+          "Geschosse (Reichweite 9/36, Bolzen)",
+          "Leicht",
+          "Laden"
+        ],
+        "meisterschaft": "srd521:mastery/vex",
+        "gewicht": "1,5 kg",
+        "kosten": "75 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/heavy-crossbow",
+      "titel": "Schwere Armbrust",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Fernkampf-Kriegswaffen",
+      "kurzfassung": [
+        "Schaden: 1W10 Stich",
+        "Eigenschaften: Geschosse (Reichweite 30/120, Bolzen), Laden, Schwer, Zweihändig",
+        "Meisterschaft Stoßen: Wenn du eine Kreatur mit dieser Waffe triffst, kannst du sie bis zu drei Meter weit in gerader Linie von dir wegstoßen, sofern sie von…",
+        "Gewicht: 9 kg · Kosten: 50 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W10 Stich"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Geschosse (Reichweite 30/120, Bolzen), Laden, Schwer, Zweihändig"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Stoßen"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "9 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "50 GM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/ammunition",
+        "srd521:property/range",
+        "srd521:property/loading",
+        "srd521:property/heavy",
+        "srd521:property/two-handed",
+        "srd521:mastery/push"
+      ],
+      "daten": {
+        "typ": "Fernkampf-Kriegswaffen",
+        "schaden": "1W10 Stich",
+        "eigenschaften": [
+          "Geschosse (Reichweite 30/120, Bolzen)",
+          "Laden",
+          "Schwer",
+          "Zweihändig"
+        ],
+        "meisterschaft": "srd521:mastery/push",
+        "gewicht": "9 kg",
+        "kosten": "50 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/longbow",
+      "titel": "Langbogen",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Fernkampf-Kriegswaffen",
+      "kurzfassung": [
+        "Schaden: 1W8 Stich",
+        "Eigenschaften: Geschosse (Reichweite 45/180, Pfeil), Schwer, Zweihändig",
+        "Meisterschaft Verlangsamen: Wenn du eine Kreatur mit dieser Waffe triffst und ihr Schaden zufügst, kannst du ihre Bewegungsrate bis zum Beginn deines nächsten…",
+        "Gewicht: 1 kg · Kosten: 50 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W8 Stich"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Geschosse (Reichweite 45/180, Pfeil), Schwer, Zweihändig"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Verlangsamen"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "1 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "50 GM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/ammunition",
+        "srd521:property/range",
+        "srd521:property/heavy",
+        "srd521:property/two-handed",
+        "srd521:mastery/slow"
+      ],
+      "daten": {
+        "typ": "Fernkampf-Kriegswaffen",
+        "schaden": "1W8 Stich",
+        "eigenschaften": [
+          "Geschosse (Reichweite 45/180, Pfeil)",
+          "Schwer",
+          "Zweihändig"
+        ],
+        "meisterschaft": "srd521:mastery/slow",
+        "gewicht": "1 kg",
+        "kosten": "50 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/musket",
+      "titel": "Muskete",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Fernkampf-Kriegswaffen",
+      "kurzfassung": [
+        "Schaden: 1W12 Stich",
+        "Eigenschaften: Geschosse (Reichweite 12/36, Kugel), Laden, Zweihändig",
+        "Meisterschaft Verlangsamen: Wenn du eine Kreatur mit dieser Waffe triffst und ihr Schaden zufügst, kannst du ihre Bewegungsrate bis zum Beginn deines nächsten…",
+        "Gewicht: 5 kg · Kosten: 500 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W12 Stich"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Geschosse (Reichweite 12/36, Kugel), Laden, Zweihändig"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Verlangsamen"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "5 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "500 GM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/ammunition",
+        "srd521:property/range",
+        "srd521:property/loading",
+        "srd521:property/two-handed",
+        "srd521:mastery/slow"
+      ],
+      "daten": {
+        "typ": "Fernkampf-Kriegswaffen",
+        "schaden": "1W12 Stich",
+        "eigenschaften": [
+          "Geschosse (Reichweite 12/36, Kugel)",
+          "Laden",
+          "Zweihändig"
+        ],
+        "meisterschaft": "srd521:mastery/slow",
+        "gewicht": "5 kg",
+        "kosten": "500 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/pistol",
+      "titel": "Pistole",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Fernkampf-Kriegswaffen",
+      "kurzfassung": [
+        "Schaden: 1W10 Stich",
+        "Eigenschaften: Geschosse (Reichweite 9/27, Kugel), Laden",
+        "Meisterschaft Plagen: Wenn du eine Kreatur mit dieser Waffe triffst und ihr Schaden zufügst, bist du beim nächsten Angriffswurf gegen diese Kreatur vor Ende…",
+        "Gewicht: 1,5 kg · Kosten: 250 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W10 Stich"
+        },
+        {
+          "betrifft": "Eigenschaften",
+          "effekt": "Geschosse (Reichweite 9/27, Kugel), Laden"
+        },
+        {
+          "betrifft": "Meisterschaft",
+          "effekt": "Plagen"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "1,5 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "250 GM"
+        }
+      ],
+      "verweise": [
+        "srd521:property/ammunition",
+        "srd521:property/range",
+        "srd521:property/loading",
+        "srd521:mastery/vex"
+      ],
+      "daten": {
+        "typ": "Fernkampf-Kriegswaffen",
+        "schaden": "1W10 Stich",
+        "eigenschaften": [
+          "Geschosse (Reichweite 9/27, Kugel)",
+          "Laden"
+        ],
+        "meisterschaft": "srd521:mastery/vex",
+        "gewicht": "1,5 kg",
+        "kosten": "250 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:property/ammunition",
+      "titel": "Geschosse",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Waffeneigenschaft",
+      "kurzfassung": [
+        "Du kannst Waffen mit der Eigenschaft Geschosse nur für Fernkampfangriffe verwenden, wenn du über entsprechende Geschosse verfügst.",
+        "Die Art der erforderlichen Geschosse ist jeweils bei der Reichweite der Waffe angegeben."
+      ],
+      "details": "Du kannst Waffen mit der Eigenschaft Geschosse nur für Fernkampfangriffe verwenden, wenn du über entsprechende Geschosse verfügst. Die Art der erforderlichen Geschosse ist jeweils bei der Reichweite der Waffe angegeben. Jeder Angriff verbraucht ein Geschoss. Es ist Teil des Angriffs, die Waffe mit Geschossen zu laden (bei Einhandwaffen muss dazu eine Hand frei sein). Nach einem Kampf kannst du eine Minute damit verbringen, die Hälfte der Geschosse (abgerundet) zu bergen, die du im Kampf verbraucht hast. Der Rest geht verloren.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:property/finesse",
+      "titel": "Finesse",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Waffeneigenschaft",
+      "kurzfassung": [
+        "Wenn du mit Finesse-Waffen angreifst, hast du bei Angriffs- und Schadenswürfen die Wahl zwischen deinem Stärke- und deinem Geschicklichkeitsmodifikator.",
+        "Du musst allerdings bei beiden Würfen denselben Modifikator verwenden."
+      ],
+      "details": "Wenn du mit Finesse-Waffen angreifst, hast du bei Angriffs- und Schadenswürfen die Wahl zwischen deinem Stärke- und deinem Geschicklichkeitsmodifikator. Du musst allerdings bei beiden Würfen denselben Modifikator verwenden.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:property/heavy",
+      "titel": "Schwer",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Waffeneigenschaft",
+      "kurzfassung": [
+        "Du bist bei Angriffswürfen mit schweren Waffen im Nachteil, wenn du bei Nahkampfwaffen einen Stärkewert von weniger als 13 und bei Fernkampfwaffen einen…"
+      ],
+      "details": "Du bist bei Angriffswürfen mit schweren Waffen im Nachteil, wenn du bei Nahkampfwaffen einen Stärkewert von weniger als 13 und bei Fernkampfwaffen einen Geschicklichkeitswert von weniger als 13 hast.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:property/light",
+      "titel": "Leicht",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Waffeneigenschaft",
+      "kurzfassung": [
+        "Wenn du in deinem Zug die Angriffsaktion ausführst und mit einer leichten Waffe angreifst, kannst du später im selben Zug als Bonusaktion einen zusätzlichen…",
+        "Dieser zusätzliche Angriff muss mit einer anderen leichten Waffe ausgeführt werden, und du kannst dem Schaden des zusätzlichen Angriffs nicht deinen…"
+      ],
+      "details": "Wenn du in deinem Zug die Angriffsaktion ausführst und mit einer leichten Waffe angreifst, kannst du später im selben Zug als Bonusaktion einen zusätzlichen Angriff ausführen. Dieser zusätzliche Angriff muss mit einer anderen leichten Waffe ausgeführt werden, und du kannst dem Schaden des zusätzlichen Angriffs nicht deinen Attributsmodifikator hinzufügen, sofern dieser Modifikator nicht negativ ist. Beispiel: Du kannst mit einem Kurzschwert in der einen Hand und einem Dolch in der anderen angreifen, indem du die Angriffsaktion und eine Bonusaktion ausführst. Du fügst dem Schadenswurf der Bonusaktion jedoch nicht deinen Stärke- oder Geschicklichkeitsmodifikator hinzu, sofern dieser Modifikator nicht negativ ist.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:property/loading",
+      "titel": "Laden",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Waffeneigenschaft",
+      "kurzfassung": [
+        "Du kannst mit einer Aktion, Bonusaktion oder Reaktion immer nur ein Geschoss aus einer Waffe mit der Eigenschaft Laden abfeuern, egal, wie viele Angriffe dir…"
+      ],
+      "details": "Du kannst mit einer Aktion, Bonusaktion oder Reaktion immer nur ein Geschoss aus einer Waffe mit der Eigenschaft Laden abfeuern, egal, wie viele Angriffe dir zur Verfügung stehen.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:property/range",
+      "titel": "Fernkampfreichweite",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Waffeneigenschaft",
+      "aliase": [
+        "Reichweite"
+      ],
+      "kurzfassung": [
+        "Die Reichweite von Fernkampfwaffen ist nach den Eigenschaften Geschosse oder Wurfwaffe aufgeführt.",
+        "Sie umfasst zwei Werte: Der erste ist die Grundreichweite der Waffe in Metern, der zweite die Maximalreichweite."
+      ],
+      "details": "Die Reichweite von Fernkampfwaffen ist nach den Eigenschaften Geschosse oder Wurfwaffe aufgeführt. Sie umfasst zwei Werte: Der erste ist die Grundreichweite der Waffe in Metern, der zweite die Maximalreichweite. Wenn du ein Ziel außerhalb der Grundreichweite angreifst, bist du beim Angriffswurf im Nachteil. Du kannst keine Ziele außerhalb der Maximalreichweite angreifen.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:property/reach",
+      "titel": "Nahkampfreichweite",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Waffeneigenschaft",
+      "aliase": [
+        "Weitreichend"
+      ],
+      "kurzfassung": [
+        "Bei Waffen mit der Eigenschaft Weitreichend ist die normale Angriffsreichweite um 1,5 Meter erhöht.",
+        "Dies gilt auch bei Gelegenheitsangriffen."
+      ],
+      "details": "Bei Waffen mit der Eigenschaft Weitreichend ist die normale Angriffsreichweite um 1,5 Meter erhöht. Dies gilt auch bei Gelegenheitsangriffen.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:property/thrown",
+      "titel": "Wurfwaffe",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Waffeneigenschaft",
+      "kurzfassung": [
+        "Waffen mit der Eigenschaft Wurfwaffe können geworfen werden, um Fernkampfangriffe auszuführen, und sie können als Teil des Angriffs gezogen werden.",
+        "Wenn es sich um eine Nahkampfwaffe handelt, die du wirfst, verwendest du bei Angriffs- und Schadenswürfen den gleichen Attributsmodifikator wie bei…"
+      ],
+      "details": "Waffen mit der Eigenschaft Wurfwaffe können geworfen werden, um Fernkampfangriffe auszuführen, und sie können als Teil des Angriffs gezogen werden. Wenn es sich um eine Nahkampfwaffe handelt, die du wirfst, verwendest du bei Angriffs- und Schadenswürfen den gleichen Attributsmodifikator wie bei Nahkampfangriffen mit der Waffe.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:property/two-handed",
+      "titel": "Zweihändig",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Waffeneigenschaft",
+      "kurzfassung": [
+        "Waffen mit der Eigenschaft Zweihändig müssen mit zwei Händen geführt werden."
+      ],
+      "details": "Waffen mit der Eigenschaft Zweihändig müssen mit zwei Händen geführt werden.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:property/versatile",
+      "titel": "Vielseitig",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Waffeneigenschaft",
+      "kurzfassung": [
+        "Waffen mit der Eigenschaft Vielseitig können mit einer Hand oder mit zwei Händen geführt werden.",
+        "Mit der Eigenschaft wird ein Schadenswert in Klammern genannt."
+      ],
+      "details": "Waffen mit der Eigenschaft Vielseitig können mit einer Hand oder mit zwei Händen geführt werden. Mit der Eigenschaft wird ein Schadenswert in Klammern genannt. Diesen Schaden bewirkt die Waffe, wenn sie mit zwei Händen geführt wird, um einen Nahkampfangriff auszuführen.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Waffen",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:armor/padded-armor",
+      "titel": "Gepolsterte Rüstung",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Leichte Rüstung",
+      "kurzfassung": [
+        "RK: 11 + GES-Modifikator",
+        "Heimlichkeit: Nachteil",
+        "An-/Ablegen: 1 Minute zum An- oder Ablegen",
+        "Gewicht: 4 kg · Kosten: 5 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "RK",
+          "effekt": "11 + GES-Modifikator"
+        },
+        {
+          "betrifft": "Stärke",
+          "effekt": "−"
+        },
+        {
+          "betrifft": "Heimlichkeit",
+          "effekt": "Nachteil"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "4 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "5 GM"
+        }
+      ],
+      "daten": {
+        "typ": "Leichte Rüstung",
+        "ruestungsklasse": "11 + GES-Modifikator",
+        "gewicht": "4 kg",
+        "kosten": "5 GM",
+        "heimlichkeit": "Nachteil",
+        "anlegen": "1 Minute zum An- oder Ablegen"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Rüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:armor/leather-armor",
+      "titel": "Lederrüstung",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Leichte Rüstung",
+      "kurzfassung": [
+        "RK: 11 + GES-Modifikator",
+        "An-/Ablegen: 1 Minute zum An- oder Ablegen",
+        "Gewicht: 5 kg · Kosten: 10 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "RK",
+          "effekt": "11 + GES-Modifikator"
+        },
+        {
+          "betrifft": "Stärke",
+          "effekt": "−"
+        },
+        {
+          "betrifft": "Heimlichkeit",
+          "effekt": "−"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "5 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "10 GM"
+        }
+      ],
+      "daten": {
+        "typ": "Leichte Rüstung",
+        "ruestungsklasse": "11 + GES-Modifikator",
+        "gewicht": "5 kg",
+        "kosten": "10 GM",
+        "anlegen": "1 Minute zum An- oder Ablegen"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Rüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:armor/studded-leather-armor",
+      "titel": "Beschlagene Lederrüstung",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Leichte Rüstung",
+      "kurzfassung": [
+        "RK: 12 + GES-Modifikator",
+        "An-/Ablegen: 1 Minute zum An- oder Ablegen",
+        "Gewicht: 6,5 kg · Kosten: 45 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "RK",
+          "effekt": "12 + GES-Modifikator"
+        },
+        {
+          "betrifft": "Stärke",
+          "effekt": "−"
+        },
+        {
+          "betrifft": "Heimlichkeit",
+          "effekt": "−"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "6,5 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "45 GM"
+        }
+      ],
+      "daten": {
+        "typ": "Leichte Rüstung",
+        "ruestungsklasse": "12 + GES-Modifikator",
+        "gewicht": "6,5 kg",
+        "kosten": "45 GM",
+        "anlegen": "1 Minute zum An- oder Ablegen"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Rüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:armor/hide-armor",
+      "titel": "Fellrüstung",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Mittelschwere Rüstung",
+      "kurzfassung": [
+        "RK: 12 + GES-Modifikator (max. 2)",
+        "An-/Ablegen: 5 Minuten zum An- und 1 Minute zum Ablegen",
+        "Gewicht: 6 kg · Kosten: 10 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "RK",
+          "effekt": "12 + GES-Modifikator (max. 2)"
+        },
+        {
+          "betrifft": "Stärke",
+          "effekt": "−"
+        },
+        {
+          "betrifft": "Heimlichkeit",
+          "effekt": "−"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "6 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "10 GM"
+        }
+      ],
+      "daten": {
+        "typ": "Mittelschwere Rüstung",
+        "ruestungsklasse": "12 + GES-Modifikator (max. 2)",
+        "gewicht": "6 kg",
+        "kosten": "10 GM",
+        "anlegen": "5 Minuten zum An- und 1 Minute zum Ablegen"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Rüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:armor/chain-shirt",
+      "titel": "Kettenhemd",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Mittelschwere Rüstung",
+      "kurzfassung": [
+        "RK: 13 + GES-Modifikator (max. 2)",
+        "An-/Ablegen: 5 Minuten zum An- und 1 Minute zum Ablegen",
+        "Gewicht: 10 kg · Kosten: 50 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "RK",
+          "effekt": "13 + GES-Modifikator (max. 2)"
+        },
+        {
+          "betrifft": "Stärke",
+          "effekt": "−"
+        },
+        {
+          "betrifft": "Heimlichkeit",
+          "effekt": "−"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "10 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "50 GM"
+        }
+      ],
+      "daten": {
+        "typ": "Mittelschwere Rüstung",
+        "ruestungsklasse": "13 + GES-Modifikator (max. 2)",
+        "gewicht": "10 kg",
+        "kosten": "50 GM",
+        "anlegen": "5 Minuten zum An- und 1 Minute zum Ablegen"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Rüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:armor/scale-mail",
+      "titel": "Schuppenpanzer",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Mittelschwere Rüstung",
+      "kurzfassung": [
+        "RK: 14 + GES-Modifikator (max. 2)",
+        "Heimlichkeit: Nachteil",
+        "An-/Ablegen: 5 Minuten zum An- und 1 Minute zum Ablegen",
+        "Gewicht: 22,5 kg · Kosten: 50 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "RK",
+          "effekt": "14 + GES-Modifikator (max. 2)"
+        },
+        {
+          "betrifft": "Stärke",
+          "effekt": "−"
+        },
+        {
+          "betrifft": "Heimlichkeit",
+          "effekt": "Nachteil"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "22,5 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "50 GM"
+        }
+      ],
+      "daten": {
+        "typ": "Mittelschwere Rüstung",
+        "ruestungsklasse": "14 + GES-Modifikator (max. 2)",
+        "gewicht": "22,5 kg",
+        "kosten": "50 GM",
+        "heimlichkeit": "Nachteil",
+        "anlegen": "5 Minuten zum An- und 1 Minute zum Ablegen"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Rüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:armor/breastplate",
+      "titel": "Brustplatte",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Mittelschwere Rüstung",
+      "kurzfassung": [
+        "RK: 14 + GES-Modifikator (max. 2)",
+        "An-/Ablegen: 5 Minuten zum An- und 1 Minute zum Ablegen",
+        "Gewicht: 10 kg · Kosten: 400 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "RK",
+          "effekt": "14 + GES-Modifikator (max. 2)"
+        },
+        {
+          "betrifft": "Stärke",
+          "effekt": "−"
+        },
+        {
+          "betrifft": "Heimlichkeit",
+          "effekt": "−"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "10 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "400 GM"
+        }
+      ],
+      "daten": {
+        "typ": "Mittelschwere Rüstung",
+        "ruestungsklasse": "14 + GES-Modifikator (max. 2)",
+        "gewicht": "10 kg",
+        "kosten": "400 GM",
+        "anlegen": "5 Minuten zum An- und 1 Minute zum Ablegen"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Rüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:armor/half-plate-armor",
+      "titel": "Plattenpanzer",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Mittelschwere Rüstung",
+      "kurzfassung": [
+        "RK: 15 + GES-Modifikator (max. 2)",
+        "Heimlichkeit: Nachteil",
+        "An-/Ablegen: 5 Minuten zum An- und 1 Minute zum Ablegen",
+        "Gewicht: 20 kg · Kosten: 750 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "RK",
+          "effekt": "15 + GES-Modifikator (max. 2)"
+        },
+        {
+          "betrifft": "Stärke",
+          "effekt": "−"
+        },
+        {
+          "betrifft": "Heimlichkeit",
+          "effekt": "Nachteil"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "20 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "750 GM"
+        }
+      ],
+      "daten": {
+        "typ": "Mittelschwere Rüstung",
+        "ruestungsklasse": "15 + GES-Modifikator (max. 2)",
+        "gewicht": "20 kg",
+        "kosten": "750 GM",
+        "heimlichkeit": "Nachteil",
+        "anlegen": "5 Minuten zum An- und 1 Minute zum Ablegen"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Rüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:armor/ring-mail",
+      "titel": "Ringpanzer",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Schwere Rüstung",
+      "kurzfassung": [
+        "RK: 14",
+        "Heimlichkeit: Nachteil",
+        "An-/Ablegen: 10 Minuten zum An- und 5 Minuten zum Ablegen",
+        "Gewicht: 20 kg · Kosten: 30 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "RK",
+          "effekt": "14"
+        },
+        {
+          "betrifft": "Stärke",
+          "effekt": "−"
+        },
+        {
+          "betrifft": "Heimlichkeit",
+          "effekt": "Nachteil"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "20 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "30 GM"
+        }
+      ],
+      "daten": {
+        "typ": "Schwere Rüstung",
+        "ruestungsklasse": "14",
+        "gewicht": "20 kg",
+        "kosten": "30 GM",
+        "heimlichkeit": "Nachteil",
+        "anlegen": "10 Minuten zum An- und 5 Minuten zum Ablegen"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Rüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:armor/chain-mail",
+      "titel": "Kettenpanzer",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Schwere Rüstung",
+      "kurzfassung": [
+        "RK: 16",
+        "Stärke: Stä. 13",
+        "Heimlichkeit: Nachteil",
+        "An-/Ablegen: 10 Minuten zum An- und 5 Minuten zum Ablegen",
+        "Gewicht: 27,5 kg · Kosten: 75 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "RK",
+          "effekt": "16"
+        },
+        {
+          "betrifft": "Stärke",
+          "effekt": "Stä. 13"
+        },
+        {
+          "betrifft": "Heimlichkeit",
+          "effekt": "Nachteil"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "27,5 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "75 GM"
+        }
+      ],
+      "daten": {
+        "typ": "Schwere Rüstung",
+        "ruestungsklasse": "16",
+        "gewicht": "27,5 kg",
+        "kosten": "75 GM",
+        "staerke": "Stä. 13",
+        "heimlichkeit": "Nachteil",
+        "anlegen": "10 Minuten zum An- und 5 Minuten zum Ablegen"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Rüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:armor/splint-armor",
+      "titel": "Schienenpanzer",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Schwere Rüstung",
+      "kurzfassung": [
+        "RK: 17",
+        "Stärke: Stä. 15",
+        "Heimlichkeit: Nachteil",
+        "An-/Ablegen: 10 Minuten zum An- und 5 Minuten zum Ablegen",
+        "Gewicht: 30 kg · Kosten: 200 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "RK",
+          "effekt": "17"
+        },
+        {
+          "betrifft": "Stärke",
+          "effekt": "Stä. 15"
+        },
+        {
+          "betrifft": "Heimlichkeit",
+          "effekt": "Nachteil"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "30 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "200 GM"
+        }
+      ],
+      "daten": {
+        "typ": "Schwere Rüstung",
+        "ruestungsklasse": "17",
+        "gewicht": "30 kg",
+        "kosten": "200 GM",
+        "staerke": "Stä. 15",
+        "heimlichkeit": "Nachteil",
+        "anlegen": "10 Minuten zum An- und 5 Minuten zum Ablegen"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Rüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:armor/plate-armor",
+      "titel": "Ritterrüstung",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Schwere Rüstung",
+      "kurzfassung": [
+        "RK: 18",
+        "Stärke: Stä. 15",
+        "Heimlichkeit: Nachteil",
+        "An-/Ablegen: 10 Minuten zum An- und 5 Minuten zum Ablegen",
+        "Gewicht: 32,5 kg · Kosten: 1.500 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "RK",
+          "effekt": "18"
+        },
+        {
+          "betrifft": "Stärke",
+          "effekt": "Stä. 15"
+        },
+        {
+          "betrifft": "Heimlichkeit",
+          "effekt": "Nachteil"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "32,5 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "1.500 GM"
+        }
+      ],
+      "daten": {
+        "typ": "Schwere Rüstung",
+        "ruestungsklasse": "18",
+        "gewicht": "32,5 kg",
+        "kosten": "1.500 GM",
+        "staerke": "Stä. 15",
+        "heimlichkeit": "Nachteil",
+        "anlegen": "10 Minuten zum An- und 5 Minuten zum Ablegen"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Rüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:armor/shield",
+      "titel": "Schild",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Schild",
+      "kurzfassung": [
+        "RK: +2",
+        "An-/Ablegen: Verwenden-Aktion zum An- oder Ablegen",
+        "Gewicht: 3 kg · Kosten: 10 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "RK",
+          "effekt": "+2"
+        },
+        {
+          "betrifft": "Stärke",
+          "effekt": "−"
+        },
+        {
+          "betrifft": "Heimlichkeit",
+          "effekt": "−"
+        },
+        {
+          "betrifft": "Gewicht",
+          "effekt": "3 kg"
+        },
+        {
+          "betrifft": "Kosten",
+          "effekt": "10 GM"
+        }
+      ],
+      "daten": {
+        "typ": "Schild",
+        "ruestungsklasse": "+2",
+        "gewicht": "3 kg",
+        "kosten": "10 GM",
+        "anlegen": "Verwenden-Aktion zum An- oder Ablegen"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Rüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/acid",
+      "titel": "Säure",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Wenn du die Angriffsaktion ausführst, kannst du einen deiner Angriffe dadurch ersetzen, dass du eine Phiole mit Säure wirfst.",
+        "Wähle ein Ziel (Kreatur oder Gegenstand) im Abstand von bis zu sechs Metern von dir aus, das du sehen kannst.",
+        "Kosten: 25 GM"
+      ],
+      "details": "Wenn du die Angriffsaktion ausführst, kannst du einen deiner Angriffe dadurch ersetzen, dass du eine Phiole mit Säure wirfst. Wähle ein Ziel (Kreatur oder Gegenstand) im Abstand von bis zu sechs Metern von dir aus, das du sehen kannst. Das Ziel muss einen Geschicklichkeitsrettungswurf (SG 8 plus dein Geschicklichkeitsmodifikator plus dein Übungsbonus) bestehen, oder es erleidet 2W6 Säureschaden.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "25 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/alchemist-s-fire",
+      "titel": "Alchemistenfeuer",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Wenn du die Angriffsaktion ausführst, kannst du einen deiner Angriffe dadurch ersetzen, dass du eine Flasche mit Alchemistenfeuer wirfst.",
+        "Wähle ein Ziel (Kreatur oder Gegenstand) im Abstand von bis zu sechs Metern von dir aus, das du sehen kannst.",
+        "Kosten: 50 GM"
+      ],
+      "details": "Wenn du die Angriffsaktion ausführst, kannst du einen deiner Angriffe dadurch ersetzen, dass du eine Flasche mit Alchemistenfeuer wirfst. Wähle ein Ziel (Kreatur oder Gegenstand) im Abstand von bis zu sechs Metern von dir aus, das du sehen kannst. Das Ziel muss einen Geschicklichkeitsrettungswurf (SG 8 plus dein Geschicklichkeitsmodifikator plus dein Übungsbonus) bestehen, oder es erleidet 1W4 Feuerschaden und beginnt zu brennen (siehe [[Brand_[Gefahr]|Regelglossar]]).",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "50 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/ammunition",
+      "titel": "Geschosse",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Geschosse werden für Waffen mit der Eigenschaft Geschosse benötigt.",
+        "Geschosse",
+        "Kosten: Preis variiert"
+      ],
+      "details": "Geschosse werden für Waffen mit der Eigenschaft Geschosse benötigt. Die jeweils erforderliche Art der Geschosse ist in der Waffenbeschreibung angegeben. In der Tabelle „Geschosse“ sind die verschiedenen Arten sowie die Mengen aufgeführt, die du beim Kauf erhältst. Außerdem ist der Gegenstand genannt, der üblicherweise zur Aufbewahrung der Geschosse verwendet wird (er muss separat erworben werden).\n\n**Geschosse**\n\n| Typ | Anzahl | Aufbewahrung | Gewicht | Kosten |\n|---|---|---|---|---|\n| Bolzen | 20 | Behälter | 0,75 kg | 1 GM |\n| Munition (Feuerwaffe) | 10 | Beutel | 1 kg | 3 GM |\n| Munition (Schleuder) | 20 | Beutel | 0,75 kg | 4 KM |\n| Pfeile (Blasrohr) | 50 | Beutel | 0,5 kg | 1 GM |\n| Pfeile | 20 | Köcher | 0,5 kg | 1 GM |",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "Preis variiert"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/antitoxin",
+      "titel": "Gegengift",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Als Bonusaktion kannst du eine Phiole mit Gegengift zu dir nehmen, damit deine Rettungswürfe zum Vermeiden oder Beenden des Zustands Vergiftet eine Stunde…",
+        "Kosten: 50 GM"
+      ],
+      "details": "Als Bonusaktion kannst du eine Phiole mit Gegengift zu dir nehmen, damit deine Rettungswürfe zum Vermeiden oder Beenden des Zustands Vergiftet eine Stunde lang im Vorteil sind.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "50 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/arcane-focus",
+      "titel": "Arkaner Fokus",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Ein Arkaner Fokus hat eine der Formen, die in der Tabelle „Arkane Fokusse“ aufgeführt sind.",
+        "Arkane Fokusse",
+        "Kosten: Preis variiert"
+      ],
+      "details": "Ein Arkaner Fokus hat eine der Formen, die in der Tabelle „Arkane Fokusse“ aufgeführt sind. Er ist mit Juwelen besetzt oder mit Schnitzereien versehen, um arkane Magie zu kanalisieren. Hexenmeister, Magier und Zauberer können diese Gegenstände als Zauberfokus verwenden.\n\n**Arkane Fokusse**\n\n| Fokus | Gewicht | Kosten |\n|---|---|---|\n| Kristall | 0,5 kg | 10 GM |\n| Kugel | 1,5 kg | 20 GM |\n| Rute | 1 kg | 10 GM |\n| Stab (auch Kampfstab) | 2 kg | 5 GM |\n| Zauberstab | 0,5 kg | 10 GM |",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "Preis variiert"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/backpack",
+      "titel": "Rucksack",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Ein Rucksack fasst bis zu 15 Kilogramm in einem Volumen von 28 Litern.",
+        "Kann auch als Satteltasche dienen.",
+        "Kosten: 2 GM"
+      ],
+      "details": "Ein Rucksack fasst bis zu 15 Kilogramm in einem Volumen von 28 Litern. Kann auch als Satteltasche dienen.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "2 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/ball-bearings",
+      "titel": "Metallkügelchen",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Als Verwenden-Aktion kannst du Metallkügelchen aus ihrem Beutel schütten.",
+        "Sie verteilen sich und bedecken einen 1 Quadratmeter großen ebenen Bereich im Abstand von bis zu drei Metern von dir.",
+        "Kosten: 1 GM"
+      ],
+      "details": "Als Verwenden-Aktion kannst du Metallkügelchen aus ihrem Beutel schütten. Sie verteilen sich und bedecken einen 1 Quadratmeter großen ebenen Bereich im Abstand von bis zu drei Metern von dir. Eine Kreatur, die diesen Bereich erstmals in einem Zug betritt, muss einen SG-10-Geschicklichkeitsrettungswurf bestehen, oder sie stürzt und hat den Zustand Liegend. Es dauert zehn Minuten, die Metallkügelchen wieder einzusammeln.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "1 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/barrel",
+      "titel": "Fass",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Ein Fass bietet ein Volumen von 112 Litern und kann Flüssigkeiten oder trockene Güter fassen.",
+        "Kosten: 2 GM"
+      ],
+      "details": "Ein Fass bietet ein Volumen von 112 Litern und kann Flüssigkeiten oder trockene Güter fassen.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "2 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/basket",
+      "titel": "Korb",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Ein Korb fasst bis zu 20 Kilogramm in einem Volumen von 56 Litern.",
+        "Kosten: 4 SM"
+      ],
+      "details": "Ein Korb fasst bis zu 20 Kilogramm in einem Volumen von 56 Litern.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "4 SM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/bedroll",
+      "titel": "Schlafsack",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "In einem Schlafsack kann eine kleine oder mittelgroße Kreatur schlafen.",
+        "Im Schlafsack bestehst du Rettungswürfe gegen extreme Kälte (siehe [[Werkzeugkasten_fürs_Spiel#Extreme Kälte|Werkzeugkasten fürs Spiel]]) automatisch.",
+        "Kosten: 1 GM"
+      ],
+      "details": "In einem Schlafsack kann eine kleine oder mittelgroße Kreatur schlafen. Im Schlafsack bestehst du Rettungswürfe gegen extreme Kälte (siehe [[Werkzeugkasten_fürs_Spiel#Extreme Kälte|Werkzeugkasten fürs Spiel]]) automatisch.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "1 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/bell",
+      "titel": "Glocke",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Wenn eine Glocke mit der Verwenden-Aktion geläutet wird, ist ihr Läuten bis zu 18 Meter weit zu hören.",
+        "Kosten: 1 GM"
+      ],
+      "details": "Wenn eine Glocke mit der Verwenden-Aktion geläutet wird, ist ihr Läuten bis zu 18 Meter weit zu hören.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "1 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/blanket",
+      "titel": "Decke",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "In eine Decke gewickelt bist du bei Rettungswürfen gegen extreme Kälte (siehe [[Werkzeugkasten_fürs_Spiel#Extreme Kälte|Werkzeugkasten fürs Spiel]]) im Vorteil.",
+        "Kosten: 5 SM"
+      ],
+      "details": "In eine Decke gewickelt bist du bei Rettungswürfen gegen extreme Kälte (siehe [[Werkzeugkasten_fürs_Spiel#Extreme Kälte|Werkzeugkasten fürs Spiel]]) im Vorteil.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "5 SM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/block-and-tackle",
+      "titel": "Flaschenzug",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Mit einem Flaschenzug kannst du das Vierfache des Gewichts anheben, das du auf normale Weise heben könntest.",
+        "Kosten: 1 GM"
+      ],
+      "details": "Mit einem Flaschenzug kannst du das Vierfache des Gewichts anheben, das du auf normale Weise heben könntest.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "1 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/book",
+      "titel": "Buch",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Ein Buch enthält Belletristik oder Sachtexte.",
+        "Wenn du ein korrektes Sachbuch zu einem Thema liest, erhältst du einen Bonus von +5 auf Intelligenzwürfe (Arkane Kunde, Geschichte, Naturkunde oder Religion)…",
+        "Kosten: 25 GM"
+      ],
+      "details": "Ein Buch enthält Belletristik oder Sachtexte. Wenn du ein korrektes Sachbuch zu einem Thema liest, erhältst du einen Bonus von +5 auf Intelligenzwürfe (Arkane Kunde, Geschichte, Naturkunde oder Religion) zu diesem Thema.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "25 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/bottle-glass",
+      "titel": "Flasche, Glas",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Eine Glasflasche fasst bis zu 0,75 Liter.",
+        "Kosten: 2 GM"
+      ],
+      "details": "Eine Glasflasche fasst bis zu 0,75 Liter.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "2 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/bucket",
+      "titel": "Eimer",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Ein Eimer fasst bis zu 14 Liter.",
+        "Kosten: 5 KM"
+      ],
+      "details": "Ein Eimer fasst bis zu 14 Liter.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "5 KM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/burglar-s-pack",
+      "titel": "Einbrecherausrüstung",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Eine Einbrecherausrüstung enthält folgende Gegenstände: Abdeckbare Laterne, Brechstange, Glocke, zehn Kerzen, Metallkügelchen, sieben Flaschen Öl, Rucksack…",
+        "Kosten: 16 GM"
+      ],
+      "details": "Eine Einbrecherausrüstung enthält folgende Gegenstände: Abdeckbare Laterne, Brechstange, Glocke, zehn Kerzen, Metallkügelchen, sieben Flaschen Öl, Rucksack, Seil, fünf Tagesrationen, Trinkschlauch und Zunderkästchen.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "16 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/caltrops",
+      "titel": "Krähenfüße",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Als Verwenden-Aktion kannst du Krähenfüße aus ihrem Beutel nehmen und in einem Bereich von 2,3 Quadratmetern im Abstand von bis zu 1,5 Metern von dir auslegen.",
+        "Eine Kreatur, die diesen Bereich erstmals in einem Zug betritt, muss einen SG-15-Geschicklichkeitsrettungswurf bestehen, oder sie erleidet 1 Stichschaden, und…",
+        "Kosten: 1 GM"
+      ],
+      "details": "Als Verwenden-Aktion kannst du Krähenfüße aus ihrem Beutel nehmen und in einem Bereich von 2,3 Quadratmetern im Abstand von bis zu 1,5 Metern von dir auslegen. Eine Kreatur, die diesen Bereich erstmals in einem Zug betritt, muss einen SG-15-Geschicklichkeitsrettungswurf bestehen, oder sie erleidet 1 Stichschaden, und ihre Bewegungsrate ist bis zum Beginn ihres nächsten Zugs auf 0 verringert. Es dauert zehn Minuten, die Krähenfüße wieder einzusammeln.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "1 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/candle",
+      "titel": "Kerze",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Eine brennende Kerze spendet eine Stunde lang in einem Radius von 1,5 Metern helles Licht und in einem Radius von weiteren 1,5 Metern dämmriges Licht.",
+        "Kosten: 1 KM"
+      ],
+      "details": "Eine brennende Kerze spendet eine Stunde lang in einem Radius von 1,5 Metern helles Licht und in einem Radius von weiteren 1,5 Metern dämmriges Licht.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "1 KM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/case-crossbow-bolt",
+      "titel": "Behälter, Armbrustbolzen",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Ein Behälter für Armbrustbolzen fasst bis zu 20 Bolzen.",
+        "Kosten: 1 GM"
+      ],
+      "details": "Ein Behälter für Armbrustbolzen fasst bis zu 20 Bolzen.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "1 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/case-map-or-scroll",
+      "titel": "Behälter, Karten oder Schriftrollen",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Ein Karten- oder Schriftrollenbehälter fasst bis zu zehn Papierbögen oder fünf Pergamentbögen.",
+        "Kosten: 1 GM"
+      ],
+      "details": "Ein Karten- oder Schriftrollenbehälter fasst bis zu zehn Papierbögen oder fünf Pergamentbögen.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "1 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/chain",
+      "titel": "Kette",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Als Verwenden-Aktion kannst du eine Kette um eine nicht bereitwillige Kreatur im Abstand von bis zu 1,5 Metern von dir schlingen, die gepackt, kampfunfähig…",
+        "Werden die Beine der Kreatur gefesselt, so ist die Kreatur festgesetzt, bis sie entkommt.",
+        "Kosten: 5 GM"
+      ],
+      "details": "Als Verwenden-Aktion kannst du eine Kette um eine nicht bereitwillige Kreatur im Abstand von bis zu 1,5 Metern von dir schlingen, die gepackt, kampfunfähig oder festgesetzt ist, sofern du einen SG-13-Stärkewurf (Athletik) bestehst. Werden die Beine der Kreatur gefesselt, so ist die Kreatur festgesetzt, bis sie entkommt. Um die Kette abzustreifen, muss die Kreatur als Aktion einen SG-18-Geschicklichkeitswurf (Akrobatik) bestehen. Die Kette zu sprengen erfordert einen erfolgreichen SG-20-Stärkewurf (Athletik) als Aktion.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "5 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/chest",
+      "titel": "Truhe",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Eine Truhe bietet ein Volumen von 324 Litern.",
+        "Kosten: 5 GM"
+      ],
+      "details": "Eine Truhe bietet ein Volumen von 324 Litern.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "5 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/climber-s-kit",
+      "titel": "Kletterausrüstung",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Zur Kletterausrüstung gehören Gurtzeug, Handschuhe, Kletterhaken und Steigeisen.",
+        "Als Verwenden-Aktion kannst du dich mit der Kletterausrüstung durch Verankern sichern, um vom Ankerpunkt nicht tiefer als 7,5 Meter stürzen zu können.",
+        "Kosten: 25 GM"
+      ],
+      "details": "Zur Kletterausrüstung gehören Gurtzeug, Handschuhe, Kletterhaken und Steigeisen. Als Verwenden-Aktion kannst du dich mit der Kletterausrüstung durch Verankern sichern, um vom Ankerpunkt nicht tiefer als 7,5 Meter stürzen zu können. In diesem Fall kannst du dich höchstens 7,5 Meter weit bewegen, ohne den Anker als Bonusaktion zu lösen.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "25 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/clothes-fine",
+      "titel": "Kleidung, fein",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Feine Kleidung besteht aus teuren Stoffen und ist mit kunstvollen Details verziert.",
+        "Manche Veranstaltungen und Orte können nur in feiner Kleidung besucht werden.",
+        "Kosten: 15 GM"
+      ],
+      "details": "Feine Kleidung besteht aus teuren Stoffen und ist mit kunstvollen Details verziert. Manche Veranstaltungen und Orte können nur in feiner Kleidung besucht werden.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "15 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/clothes-traveler-s",
+      "titel": "Kleidung, Reise",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Reisekleidung besteht aus belastbarem Material und eignet sich zum Reisen durch verschiedene Umgebungen.",
+        "Kosten: 2 GM"
+      ],
+      "details": "Reisekleidung besteht aus belastbarem Material und eignet sich zum Reisen durch verschiedene Umgebungen.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "2 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/component-pouch",
+      "titel": "Materialkomponentenbeutel",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Ein Materialkomponentenbeutel ist wasserdicht und so unterteilt, dass er alle kostenlosen Materialkomponenten deiner Zauber aufnehmen kann.",
+        "Kosten: 25 GM"
+      ],
+      "details": "Ein Materialkomponentenbeutel ist wasserdicht und so unterteilt, dass er alle kostenlosen Materialkomponenten deiner Zauber aufnehmen kann.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "25 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/costume",
+      "titel": "Kostüm",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Wenn du ein Kostüm trägst, bist du bei allen Attributswürfen im Vorteil, die du ausführst, um dich als die entsprechende Person oder Art von Person zu tarnen.",
+        "Kosten: 5 GM"
+      ],
+      "details": "Wenn du ein Kostüm trägst, bist du bei allen Attributswürfen im Vorteil, die du ausführst, um dich als die entsprechende Person oder Art von Person zu tarnen.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "5 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/crowbar",
+      "titel": "Brechstange",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Wenn du eine Brechstange verwendest, bist du bei Stärkewürfen im Vorteil, bei denen sich die Hebelwirkung der Brechstange anwenden lässt.",
+        "Kosten: 2 GM"
+      ],
+      "details": "Wenn du eine Brechstange verwendest, bist du bei Stärkewürfen im Vorteil, bei denen sich die Hebelwirkung der Brechstange anwenden lässt.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "2 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/diplomat-s-pack",
+      "titel": "Diplomatenausrüstung",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Eine Diplomatenausrüstung enthält folgende Gegenstände: zwei Karten- oder Schriftrollenbehälter, feine Kleidung, Lampe, vier Flaschen Öl, fünf Bögen Papier…",
+        "Kosten: 39 GM"
+      ],
+      "details": "Eine Diplomatenausrüstung enthält folgende Gegenstände: zwei Karten- oder Schriftrollenbehälter, feine Kleidung, Lampe, vier Flaschen Öl, fünf Bögen Papier, Parfüm, fünf Bögen Pergament, Tinte, fünf Tintenfüller, Truhe und Zunderkästchen.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "39 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/druidic-focus",
+      "titel": "Druidischer Fokus",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Ein Druidischer Fokus hat eine der Formen, die in der Tabelle „Druidische Fokusse“ aufgeführt sind.",
+        "Druidische Fokusse",
+        "Kosten: Preis variiert"
+      ],
+      "details": "Ein Druidischer Fokus hat eine der Formen, die in der Tabelle „Druidische Fokusse“ aufgeführt sind. Er ist mit Schnitzereien, Bändern oder Malereien versehen, um Urmagie zu kanalisieren. Ein Druide oder Waldläufer kann einen solchen Gegenstand als Zauberfokus verwenden.\n\n**Druidische Fokusse**\n\n| Fokus | Gewicht | Kosten |\n|---|---|---|\n| Holzstab (auch Kampfstab) | 2 kg | 5 GM |\n| Mistelzweig | − | 1 GM |\n| Zauberstab aus Eibe | 0,5 kg | 10 GM |",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "Preis variiert"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/dungeoneer-s-pack",
+      "titel": "Gewölbeforscherausrüstung",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Eine Gewölbeforscherausrüstung enthält folgende Gegenstände: Brechstange, zehn Fackeln, Krähenfüße, zwei Flaschen Öl, Rucksack, Seil, zehn Tagesrationen…",
+        "Kosten: 12 GM"
+      ],
+      "details": "Eine Gewölbeforscherausrüstung enthält folgende Gegenstände: Brechstange, zehn Fackeln, Krähenfüße, zwei Flaschen Öl, Rucksack, Seil, zehn Tagesrationen, Trinkschlauch und Zunderkästchen.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "12 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/entertainer-s-pack",
+      "titel": "Unterhaltungskünstler-Ausrüstung",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Eine Unterhaltungskünstler-Ausrüstung enthält folgende Gegenstände: Blendlaterne, Glocke, drei Kostüme, acht Flaschen Öl, Rucksack, Schlafsack, Spiegel, neun…",
+        "Kosten: 40 GM"
+      ],
+      "details": "Eine Unterhaltungskünstler-Ausrüstung enthält folgende Gegenstände: Blendlaterne, Glocke, drei Kostüme, acht Flaschen Öl, Rucksack, Schlafsack, Spiegel, neun Tagesrationen, Trinkschlauch und Zunderkästchen.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "40 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/explorer-s-pack",
+      "titel": "Entdeckerausrüstung",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Eine Entdeckerausrüstung enthält folgende Gegenstände: zehn Fackeln, zwei Flaschen Öl, Rucksack, Schlafsack, Seil, zehn Tagesrationen, Trinkschlauch und…",
+        "Kosten: 10 GM"
+      ],
+      "details": "Eine Entdeckerausrüstung enthält folgende Gegenstände: zehn Fackeln, zwei Flaschen Öl, Rucksack, Schlafsack, Seil, zehn Tagesrationen, Trinkschlauch und Zunderkästchen.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "10 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/flask",
+      "titel": "Flasche",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Eine Flasche fasst bis zu 0,5 Liter.",
+        "Kosten: 2 KM"
+      ],
+      "details": "Eine Flasche fasst bis zu 0,5 Liter.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "2 KM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/grappling-hook",
+      "titel": "Enterhaken",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Als Verwenden-Aktion kannst du den Enterhaken nach einer Reling, einem Sims oder einem anderen geeigneten Gegenstand im Abstand von bis zu 15 Metern von dir…",
+        "Er greift, wenn du einen SG-13-Geschicklichkeitswurf (Akrobatik) bestehst.",
+        "Kosten: 2 GM"
+      ],
+      "details": "Als Verwenden-Aktion kannst du den Enterhaken nach einer Reling, einem Sims oder einem anderen geeigneten Gegenstand im Abstand von bis zu 15 Metern von dir werfen. Er greift, wenn du einen SG-13-Geschicklichkeitswurf (Akrobatik) bestehst. Wenn du ein Seil am Haken befestigt hast, kannst du daran hochklettern.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "2 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/healer-s-kit",
+      "titel": "Heilerausrüstung",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Eine Heilerausrüstung reicht für zehn Anwendungen.",
+        "Als Verwenden-Aktion kannst du eine der Anwendungen verbrauchen, um eine bewusstlose Kreatur mit 0 Trefferpunkten zu stabilisieren, ohne dass du dazu einen…",
+        "Kosten: 5 GM"
+      ],
+      "details": "Eine Heilerausrüstung reicht für zehn Anwendungen. Als Verwenden-Aktion kannst du eine der Anwendungen verbrauchen, um eine bewusstlose Kreatur mit 0 Trefferpunkten zu stabilisieren, ohne dass du dazu einen Weisheitswurf (Heilkunde) ausführen musst.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "5 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/holy-symbol",
+      "titel": "Heiliges Symbol",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Ein heiliges Symbol hat eine der Formen, die in der Tabelle „Heilige Symbole“ aufgeführt sind.",
+        "Heilige Symbole",
+        "Kosten: Preis variiert"
+      ],
+      "details": "Ein heiliges Symbol hat eine der Formen, die in der Tabelle „Heilige Symbole“ aufgeführt sind. Es ist mit Juwelen besetzt oder mit Malereien versehen, um göttliche Magie zu kanalisieren. Kleriker und Paladine können ein heiliges Symbol als Zauberfokus verwenden.\n\nIn der Tabelle ist angegeben, ob ein heiliges Symbol gehalten oder getragen werden oder sich auf Stoff (wie ein Wappenrock oder Banner) oder einem Schild befinden muss.\n\n**Heilige Symbole**\n\n| Symbol | Gewicht | Kosten |\n|---|---|---|\n| Amulett (getragen oder gehalten) | 0,5 kg | 5 GM |\n| Emblem (auf Stoff oder Schild) | − | 5 GM |\n| Reliquie (gehalten) | 1 kg | 5 GM |",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "Preis variiert"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/holy-water",
+      "titel": "Weihwasser",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Wenn du die Angriffsaktion ausführst, kannst du einen deiner Angriffe dadurch ersetzen, dass du eine Flasche mit Weihwasser wirfst.",
+        "Ziele auf eine Kreatur im Abstand von bis zu sechs Metern von dir, die du sehen kannst.",
+        "Kosten: 25 GM"
+      ],
+      "details": "Wenn du die Angriffsaktion ausführst, kannst du einen deiner Angriffe dadurch ersetzen, dass du eine Flasche mit Weihwasser wirfst. Ziele auf eine Kreatur im Abstand von bis zu sechs Metern von dir, die du sehen kannst. Wenn das Ziel ein Unhold oder ein Untoter ist, muss es einen Geschicklichkeitsrettungswurf (SG 8 plus dein Geschicklichkeitsmodifikator plus dein Übungsbonus) bestehen, oder es erleidet 2W8 gleißenden Schaden.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "25 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/hunting-trap",
+      "titel": "Jagdfalle",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Als Verwenden-Aktion kannst du eine Jagdfalle stellen – einen gezahnten Stahlring, der zuschnappt, wenn eine Kreatur auf die Druckplatte in der Mitte tritt.",
+        "Die Falle ist mit einer schweren Kette an einem Fixpunkt wie einem Baum oder einem in den Boden gerammten Pfahl befestigt.",
+        "Kosten: 5 GM"
+      ],
+      "details": "Als Verwenden-Aktion kannst du eine Jagdfalle stellen – einen gezahnten Stahlring, der zuschnappt, wenn eine Kreatur auf die Druckplatte in der Mitte tritt. Die Falle ist mit einer schweren Kette an einem Fixpunkt wie einem Baum oder einem in den Boden gerammten Pfahl befestigt. Eine Kreatur, die auf die Platte tritt, muss einen SG-13-Geschicklichkeitsrettungswurf bestehen, oder sie erleidet 1W4 Stichschaden, und ihre Bewegungsrate ist bis zum Beginn ihres nächsten Zugs auf 0 verringert. Anschließend ist die Bewegung der Kreatur durch die Länge der Kette (üblicherweise ein Meter) begrenzt, bis die Kreatur sich aus der Falle befreien kann. Eine Kreatur kann ihre Aktion verwenden, um einen SG-13-Stärkewurf (Athletik) auszuführen. Bei einem Erfolg befreit es sich selbst oder eine andere Kreatur in Reichweite aus der Falle. Jeder misslungene Wurf fügt der Kreatur in der Falle 1 Stichschaden zu.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "5 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/ink",
+      "titel": "Tinte",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Tinte gibt es in Flaschen zu je 30 ml (ausreichend für etwa 500 Seiten).",
+        "Kosten: 10 GM"
+      ],
+      "details": "Tinte gibt es in Flaschen zu je 30 ml (ausreichend für etwa 500 Seiten).",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "10 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/ink-pen",
+      "titel": "Tintenfüller",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Um mit Tinte zu schreiben oder zu zeichnen, ist ein Tintenfüller erforderlich.",
+        "Kosten: 2 KM"
+      ],
+      "details": "Um mit Tinte zu schreiben oder zu zeichnen, ist ein Tintenfüller erforderlich.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "2 KM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/jug",
+      "titel": "Krug",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Ein Krug fasst bis zu 4 Liter.",
+        "Kosten: 2 KM"
+      ],
+      "details": "Ein Krug fasst bis zu 4 Liter.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "2 KM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/ladder",
+      "titel": "Leiter",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Eine Leiter ist drei Meter lang.",
+        "Du musst klettern, um dich an ihr hinauf- oder hinabzubewegen.",
+        "Kosten: 1 SM"
+      ],
+      "details": "Eine Leiter ist drei Meter lang. Du musst klettern, um dich an ihr hinauf- oder hinabzubewegen.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "1 SM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/lamp",
+      "titel": "Lampe",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Eine Lampe brennt mit Öl und spendet in einem Radius von 4,5 Metern helles Licht und in einem Radius von weiteren neun Metern dämmriges Licht.",
+        "Kosten: 5 SM"
+      ],
+      "details": "Eine Lampe brennt mit Öl und spendet in einem Radius von 4,5 Metern helles Licht und in einem Radius von weiteren neun Metern dämmriges Licht.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "5 SM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/lantern-bullseye",
+      "titel": "Blendlaterne",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Eine Blendlaterne spendet in einem Kegel von 18 Metern helles Licht und in weiteren 18 Metern dämmriges Licht.",
+        "Kosten: 10 GM"
+      ],
+      "details": "Eine Blendlaterne spendet in einem Kegel von 18 Metern helles Licht und in weiteren 18 Metern dämmriges Licht.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "10 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/lantern-hooded",
+      "titel": "Laterne, abdeckbar",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Eine abdeckbare Laterne spendet in einem Radius von neun Metern helles Licht und in einem Radius von weiteren neun Metern dämmriges Licht.",
+        "Als Bonusaktion kannst du die Haube entweder absenken und so das Licht auf dämmriges Licht in einem Radius von 1,5 Metern verringern, oder du kannst die Haube…",
+        "Kosten: 5 GM"
+      ],
+      "details": "Eine abdeckbare Laterne spendet in einem Radius von neun Metern helles Licht und in einem Radius von weiteren neun Metern dämmriges Licht. Als Bonusaktion kannst du die Haube entweder absenken und so das Licht auf dämmriges Licht in einem Radius von 1,5 Metern verringern, oder du kannst die Haube wieder anheben.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "5 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/lock",
+      "titel": "Schloss",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Zu einem Schloss gehört ein Schlüssel.",
+        "Ohne den Schlüssel kann eine Kreatur versuchen, das Schloss mit Diebeswerkzeug und einem erfolgreichen SG-15-Geschicklichkeitswurf (Fingerfertigkeit) zu…",
+        "Kosten: 10 GM"
+      ],
+      "details": "Zu einem Schloss gehört ein Schlüssel. Ohne den Schlüssel kann eine Kreatur versuchen, das Schloss mit Diebeswerkzeug und einem erfolgreichen SG-15-Geschicklichkeitswurf (Fingerfertigkeit) zu knacken.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "10 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/magnifying-glass",
+      "titel": "Lupe",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Mit einer Lupe bist du bei allen Attributswürfen zum Einschätzen oder Untersuchen kleiner oder detailreicher Gegenstände im Vorteil.",
+        "Wenn du mit einer Lupe ein Feuer entfachen willst, benötigst du Sonnenlicht oder vergleichbar helles Licht zum Bündeln, Zunder zum Anzünden und etwa fünf…",
+        "Kosten: 100 GM"
+      ],
+      "details": "Mit einer Lupe bist du bei allen Attributswürfen zum Einschätzen oder Untersuchen kleiner oder detailreicher Gegenstände im Vorteil. Wenn du mit einer Lupe ein Feuer entfachen willst, benötigst du Sonnenlicht oder vergleichbar helles Licht zum Bündeln, Zunder zum Anzünden und etwa fünf Minuten Zeit.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "100 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/manacles",
+      "titel": "Handschellen",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Als Verwenden-Aktion kannst du mit Handschellen eine nicht bereitwillige, kleine oder mittelgroße Kreatur im Abstand von bis zu 1,5 Metern von dir fesseln…",
+        "Eine auf diese Art gefesselte Kreatur ist bei Angriffswürfen im Nachteil.",
+        "Kosten: 2 GM"
+      ],
+      "details": "Als Verwenden-Aktion kannst du mit Handschellen eine nicht bereitwillige, kleine oder mittelgroße Kreatur im Abstand von bis zu 1,5 Metern von dir fesseln, die gepackt, kampfunfähig oder festgesetzt ist, sofern du einen SG-13-Geschicklichkeitswurf (Fingerfertigkeit) bestehst. Eine auf diese Art gefesselte Kreatur ist bei Angriffswürfen im Nachteil. Außerdem ist sie festgesetzt, sofern die Handschellen an einem fixierten Gegenstand wie einer Kette oder einem Haken befestigt sind. Aus den Handschellen zu entkommen erfordert einen erfolgreichen SG-20-Geschicklichkeitswurf (Fingerfertigkeit) als Aktion. Die Handschellen zu sprengen erfordert einen erfolgreichen SG-25-Stärkewurf (Athletik) als Aktion.\n\nZu jedem Paar Handschellen gehört ein Schlüssel. Ohne den Schlüssel kann eine Kreatur versuchen, das Schloss der Handschellen mit Diebeswerkzeug und einem erfolgreichen SG-15-Geschicklichkeitswurf (Fingerfertigkeit) zu knacken.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "2 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/map",
+      "titel": "Karte",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Wenn du eine korrekte Karte konsultierst, hast du einen Bonus von +5 auf Weisheitswürfe (Überlebenskunst), die du ausführst, um dich im auf der Karte…",
+        "Kosten: 1 GM"
+      ],
+      "details": "Wenn du eine korrekte Karte konsultierst, hast du einen Bonus von +5 auf Weisheitswürfe (Überlebenskunst), die du ausführst, um dich im auf der Karte dargestellten Gebiet zurechtzufinden.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "1 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/mirror",
+      "titel": "Spiegel",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Ein stählerner Handspiegel ist nicht nur zu kosmetischen Zwecken nützlich, sondern auch zum Spähen um Ecken und zum Übermitteln von Lichtsignalen.",
+        "Kosten: 5 GM"
+      ],
+      "details": "Ein stählerner Handspiegel ist nicht nur zu kosmetischen Zwecken nützlich, sondern auch zum Spähen um Ecken und zum Übermitteln von Lichtsignalen.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "5 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/net",
+      "titel": "Netz",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Wenn du die Angriffsaktion ausführst, kannst du einen deiner Angriffe dadurch ersetzen, dass du ein Netz wirfst.",
+        "Ziele auf eine Kreatur im Abstand von bis zu 4,5 Metern von dir, die du sehen kannst.",
+        "Kosten: 1 GM"
+      ],
+      "details": "Wenn du die Angriffsaktion ausführst, kannst du einen deiner Angriffe dadurch ersetzen, dass du ein Netz wirfst. Ziele auf eine Kreatur im Abstand von bis zu 4,5 Metern von dir, die du sehen kannst. Das Ziel muss einen Geschicklichkeitsrettungswurf (SG 8 plus dein Geschicklichkeitsmodifikator plus dein Übungsbonus) bestehen, oder es ist festgesetzt, bis es entkommt. Es besteht den Rettungswurf automatisch, wenn es von mindestens riesiger Größe ist.\n\nZum Entkommen muss das Ziel eine Aktion ausführen und einen SG-10-Stärkewurf (Athletik) bestehen. Alternativ kann eine andere Kreatur im Abstand von bis zu 1,5 Metern vom Ziel auf die gleiche Weise versuchen, das festgesetzte Ziel zu befreien. Durch Zerstören des Netzes (RK 10, 5 TP, Immunität gegen Gift-, psychischen und Wuchtschaden) wird das Ziel ebenfalls befreit, und der Effekt endet.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "1 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/oil",
+      "titel": "Öl",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Du kannst eine Kreatur, einen Gegenstand oder einen Bereich mit Öl bedecken oder das Öl als Brennstoff verwenden wie unten beschrieben.",
+        "Eine Kreatur oder einen Gegenstand bedecken: Wenn du die Angriffsaktion ausführst, kannst du einen deiner Angriffe dadurch ersetzen, dass du eine Flasche Öl…",
+        "Einen Bereich bedecken: Als Verwenden-Aktion kannst du eine Ölflasche auf ebenem Boden ausgießen.",
+        "Brennstoff: Öl dient als Brennstoff für Lampen und Laternen.",
+        "Kosten: 1 SM"
+      ],
+      "details": "Du kannst eine Kreatur, einen Gegenstand oder einen Bereich mit Öl bedecken oder das Öl als Brennstoff verwenden wie unten beschrieben.\n\n**Eine Kreatur oder einen Gegenstand bedecken.** Wenn du die Angriffsaktion ausführst, kannst du einen deiner Angriffe dadurch ersetzen, dass du eine Flasche Öl wirfst. Wähle ein Ziel (Kreatur oder Gegenstand) im Abstand von bis zu sechs Metern von dir aus. Das Ziel muss einen Geschicklichkeitsrettungswurf (SG 8 plus dein Geschicklichkeitsmodifikator plus dein Übungsbonus) bestehen, oder es wird mit Öl bedeckt. Wenn das Ziel Feuerschaden erleidet, bevor das Öl (nach einer Minute) getrocknet ist, bewirkt das brennende Öl zusätzlich 5 Feuerschaden.\n\n**Einen Bereich bedecken.** Als Verwenden-Aktion kannst du eine Ölflasche auf ebenem Boden ausgießen. Das Öl bedeckt einen Bereich von 2,3 Quadratmetern im Abstand von bis zu 1,5 Metern von dir. Wenn das Öl angezündet wird, brennt es bis zum Ende des Zugs zwei Runden nach dem Entzünden (oder zwölf Sekunden lang) und fügt jeder Kreatur, die den Bereich betritt oder ihren Zug darin beendet, 5 Feuerschaden zu. Eine Kreatur kann diesen Schaden nur einmal pro Zug erleiden.\n\n**Brennstoff.** Öl dient als Brennstoff für Lampen und Laternen. Eine Flasche Öl brennt sechs Stunden lang in einer Lampe oder Laterne. Diese Brenndauer muss nicht am Stück erfolgen. Das brennende Öl kann (als Verwenden-Aktion) gelöscht und später erneut entzündet werden, bis es insgesamt sechs Stunden lang gebrannt hat.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "1 SM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/paper",
+      "titel": "Papier",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Ein Bogen Papier bietet Platz für etwa 250 handgeschriebene Wörter.",
+        "Kosten: 2 SM"
+      ],
+      "details": "Ein Bogen Papier bietet Platz für etwa 250 handgeschriebene Wörter.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "2 SM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/parchment",
+      "titel": "Pergament",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Ein Bogen Pergament bietet Platz für etwa 250 handgeschriebene Wörter.",
+        "Kosten: 1 SM"
+      ],
+      "details": "Ein Bogen Pergament bietet Platz für etwa 250 handgeschriebene Wörter.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "1 SM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/perfume",
+      "titel": "Parfüm",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Parfüm gibt es in Phiolen zu je 120 ml.",
+        "Wenn du dich parfümierst, bist du eine Stunde lang bei Charismawürfen (Überzeugen) zum Beeinflussen von Humanoiden im Vorteil, die sich im Abstand von bis zu…",
+        "Kosten: 5 GM"
+      ],
+      "details": "Parfüm gibt es in Phiolen zu je 120 ml. Wenn du dich parfümierst, bist du eine Stunde lang bei Charismawürfen (Überzeugen) zum Beeinflussen von Humanoiden im Vorteil, die sich im Abstand von bis zu 1,5 Metern von dir befinden und dir gegenüber gleichgültig sind.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "5 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/poison-basic",
+      "titel": "Gift, einfach",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Als Bonusaktion kannst du mit einer Phiole einfachen Gifts eine Waffe oder bis zu drei Geschosse behandeln.",
+        "Eine Kreatur, die durch die vergiftete Waffe oder ein vergiftetes Geschoss Hieb- oder Stichschaden erleidet, erleidet zusätzlich 1W4 Giftschaden.",
+        "Kosten: 100 GM"
+      ],
+      "details": "Als Bonusaktion kannst du mit einer Phiole einfachen Gifts eine Waffe oder bis zu drei Geschosse behandeln. Eine Kreatur, die durch die vergiftete Waffe oder ein vergiftetes Geschoss Hieb- oder Stichschaden erleidet, erleidet zusätzlich 1W4 Giftschaden. Wenn das Gift aufgetragen wurde, bleibt es wirksam, bis eine Minute vergangen ist oder sein Schaden bewirkt wurde, je nachdem, was zuerst eintritt.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "100 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/pole",
+      "titel": "Stange",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Eine Stange ist drei Meter lang.",
+        "Du kannst sie verwenden, um etwas zu berühren, das bis zu drei Meter weit entfernt ist.",
+        "Kosten: 5 KM"
+      ],
+      "details": "Eine Stange ist drei Meter lang. Du kannst sie verwenden, um etwas zu berühren, das bis zu drei Meter weit entfernt ist. Wenn du im Rahmen eines Hoch- oder Weitsprungs einen Stärkewurf (Athletik) ausführen musst und beim Springen die Stange verwenden kannst, bist du beim Wurf im Vorteil.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "5 KM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/pot-iron",
+      "titel": "Topf, Eisen",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Ein Eisentopf fasst bis zu 4 Liter.",
+        "Kosten: 2 GM"
+      ],
+      "details": "Ein Eisentopf fasst bis zu 4 Liter.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "2 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/potion-of-healing",
+      "titel": "Heiltrank",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Dieser Trank ist ein magischer Gegenstand.",
+        "Als Bonusaktion kannst du ihn zu dir nehmen oder einer anderen Kreatur im Abstand von bis zu 1,5 Metern von dir verabreichen.",
+        "Kosten: 50 GM"
+      ],
+      "details": "Dieser Trank ist ein magischer Gegenstand. Als Bonusaktion kannst du ihn zu dir nehmen oder einer anderen Kreatur im Abstand von bis zu 1,5 Metern von dir verabreichen. Eine Kreatur, die die magische rote Flüssigkeit in dieser Phiole trinkt, erhält 2W4+2 Trefferpunkte zurück.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "50 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/pouch",
+      "titel": "Beutel",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Ein Beutel fasst bis zu drei Kilogramm in einem Volumen von 5,6 Litern.",
+        "Kosten: 5 SM"
+      ],
+      "details": "Ein Beutel fasst bis zu drei Kilogramm in einem Volumen von 5,6 Litern.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "5 SM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/priest-s-pack",
+      "titel": "Priesterausrüstung",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Eine Priesterausrüstung enthält folgende Gegenstände: Decke, Lampe, Rucksack, Robe, sieben Tagesrationen, Weihwasser und Zunderkästchen.",
+        "Kosten: 33 GM"
+      ],
+      "details": "Eine Priesterausrüstung enthält folgende Gegenstände: Decke, Lampe, Rucksack, Robe, sieben Tagesrationen, Weihwasser und Zunderkästchen.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "33 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/quiver",
+      "titel": "Köcher",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Ein Köcher fasst bis zu 20 Pfeile.",
+        "Kosten: 1 GM"
+      ],
+      "details": "Ein Köcher fasst bis zu 20 Pfeile.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "1 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/ram-portable",
+      "titel": "Rammbock, tragbar",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Mit einem tragbaren Rammbock kannst du Türen aufbrechen.",
+        "Dabei erhältst du einen Bonus von +4 auf den Stärkewurf.",
+        "Kosten: 4 GM"
+      ],
+      "details": "Mit einem tragbaren Rammbock kannst du Türen aufbrechen. Dabei erhältst du einen Bonus von +4 auf den Stärkewurf. Wenn ein anderer Charakter dir hilft, den Rammbock zu verwenden, bist du bei diesem Wurf im Vorteil.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "4 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/rations",
+      "titel": "Rationen",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Rationen enthalten reisetaugliche Nahrung wie Trockenfleisch, Trockenfrüchte, Zwieback und Nüsse.",
+        "Nahrungsmangel führt zu Risiken, die unter [[Unterernährung_[Gefahr]|Regelglossar]] aufgeführt sind.",
+        "Kosten: 5 SM"
+      ],
+      "details": "Rationen enthalten reisetaugliche Nahrung wie Trockenfleisch, Trockenfrüchte, Zwieback und Nüsse. Nahrungsmangel führt zu Risiken, die unter [[Unterernährung_[Gefahr]|Regelglossar]] aufgeführt sind.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "5 SM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/robe",
+      "titel": "Robe",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Eine Robe hat eine berufliche oder zeremonielle Bedeutung.",
+        "Manche Veranstaltungen und Orte können nur in Roben von bestimmter Farbe oder mit bestimmten Symbolen besucht werden.",
+        "Kosten: 1 GM"
+      ],
+      "details": "Eine Robe hat eine berufliche oder zeremonielle Bedeutung. Manche Veranstaltungen und Orte können nur in Roben von bestimmter Farbe oder mit bestimmten Symbolen besucht werden.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "1 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/rope",
+      "titel": "Seil",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Als Verwenden-Aktion kannst du mit einem erfolgreichen SG-10-Geschicklichkeitswurf (Fingerfertigkeit) einen Knoten in ein Seil knüpfen.",
+        "Das Seil kann mit einem erfolgreichen SG-20-Stärkewurf (Athletik) zerrissen werden.",
+        "Kosten: 1 GM"
+      ],
+      "details": "Als Verwenden-Aktion kannst du mit einem erfolgreichen SG-10-Geschicklichkeitswurf (Fingerfertigkeit) einen Knoten in ein Seil knüpfen. Das Seil kann mit einem erfolgreichen SG-20-Stärkewurf (Athletik) zerrissen werden.\n\nDu kannst eine Kreatur, die nicht bereitwillig ist, nur dann mit dem Seil fesseln, wenn die Kreatur gepackt, kampfunfähig oder festgesetzt ist. Werden die Beine der Kreatur gefesselt, so ist die Kreatur festgesetzt, bis sie entkommt. Um das Seil abzustreifen, muss die Kreatur als Aktion einen SG-15-Geschicklichkeitswurf (Akrobatik) bestehen.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "1 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/sack",
+      "titel": "Sack",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Ein Sack fasst bis zu 15 Kilogramm in einem Volumen von 28 Litern.",
+        "Kosten: 1 KM"
+      ],
+      "details": "Ein Sack fasst bis zu 15 Kilogramm in einem Volumen von 28 Litern.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "1 KM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/scholar-s-pack",
+      "titel": "Gelehrtenausrüstung",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Eine Gelehrtenausrüstung enthält folgende Gegenstände: Buch, Lampe, zehn Flaschen Öl, zehn Bögen Pergament, Rucksack, Tinte, Tintenfüller und Zunderkästchen.",
+        "Kosten: 40 GM"
+      ],
+      "details": "Eine Gelehrtenausrüstung enthält folgende Gegenstände: Buch, Lampe, zehn Flaschen Öl, zehn Bögen Pergament, Rucksack, Tinte, Tintenfüller und Zunderkästchen.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "40 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/shovel",
+      "titel": "Schaufel",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Mit der Schaufel kannst du in einer Stunde Arbeit ein Loch von 1,5 Metern Kantenlänge in die Erde (oder vergleichbares Material) graben.",
+        "Kosten: 2 GM"
+      ],
+      "details": "Mit der Schaufel kannst du in einer Stunde Arbeit ein Loch von 1,5 Metern Kantenlänge in die Erde (oder vergleichbares Material) graben.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "2 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/signal-whistle",
+      "titel": "Signalpfeife",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Wenn eine Signalpfeife mit der Verwenden-Aktion geblasen wird, erzeugt sie einen Ton, der 180 Meter weit zu hören ist.",
+        "Kosten: 5 KM"
+      ],
+      "details": "Wenn eine Signalpfeife mit der Verwenden-Aktion geblasen wird, erzeugt sie einen Ton, der 180 Meter weit zu hören ist.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "5 KM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/spell-scroll",
+      "titel": "Zauberschriftrolle",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Eine Zauberschriftrolle (Zaubertrick) oder Zauberschriftrolle (1. Grad) ist ein magischer Gegenstand mit den Worten eines Zaubertricks beziehungsweise Zaubers…",
+        "Wenn sich der Zauber in der Liste deiner Klasse befindet, kannst du die Schriftrolle lesen und den Zauber mit normalem Zeitaufwand wirken, ohne…",
+        "Kosten: Zaubertrick: 30 GM, 1. Grad: 50 GM"
+      ],
+      "details": "Eine Zauberschriftrolle (Zaubertrick) oder Zauberschriftrolle (1. Grad) ist ein magischer Gegenstand mit den Worten eines Zaubertricks beziehungsweise Zaubers des 1. Grades nach Wahl des Schöpfers der Schriftrolle. Wenn sich der Zauber in der Liste deiner Klasse befindet, kannst du die Schriftrolle lesen und den Zauber mit normalem Zeitaufwand wirken, ohne Materialkomponenten zu benötigen.\n\nWenn der Zauber einen Rettungs- oder Angriffswurf erfordert, beträgt der Zauberrettungswurf-SG 13 und der Angriffsbonus +5. Die Schriftrolle löst sich auf, wenn der Zauber gewirkt wurde.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "Zaubertrick: 30 GM, 1. Grad: 50 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/spikes-iron",
+      "titel": "Stachel, Eisen",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Eisenstachel gibt es in Bündeln zu je zehn Stück.",
+        "Als Verwenden-Aktion kannst du einen Eisenstachel mit einem stumpfen Gegenstand wie einem leichten Hammer in Holz, Erde oder ähnliches Material treiben.",
+        "Kosten: 1 GM"
+      ],
+      "details": "Eisenstachel gibt es in Bündeln zu je zehn Stück. Als Verwenden-Aktion kannst du einen Eisenstachel mit einem stumpfen Gegenstand wie einem leichten Hammer in Holz, Erde oder ähnliches Material treiben. So kannst du eine Tür verrammeln, oder du kannst ein Seil oder eine Kette am Stachel befestigen.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "1 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/spyglass",
+      "titel": "Fernrohr",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Durch ein Fernrohr erscheint alles doppelt so groß.",
+        "Kosten: 1.000 GM"
+      ],
+      "details": "Durch ein Fernrohr erscheint alles doppelt so groß.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "1.000 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/string",
+      "titel": "Schnur",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Ein Stück Schnur misst drei Meter.",
+        "Du kannst als Verwenden-Aktion einen Knoten in die Schnur knüpfen.",
+        "Kosten: 1 SM"
+      ],
+      "details": "Ein Stück Schnur misst drei Meter. Du kannst als Verwenden-Aktion einen Knoten in die Schnur knüpfen.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "1 SM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/tent",
+      "titel": "Zelt",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "In einem Zelt können bis zu zwei kleine oder mittelgroße Kreaturen schlafen.",
+        "Kosten: 2 GM"
+      ],
+      "details": "In einem Zelt können bis zu zwei kleine oder mittelgroße Kreaturen schlafen.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "2 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/tinderbox",
+      "titel": "Zunderkästchen",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Ein Zunderkästchen ist ein kleiner Behälter mit Feuerstahl, Feuerstein und Zunder (meist ein ölgetränktes Stoffstück), um ein Feuer zu entfachen.",
+        "Soll damit eine Fackel, eine Kerze, eine Lampe, eine Laterne oder ein anderer Gegenstand mit freiliegendem Brennstoff entzündet werden, so ist dafür eine…",
+        "Kosten: 5 SM"
+      ],
+      "details": "Ein Zunderkästchen ist ein kleiner Behälter mit Feuerstahl, Feuerstein und Zunder (meist ein ölgetränktes Stoffstück), um ein Feuer zu entfachen. Soll damit eine Fackel, eine Kerze, eine Lampe, eine Laterne oder ein anderer Gegenstand mit freiliegendem Brennstoff entzündet werden, so ist dafür eine Bonusaktion erforderlich. Das Entfachen jedes anderen Feuers dauert eine Minute.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "5 SM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/torch",
+      "titel": "Fackel",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Eine Fackel brennt eine Stunde lang.",
+        "Sie spendet in einem Radius von sechs Metern helles Licht und in einem Radius von weiteren sechs Metern dämmriges Licht.",
+        "Kosten: 1 KM"
+      ],
+      "details": "Eine Fackel brennt eine Stunde lang. Sie spendet in einem Radius von sechs Metern helles Licht und in einem Radius von weiteren sechs Metern dämmriges Licht. Mithilfe der Angriffsaktion kannst du mit der Fackel angreifen, wobei du sie als einfache Nahkampfwaffe verwendest. Bei einem Treffer erleidet das Ziel 1 Feuerschaden.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "1 KM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/vial",
+      "titel": "Phiole",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Eine Phiole fasst bis zu 120 Milliliter.",
+        "Kosten: 1 GM"
+      ],
+      "details": "Eine Phiole fasst bis zu 120 Milliliter.",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "1 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/waterskin",
+      "titel": "Trinkschlauch",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Abenteurerausrüstung",
+      "kurzfassung": [
+        "Ein Trinkschlauch fasst bis zu zwei Liter.",
+        "Wenn du nicht genügend Wasser trinkst, riskierst du Dehydrierung (siehe [[Dehydrierung_[Gefahr]|Regelglossar]]).",
+        "Kosten: 2 SM"
+      ],
+      "details": "Ein Trinkschlauch fasst bis zu zwei Liter. Wenn du nicht genügend Wasser trinkst, riskierst du Dehydrierung (siehe [[Dehydrierung_[Gefahr]|Regelglossar]]).",
+      "daten": {
+        "typ": "Abenteurerausrüstung",
+        "kosten": "2 SM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Abenteurerausrüstung",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/alchemist-s-supplies",
+      "titel": "Alchemistenausrüstung",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Werkzeug",
+      "kurzfassung": [
+        "Attribut: Intelligenz",
+        "Gewicht: 4 kg",
+        "Verwenden: Eine Substanz identifizieren (SG 15) oder ein Feuer entfachen (SG 15)",
+        "Herstellen: Alchemistenfeuer, Materialkomponentenbeutel, Öl, Papier, Parfüm, Säure",
+        "Kosten: 50 GM"
+      ],
+      "details": "**Attribut:** Intelligenz\n\n**Gewicht:** 4 kg\n\n**Verwenden:** Eine Substanz identifizieren (SG 15) oder ein Feuer entfachen (SG 15)\n\n**Herstellen:** Alchemistenfeuer, Materialkomponentenbeutel, Öl, Papier, Parfüm, Säure",
+      "daten": {
+        "typ": "Werkzeug",
+        "kosten": "50 GM",
+        "gewicht": "4 kg",
+        "attribut": "Intelligenz"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Werkzeug",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/brewer-s-supplies",
+      "titel": "Brauereizubehör",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Werkzeug",
+      "kurzfassung": [
+        "Attribut: Intelligenz",
+        "Gewicht: 4,5 kg",
+        "Verwenden: Ein vergiftetes Getränk erkennen (SG 15) oder Alkohol identifizieren (SG 10)",
+        "Herstellen: Gegengift",
+        "Kosten: 20 GM"
+      ],
+      "details": "**Attribut:** Intelligenz\n\n**Gewicht:** 4,5 kg\n\n**Verwenden:** Ein vergiftetes Getränk erkennen (SG 15) oder Alkohol identifizieren (SG 10)\n\n**Herstellen:** Gegengift",
+      "daten": {
+        "typ": "Werkzeug",
+        "kosten": "20 GM",
+        "gewicht": "4,5 kg",
+        "attribut": "Intelligenz"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Werkzeug",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/calligrapher-s-supplies",
+      "titel": "Kalligrafiewerkzeug",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Werkzeug",
+      "kurzfassung": [
+        "Attribut: Geschicklichkeit",
+        "Gewicht: 2,5 kg",
+        "Verwenden: Ästhetischen und fälschungssicheren Text notieren (SG 15)",
+        "Herstellen: Tinte, Zauberschriftrolle",
+        "Kosten: 10 GM"
+      ],
+      "details": "**Attribut:** Geschicklichkeit\n\n**Gewicht:** 2,5 kg\n\n**Verwenden:** Ästhetischen und fälschungssicheren Text notieren (SG 15)\n\n**Herstellen:** Tinte, Zauberschriftrolle",
+      "daten": {
+        "typ": "Werkzeug",
+        "kosten": "10 GM",
+        "gewicht": "2,5 kg",
+        "attribut": "Geschicklichkeit"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Werkzeug",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/carpenter-s-tools",
+      "titel": "Schreinerwerkzeug",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Werkzeug",
+      "kurzfassung": [
+        "Attribut: Stärke",
+        "Gewicht: 3 kg",
+        "Verwenden: Eine Tür oder einen Behälter versiegeln oder aufbrechen (SG 20)",
+        "Herstellen: Kampfstab, Knüppel, Zweihandknüppel, Fackel, Fass, Leiter, Stange, tragbarer Rammbock, Truhe",
+        "Kosten: 8 GM"
+      ],
+      "details": "**Attribut:** Stärke\n\n**Gewicht:** 3 kg\n\n**Verwenden:** Eine Tür oder einen Behälter versiegeln oder aufbrechen (SG 20)\n\n**Herstellen:** Kampfstab, Knüppel, Zweihandknüppel, Fackel, Fass, Leiter, Stange, tragbarer Rammbock, Truhe",
+      "daten": {
+        "typ": "Werkzeug",
+        "kosten": "8 GM",
+        "gewicht": "3 kg",
+        "attribut": "Stärke"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Werkzeug",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/cartographer-s-tools",
+      "titel": "Kartografenwerkzeug",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Werkzeug",
+      "kurzfassung": [
+        "Attribut: Weisheit",
+        "Gewicht: 3 kg",
+        "Verwenden: Die Karte eines kleinen Gebiets zeichnen (SG 15)",
+        "Herstellen: Karte",
+        "Kosten: 15 GM"
+      ],
+      "details": "**Attribut:** Weisheit\n\n**Gewicht:** 3 kg\n\n**Verwenden:** Die Karte eines kleinen Gebiets zeichnen (SG 15)\n\n**Herstellen:** Karte",
+      "daten": {
+        "typ": "Werkzeug",
+        "kosten": "15 GM",
+        "gewicht": "3 kg",
+        "attribut": "Weisheit"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Werkzeug",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/cobbler-s-tools",
+      "titel": "Schusterwerkzeug",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Werkzeug",
+      "kurzfassung": [
+        "Attribut: Geschicklichkeit",
+        "Gewicht: 2,5 kg",
+        "Verwenden: Schuhe bearbeiten, sodass der nächste Geschicklichkeitswurf (Akrobatik) des Trägers im Vorteil ist (SG 10)",
+        "Herstellen: Kletterausrüstung",
+        "Kosten: 5 GM"
+      ],
+      "details": "**Attribut:** Geschicklichkeit\n\n**Gewicht:** 2,5 kg\n\n**Verwenden:** Schuhe bearbeiten, sodass der nächste Geschicklichkeitswurf (Akrobatik) des Trägers im Vorteil ist (SG 10)\n\n**Herstellen:** Kletterausrüstung",
+      "daten": {
+        "typ": "Werkzeug",
+        "kosten": "5 GM",
+        "gewicht": "2,5 kg",
+        "attribut": "Geschicklichkeit"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Werkzeug",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/cook-s-utensils",
+      "titel": "Kochutensilien",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Werkzeug",
+      "kurzfassung": [
+        "Attribut: Weisheit",
+        "Gewicht: 4 kg",
+        "Verwenden: Geschmack von Nahrung verbessern (SG 10), verdorbene oder vergiftete Nahrung erkennen (SG 15)",
+        "Herstellen: Rationen",
+        "Kosten: 1 GM"
+      ],
+      "details": "**Attribut:** Weisheit\n\n**Gewicht:** 4 kg\n\n**Verwenden:** Geschmack von Nahrung verbessern (SG 10), verdorbene oder vergiftete Nahrung erkennen (SG 15)\n\n**Herstellen:** Rationen",
+      "daten": {
+        "typ": "Werkzeug",
+        "kosten": "1 GM",
+        "gewicht": "4 kg",
+        "attribut": "Weisheit"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Werkzeug",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/disguise-kit",
+      "titel": "Verkleidungsausrüstung",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Werkzeug",
+      "kurzfassung": [
+        "Attribut: Charisma",
+        "Gewicht: 1,5 kg",
+        "Verwenden: Schminke auftragen (SG 10)",
+        "Herstellen: Kostüm",
+        "Kosten: 25 GM"
+      ],
+      "details": "**Attribut:** Charisma\n\n**Gewicht:** 1,5 kg\n\n**Verwenden:** Schminke auftragen (SG 10)\n\n**Herstellen:** Kostüm",
+      "daten": {
+        "typ": "Werkzeug",
+        "kosten": "25 GM",
+        "gewicht": "1,5 kg",
+        "attribut": "Charisma"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Werkzeug",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/forgery-kit",
+      "titel": "Fälscherausrüstung",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Werkzeug",
+      "kurzfassung": [
+        "Attribut: Geschicklichkeit",
+        "Gewicht: 2,5 kg",
+        "Verwenden: Höchstens zehn Wörter in der Handschrift eines anderen verfassen (SG 15) oder ein Wachssiegel duplizieren (SG 20)",
+        "Kosten: 15 GM"
+      ],
+      "details": "**Attribut:** Geschicklichkeit\n\n**Gewicht:** 2,5 kg\n\n**Verwenden:** Höchstens zehn Wörter in der Handschrift eines anderen verfassen (SG 15) oder ein Wachssiegel duplizieren (SG 20)",
+      "daten": {
+        "typ": "Werkzeug",
+        "kosten": "15 GM",
+        "gewicht": "2,5 kg",
+        "attribut": "Geschicklichkeit"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Werkzeug",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/gaming-set",
+      "titel": "Spielset",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Werkzeug",
+      "kurzfassung": [
+        "Attribut: Weisheit",
+        "Gewicht: —",
+        "Verwenden: Bestimmen, ob jemand mogelt (SG 10), oder das Spiel gewinnen (SG 20)",
+        "Varianten: Drachenschach (1 GM), Drei-Drachen-Ante (1 GM), Spielkarten (5 SM), Würfel (1 SM)",
+        "Kosten: Preis variiert"
+      ],
+      "details": "**Attribut:** Weisheit\n\n**Gewicht:** —\n\n**Verwenden:** Bestimmen, ob jemand mogelt (SG 10), oder das Spiel gewinnen (SG 20)\n\n**Varianten:** Drachenschach (1 GM), Drei-Drachen-Ante (1 GM), Spielkarten (5 SM), Würfel (1 SM)",
+      "daten": {
+        "typ": "Werkzeug",
+        "kosten": "Preis variiert",
+        "gewicht": "—",
+        "attribut": "Weisheit"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Werkzeug",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/glassblower-s-tools",
+      "titel": "Glasbläserwerkzeug",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Werkzeug",
+      "kurzfassung": [
+        "Attribut: Intelligenz",
+        "Gewicht: 2,5 kg",
+        "Verwenden: Bestimmen, was ein Glasbehälter in den letzten 24 Stunden enthalten hat (SG 15)",
+        "Herstellen: Fernrohr, Glasflasche, Lupe, Phiole",
+        "Kosten: 30 GM"
+      ],
+      "details": "**Attribut:** Intelligenz\n\n**Gewicht:** 2,5 kg\n\n**Verwenden:** Bestimmen, was ein Glasbehälter in den letzten 24 Stunden enthalten hat (SG 15)\n\n**Herstellen:** Fernrohr, Glasflasche, Lupe, Phiole",
+      "daten": {
+        "typ": "Werkzeug",
+        "kosten": "30 GM",
+        "gewicht": "2,5 kg",
+        "attribut": "Intelligenz"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Werkzeug",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/herbalism-kit",
+      "titel": "Kräuterkundeausrüstung",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Werkzeug",
+      "kurzfassung": [
+        "Attribut: Intelligenz",
+        "Gewicht: 1,5 kg",
+        "Verwenden: Eine Pflanze identifizieren (SG 10)",
+        "Herstellen: Gegengift, Heilerausrüstung, Heiltrank, Kerze",
+        "Kosten: 5 GM"
+      ],
+      "details": "**Attribut:** Intelligenz\n\n**Gewicht:** 1,5 kg\n\n**Verwenden:** Eine Pflanze identifizieren (SG 10)\n\n**Herstellen:** Gegengift, Heilerausrüstung, Heiltrank, Kerze",
+      "daten": {
+        "typ": "Werkzeug",
+        "kosten": "5 GM",
+        "gewicht": "1,5 kg",
+        "attribut": "Intelligenz"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Werkzeug",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/jeweler-s-tools",
+      "titel": "Juwelierwerkzeug",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Werkzeug",
+      "kurzfassung": [
+        "Attribut: Intelligenz",
+        "Gewicht: 1 kg",
+        "Verwenden: Den Wert eines Edelsteins bestimmen (SG 15)",
+        "Herstellen: Arkaner Fokus, Heiliges Symbol",
+        "Kosten: 25 GM"
+      ],
+      "details": "**Attribut:** Intelligenz\n\n**Gewicht:** 1 kg\n\n**Verwenden:** Den Wert eines Edelsteins bestimmen (SG 15)\n\n**Herstellen:** Arkaner Fokus, Heiliges Symbol",
+      "daten": {
+        "typ": "Werkzeug",
+        "kosten": "25 GM",
+        "gewicht": "1 kg",
+        "attribut": "Intelligenz"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Werkzeug",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/leatherworker-s-tools",
+      "titel": "Ledererwerkzeug",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Werkzeug",
+      "kurzfassung": [
+        "Attribut: Geschicklichkeit",
+        "Gewicht: 2,5 kg",
+        "Verwenden: Einem Ledergegenstand Verzierungen hinzufügen (SG 10)",
+        "Herstellen: Peitsche, Schleuder, Fellrüstung, beschlagene Lederrüstung, Lederrüstung, Armbrustbolzen-Beutel, Beutel, Karten- oder Schriftrollenbehälter…",
+        "Kosten: 5 GM"
+      ],
+      "details": "**Attribut:** Geschicklichkeit\n\n**Gewicht:** 2,5 kg\n\n**Verwenden:** Einem Ledergegenstand Verzierungen hinzufügen (SG 10)\n\n**Herstellen:** Peitsche, Schleuder, Fellrüstung, beschlagene Lederrüstung, Lederrüstung, Armbrustbolzen-Beutel, Beutel, Karten- oder Schriftrollenbehälter, Köcher, Pergament, Rucksack, Trinkschlauch",
+      "daten": {
+        "typ": "Werkzeug",
+        "kosten": "5 GM",
+        "gewicht": "2,5 kg",
+        "attribut": "Geschicklichkeit"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Werkzeug",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/mason-s-tools",
+      "titel": "Maurerwerkzeug",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Werkzeug",
+      "kurzfassung": [
+        "Attribut: Stärke",
+        "Gewicht: 4 kg",
+        "Verwenden: Einen Stein mit einem Symbol oder einem Loch versehen (SG 10)",
+        "Herstellen: Flaschenzug",
+        "Kosten: 10 GM"
+      ],
+      "details": "**Attribut:** Stärke\n\n**Gewicht:** 4 kg\n\n**Verwenden:** Einen Stein mit einem Symbol oder einem Loch versehen (SG 10)\n\n**Herstellen:** Flaschenzug",
+      "daten": {
+        "typ": "Werkzeug",
+        "kosten": "10 GM",
+        "gewicht": "4 kg",
+        "attribut": "Stärke"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Werkzeug",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/musical-instrument",
+      "titel": "Musikinstrument",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Werkzeug",
+      "kurzfassung": [
+        "Attribut: Charisma",
+        "Gewicht: Variiert",
+        "Verwenden: Eine bekannte Melodie spielen (SG 10) oder eine Melodie improvisieren (SG 15)",
+        "Varianten: Dudelsack (30 GM, 3 kg), Flöte (2 GM, 0,5 kg), Gambe (30 GM, 0,5 kg), Hackbrett (25 GM, 5 kg), Horn (3 GM, 1 kg), Laute (35 GM, 1 kg), Leier (30…",
+        "Kosten: Preis variiert"
+      ],
+      "details": "**Attribut:** Charisma\n\n**Gewicht:** Variiert\n\n**Verwenden:** Eine bekannte Melodie spielen (SG 10) oder eine Melodie improvisieren (SG 15)\n\n**Varianten:** Dudelsack (30 GM, 3 kg), Flöte (2 GM, 0,5 kg), Gambe (30 GM, 0,5 kg), Hackbrett (25 GM, 5 kg), Horn (3 GM, 1 kg), Laute (35 GM, 1 kg), Leier (30 GM, 1 kg), Panflöte (12 GM, 1 kg), Schalmei (2 GM, 0,5 kg), Trommel (6 GM, 1,5 kg)",
+      "daten": {
+        "typ": "Werkzeug",
+        "kosten": "Preis variiert",
+        "gewicht": "Variiert",
+        "attribut": "Charisma"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Werkzeug",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/navigator-s-tools",
+      "titel": "Navigationswerkzeug",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Werkzeug",
+      "kurzfassung": [
+        "Attribut: Weisheit",
+        "Gewicht: 1 kg",
+        "Verwenden: Einen Kurs festlegen (SG 10) oder die Position durch Sternbeobachtung bestimmen (SG 15)",
+        "Kosten: 25 GM"
+      ],
+      "details": "**Attribut:** Weisheit\n\n**Gewicht:** 1 kg\n\n**Verwenden:** Einen Kurs festlegen (SG 10) oder die Position durch Sternbeobachtung bestimmen (SG 15)",
+      "daten": {
+        "typ": "Werkzeug",
+        "kosten": "25 GM",
+        "gewicht": "1 kg",
+        "attribut": "Weisheit"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Werkzeug",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/painter-s-supplies",
+      "titel": "Malutensilien",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Werkzeug",
+      "kurzfassung": [
+        "Attribut: Weisheit",
+        "Gewicht: 2,5 kg",
+        "Verwenden: Ein erkennbares Bild von etwas anfertigen, was du gesehen hast (SG 10)",
+        "Herstellen: Druidischer Fokus, Heiliges Symbol",
+        "Kosten: 10 GM"
+      ],
+      "details": "**Attribut:** Weisheit\n\n**Gewicht:** 2,5 kg\n\n**Verwenden:** Ein erkennbares Bild von etwas anfertigen, was du gesehen hast (SG 10)\n\n**Herstellen:** Druidischer Fokus, Heiliges Symbol",
+      "daten": {
+        "typ": "Werkzeug",
+        "kosten": "10 GM",
+        "gewicht": "2,5 kg",
+        "attribut": "Weisheit"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Werkzeug",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/poisoner-s-kit",
+      "titel": "Giftmischerausrüstung",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Werkzeug",
+      "kurzfassung": [
+        "Attribut: Intelligenz",
+        "Gewicht: 1 kg",
+        "Verwenden: Einen vergifteten Gegenstand erkennen (SG 10)",
+        "Herstellen: Einfaches Gift",
+        "Kosten: 50 GM"
+      ],
+      "details": "**Attribut:** Intelligenz\n\n**Gewicht:** 1 kg\n\n**Verwenden:** Einen vergifteten Gegenstand erkennen (SG 10)\n\n**Herstellen:** Einfaches Gift",
+      "daten": {
+        "typ": "Werkzeug",
+        "kosten": "50 GM",
+        "gewicht": "1 kg",
+        "attribut": "Intelligenz"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Werkzeug",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/potter-s-tools",
+      "titel": "Töpferwerkzeug",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Werkzeug",
+      "kurzfassung": [
+        "Attribut: Intelligenz",
+        "Gewicht: 1,5 kg",
+        "Verwenden: Bestimmen, was ein Keramikbehälter in den letzten 24 Stunden enthalten hat (SG 15)",
+        "Herstellen: Krug, Lampe",
+        "Kosten: 10 GM"
+      ],
+      "details": "**Attribut:** Intelligenz\n\n**Gewicht:** 1,5 kg\n\n**Verwenden:** Bestimmen, was ein Keramikbehälter in den letzten 24 Stunden enthalten hat (SG 15)\n\n**Herstellen:** Krug, Lampe",
+      "daten": {
+        "typ": "Werkzeug",
+        "kosten": "10 GM",
+        "gewicht": "1,5 kg",
+        "attribut": "Intelligenz"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Werkzeug",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/smith-s-tools",
+      "titel": "Schmiedewerkzeug",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Werkzeug",
+      "kurzfassung": [
+        "Attribut: Stärke",
+        "Gewicht: 4 kg",
+        "Verwenden: Eine Tür oder einen Behälter aufbrechen (SG 20)",
+        "Herstellen: Jede Nahkampfwaffe (außer Kampfstab, Knüppel, Peitsche und Zweihandknüppel), mittelschwere Rüstung (außer Fellrüstung), schwere Rüstung…",
+        "Kosten: 20 GM"
+      ],
+      "details": "**Attribut:** Stärke\n\n**Gewicht:** 4 kg\n\n**Verwenden:** Eine Tür oder einen Behälter aufbrechen (SG 20)\n\n**Herstellen:** Jede Nahkampfwaffe (außer Kampfstab, Knüppel, Peitsche und Zweihandknüppel), mittelschwere Rüstung (außer Fellrüstung), schwere Rüstung, Brechstange, Eimer, Eisenstachel, Eisentopf, Enterhaken, Feuerwaffenmunition, Kette, Krähenfüße, Metallkügelchen, Schleudermunition",
+      "daten": {
+        "typ": "Werkzeug",
+        "kosten": "20 GM",
+        "gewicht": "4 kg",
+        "attribut": "Stärke"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Werkzeug",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/thieves-tools",
+      "titel": "Diebeswerkzeug",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Werkzeug",
+      "kurzfassung": [
+        "Attribut: Geschicklichkeit",
+        "Gewicht: 0,5 kg",
+        "Verwenden: Ein Schloss knacken (SG 15) oder eine Falle entschärfen (SG 15)",
+        "Kosten: 25 GM"
+      ],
+      "details": "**Attribut:** Geschicklichkeit\n\n**Gewicht:** 0,5 kg\n\n**Verwenden:** Ein Schloss knacken (SG 15) oder eine Falle entschärfen (SG 15)",
+      "daten": {
+        "typ": "Werkzeug",
+        "kosten": "25 GM",
+        "gewicht": "0,5 kg",
+        "attribut": "Geschicklichkeit"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Werkzeug",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/tinker-s-tools",
+      "titel": "Tüftlerwerkzeug",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Werkzeug",
+      "kurzfassung": [
+        "Attribut: Geschicklichkeit",
+        "Gewicht: 5 kg",
+        "Verwenden: Einen winzigen Gegenstand aus Abfällen herstellen, der nach einer Minute zerfällt (SG 20)",
+        "Herstellen: Muskete, Pistole, Glocke, abdeckbare Laterne, Blendlaterne, Flasche, Handschellen, Jagdfalle, Schaufel, Schloss, Signalpfeife, Spiegel…",
+        "Kosten: 50 GM"
+      ],
+      "details": "**Attribut:** Geschicklichkeit\n\n**Gewicht:** 5 kg\n\n**Verwenden:** Einen winzigen Gegenstand aus Abfällen herstellen, der nach einer Minute zerfällt (SG 20)\n\n**Herstellen:** Muskete, Pistole, Glocke, abdeckbare Laterne, Blendlaterne, Flasche, Handschellen, Jagdfalle, Schaufel, Schloss, Signalpfeife, Spiegel, Zunderkästchen",
+      "daten": {
+        "typ": "Werkzeug",
+        "kosten": "50 GM",
+        "gewicht": "5 kg",
+        "attribut": "Geschicklichkeit"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Werkzeug",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/weaver-s-tools",
+      "titel": "Weberwerkzeug",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Werkzeug",
+      "kurzfassung": [
+        "Attribut: Geschicklichkeit",
+        "Gewicht: 2,5 kg",
+        "Verwenden: Einen Riss in Kleidung flicken (SG 10) oder eine winzige Näharbeit anfertigen (SG 10)",
+        "Herstellen: Gepolsterte Rüstung, feine Kleidung, Decke, Netz, Korb, Reisekleidung, Robe, Sack, Seil, Schlafsack, Schnur, Zelt",
+        "Kosten: 1 GM"
+      ],
+      "details": "**Attribut:** Geschicklichkeit\n\n**Gewicht:** 2,5 kg\n\n**Verwenden:** Einen Riss in Kleidung flicken (SG 10) oder eine winzige Näharbeit anfertigen (SG 10)\n\n**Herstellen:** Gepolsterte Rüstung, feine Kleidung, Decke, Netz, Korb, Reisekleidung, Robe, Sack, Seil, Schlafsack, Schnur, Zelt",
+      "daten": {
+        "typ": "Werkzeug",
+        "kosten": "1 GM",
+        "gewicht": "2,5 kg",
+        "attribut": "Geschicklichkeit"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Werkzeug",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/woodcarver-s-tools",
+      "titel": "Holzschnitzwerkzeug",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Werkzeug",
+      "kurzfassung": [
+        "Attribut: Geschicklichkeit",
+        "Gewicht: 2,5 kg",
+        "Verwenden: Muster in Holz schnitzen (SG 10)",
+        "Herstellen: Fernkampfwaffen (außer Muskete, Pistole und Schleuder), Kampfstab, Knüppel, Zweihandknüppel, Arkaner Fokus, Blasrohrpfeile, Bolzen, Druidischer…",
+        "Kosten: 1 GM"
+      ],
+      "details": "**Attribut:** Geschicklichkeit\n\n**Gewicht:** 2,5 kg\n\n**Verwenden:** Muster in Holz schnitzen (SG 10)\n\n**Herstellen:** Fernkampfwaffen (außer Muskete, Pistole und Schleuder), Kampfstab, Knüppel, Zweihandknüppel, Arkaner Fokus, Blasrohrpfeile, Bolzen, Druidischer Fokus, Pfeile, Tintenfüller",
+      "daten": {
+        "typ": "Werkzeug",
+        "kosten": "1 GM",
+        "gewicht": "2,5 kg",
+        "attribut": "Geschicklichkeit"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Ausrüstung – Werkzeug",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    }
+  ]
+}

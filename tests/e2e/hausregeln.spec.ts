@@ -73,7 +73,7 @@ test("bearbeiten, löschen und rückgängig", async ({ page }) => {
   await page.getByRole("button", { name: "Löschen" }).click();
   await expect(page.locator(".meldung")).toContainText("gelöscht");
   await page.keyboard.type("patz");
-  await expect(page.locator(".treffer")).toHaveCount(0);
+  await expect(page.locator(".treffer", { hasText: "Patzer" })).toHaveCount(0);
 
   await page.locator(".meldung button").click();
   await page.keyboard.press("Escape");

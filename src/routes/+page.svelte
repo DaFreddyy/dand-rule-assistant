@@ -171,6 +171,15 @@
       szenenGeladen = true;
     });
     suchfeld.focus();
+    // Suchindex der aktiven Sprache sofort, den der anderen im Leerlauf aufbauen
+    const leerlauf = (fn: () => void) =>
+      "requestIdleCallback" in window
+        ? requestIdleCallback(fn, { timeout: 2000 })
+        : setTimeout(fn, 300);
+    leerlauf(() => {
+      werke[sprache].suche.vorbereiten();
+      leerlauf(() => werke[andereSprache].suche.vorbereiten());
+    });
     if (!istTauri()) return () => window.removeEventListener("focus", beiFokus);
     import("@tauri-apps/api/app").then(
       async ({ getVersion }) => (version = await getVersion()),
@@ -593,6 +602,18 @@
                     </b>{:else}{teil.text}{/if}{/each}
               </span>
               <span class="kat kat-{tr.kategorie}">
+                {#if tr.konzentration}<abbr
+                    class="marker"
+                    title={t(sprache, "zauber.konzentration")}
+                  >
+                    {t(sprache, "zauber.k")}
+                  </abbr>{/if}
+                {#if tr.ritual}<abbr
+                    class="marker"
+                    title={t(sprache, "zauber.ritual")}
+                  >
+                    R
+                  </abbr>{/if}
                 {t(sprache, `kategorie.${tr.kategorie}`)}
               </span>
             </button>
@@ -970,6 +991,18 @@
   .kat {
     font-size: 0.75rem;
     white-space: nowrap;
+  }
+  .marker {
+    display: inline-block;
+    min-width: 1.1em;
+    margin-right: 0.2rem;
+    padding: 0 0.2rem;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    color: var(--hg);
+    background: var(--k-zauber);
+    border-radius: 3px;
   }
   .leer {
     padding: 0.5rem 0.75rem;

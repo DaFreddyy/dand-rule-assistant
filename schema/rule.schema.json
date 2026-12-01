@@ -268,7 +268,8 @@
           "description": "0 = Zaubertrick"
         },
         "schule": {
-          "type": "string"
+          "type": "string",
+          "description": "Schule in der Sprache der Datei, z. B. 'Hervorrufung' / 'Evocation'"
         },
         "zeitaufwand": {
           "type": "string"
@@ -280,9 +281,10 @@
           "type": "array",
           "items": {
             "type": "string",
-            "enum": ["V", "G", "M"]
+            "enum": ["V", "G", "S", "M"]
           },
-          "uniqueItems": true
+          "uniqueItems": true,
+          "description": "V = verbal, G/S = Geste (DE: G, EN: S), M = Material"
         },
         "material": {
           "type": "string"
@@ -355,6 +357,22 @@
         },
         "ruestungsklasse": {
           "type": "string"
+        },
+        "staerke": {
+          "type": "string",
+          "description": "Rüstung: Mindest-Stärke, z. B. 'Stä. 13'"
+        },
+        "heimlichkeit": {
+          "type": "string",
+          "description": "Rüstung: Auswirkung auf Heimlichkeit, z. B. 'Nachteil'"
+        },
+        "anlegen": {
+          "type": "string",
+          "description": "Rüstung: Zeit zum An- und Ablegen"
+        },
+        "attribut": {
+          "type": "string",
+          "description": "Werkzeug: zugehöriges Attribut"
         }
       }
     },

@@ -1,0 +1,5471 @@
+{
+  "schemaVersion": "1.1.0",
+  "quelle": "srd-5.2.1",
+  "sprache": "en",
+  "eintraege": [
+    {
+      "id": "srd521:weapon/club",
+      "titel": "Club",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Simple Melee Weapons",
+      "kurzfassung": [
+        "Damage: 1d4 Bludgeoning",
+        "Properties: Light",
+        "Mastery Slow: If you hit a creature with this weapon and deal damage to it, you can reduce its Speed by 10 feet until the start of your next turn.",
+        "Weight: 2 lb. · Cost: 1 SP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d4 Bludgeoning"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Light"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Slow"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "2 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "1 SP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/light",
+        "srd521:mastery/slow"
+      ],
+      "daten": {
+        "typ": "Simple Melee Weapons",
+        "schaden": "1d4 Bludgeoning",
+        "eigenschaften": [
+          "Light"
+        ],
+        "meisterschaft": "srd521:mastery/slow",
+        "gewicht": "2 lb.",
+        "kosten": "1 SP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/dagger",
+      "titel": "Dagger",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Simple Melee Weapons",
+      "kurzfassung": [
+        "Damage: 1d4 Piercing",
+        "Properties: Finesse, Light, Thrown (Range 20/60)",
+        "Mastery Nick: When you make the extra attack of the Light property, you can make it as part of the Attack action instead of as a Bonus Action.",
+        "Weight: 1 lb. · Cost: 2 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d4 Piercing"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Finesse, Light, Thrown (Range 20/60)"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Nick"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "1 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "2 GP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/finesse",
+        "srd521:property/light",
+        "srd521:property/thrown",
+        "srd521:property/range",
+        "srd521:mastery/nick"
+      ],
+      "daten": {
+        "typ": "Simple Melee Weapons",
+        "schaden": "1d4 Piercing",
+        "eigenschaften": [
+          "Finesse",
+          "Light",
+          "Thrown (Range 20/60)"
+        ],
+        "meisterschaft": "srd521:mastery/nick",
+        "gewicht": "1 lb.",
+        "kosten": "2 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/greatclub",
+      "titel": "Greatclub",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Simple Melee Weapons",
+      "kurzfassung": [
+        "Damage: 1d8 Bludgeoning",
+        "Properties: Two-Handed",
+        "Mastery Push: If you hit a creature with this weapon, you can push the creature up to 10 feet straight away from yourself if it is Large or smaller.",
+        "Weight: 10 lb. · Cost: 2 SP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d8 Bludgeoning"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Two-Handed"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Push"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "10 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "2 SP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/two-handed",
+        "srd521:mastery/push"
+      ],
+      "daten": {
+        "typ": "Simple Melee Weapons",
+        "schaden": "1d8 Bludgeoning",
+        "eigenschaften": [
+          "Two-Handed"
+        ],
+        "meisterschaft": "srd521:mastery/push",
+        "gewicht": "10 lb.",
+        "kosten": "2 SP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/handaxe",
+      "titel": "Handaxe",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Simple Melee Weapons",
+      "kurzfassung": [
+        "Damage: 1d6 Slashing",
+        "Properties: Light, Thrown (Range 20/60)",
+        "Mastery Vex: If you hit a creature with this weapon and deal damage to the creature, you have Advantage on your next attack roll against that creature before…",
+        "Weight: 2 lb. · Cost: 5 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d6 Slashing"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Light, Thrown (Range 20/60)"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Vex"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "2 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "5 GP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/light",
+        "srd521:property/thrown",
+        "srd521:property/range",
+        "srd521:mastery/vex"
+      ],
+      "daten": {
+        "typ": "Simple Melee Weapons",
+        "schaden": "1d6 Slashing",
+        "eigenschaften": [
+          "Light",
+          "Thrown (Range 20/60)"
+        ],
+        "meisterschaft": "srd521:mastery/vex",
+        "gewicht": "2 lb.",
+        "kosten": "5 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/javelin",
+      "titel": "Javelin",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Simple Melee Weapons",
+      "kurzfassung": [
+        "Damage: 1d6 Piercing",
+        "Properties: Thrown (Range 30/120)",
+        "Mastery Slow: If you hit a creature with this weapon and deal damage to it, you can reduce its Speed by 10 feet until the start of your next turn.",
+        "Weight: 2 lb. · Cost: 5 SP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d6 Piercing"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Thrown (Range 30/120)"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Slow"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "2 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "5 SP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/thrown",
+        "srd521:property/range",
+        "srd521:mastery/slow"
+      ],
+      "daten": {
+        "typ": "Simple Melee Weapons",
+        "schaden": "1d6 Piercing",
+        "eigenschaften": [
+          "Thrown (Range 30/120)"
+        ],
+        "meisterschaft": "srd521:mastery/slow",
+        "gewicht": "2 lb.",
+        "kosten": "5 SP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/light-hammer",
+      "titel": "Light Hammer",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Simple Melee Weapons",
+      "kurzfassung": [
+        "Damage: 1d4 Bludgeoning",
+        "Properties: Light, Thrown (Range 20/60)",
+        "Mastery Nick: When you make the extra attack of the Light property, you can make it as part of the Attack action instead of as a Bonus Action.",
+        "Weight: 2 lb. · Cost: 2 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d4 Bludgeoning"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Light, Thrown (Range 20/60)"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Nick"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "2 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "2 GP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/light",
+        "srd521:property/thrown",
+        "srd521:property/range",
+        "srd521:mastery/nick"
+      ],
+      "daten": {
+        "typ": "Simple Melee Weapons",
+        "schaden": "1d4 Bludgeoning",
+        "eigenschaften": [
+          "Light",
+          "Thrown (Range 20/60)"
+        ],
+        "meisterschaft": "srd521:mastery/nick",
+        "gewicht": "2 lb.",
+        "kosten": "2 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/mace",
+      "titel": "Mace",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Simple Melee Weapons",
+      "kurzfassung": [
+        "Damage: 1d6 Bludgeoning",
+        "Mastery Sap: If you hit a creature with this weapon, that creature has Disadvantage on its next attack roll before the start of your next turn.",
+        "Weight: 4 lb. · Cost: 5 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d6 Bludgeoning"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "–"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Sap"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "4 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "5 GP"
+        }
+      ],
+      "verweise": [
+        "srd521:mastery/sap"
+      ],
+      "daten": {
+        "typ": "Simple Melee Weapons",
+        "schaden": "1d6 Bludgeoning",
+        "eigenschaften": [],
+        "meisterschaft": "srd521:mastery/sap",
+        "gewicht": "4 lb.",
+        "kosten": "5 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/quarterstaff",
+      "titel": "Quarterstaff",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Simple Melee Weapons",
+      "kurzfassung": [
+        "Damage: 1d6 Bludgeoning",
+        "Properties: Versatile (1d8)",
+        "Mastery Topple: If you hit a creature with this weapon, you can force the creature to make a Constitution saving throw (DC 8 plus the ability modifier used to…",
+        "Weight: 4 lb. · Cost: 2 SP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d6 Bludgeoning"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Versatile (1d8)"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Topple"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "4 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "2 SP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/versatile",
+        "srd521:mastery/topple"
+      ],
+      "daten": {
+        "typ": "Simple Melee Weapons",
+        "schaden": "1d6 Bludgeoning",
+        "eigenschaften": [
+          "Versatile (1d8)"
+        ],
+        "meisterschaft": "srd521:mastery/topple",
+        "gewicht": "4 lb.",
+        "kosten": "2 SP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/sickle",
+      "titel": "Sickle",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Simple Melee Weapons",
+      "kurzfassung": [
+        "Damage: 1d4 Slashing",
+        "Properties: Light",
+        "Mastery Nick: When you make the extra attack of the Light property, you can make it as part of the Attack action instead of as a Bonus Action.",
+        "Weight: 2 lb. · Cost: 1 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d4 Slashing"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Light"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Nick"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "2 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "1 GP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/light",
+        "srd521:mastery/nick"
+      ],
+      "daten": {
+        "typ": "Simple Melee Weapons",
+        "schaden": "1d4 Slashing",
+        "eigenschaften": [
+          "Light"
+        ],
+        "meisterschaft": "srd521:mastery/nick",
+        "gewicht": "2 lb.",
+        "kosten": "1 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/spear",
+      "titel": "Spear",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Simple Melee Weapons",
+      "kurzfassung": [
+        "Damage: 1d6 Piercing",
+        "Properties: Thrown (Range 20/60), Versatile (1d8)",
+        "Mastery Sap: If you hit a creature with this weapon, that creature has Disadvantage on its next attack roll before the start of your next turn.",
+        "Weight: 3 lb. · Cost: 1 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d6 Piercing"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Thrown (Range 20/60), Versatile (1d8)"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Sap"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "3 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "1 GP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/thrown",
+        "srd521:property/range",
+        "srd521:property/versatile",
+        "srd521:mastery/sap"
+      ],
+      "daten": {
+        "typ": "Simple Melee Weapons",
+        "schaden": "1d6 Piercing",
+        "eigenschaften": [
+          "Thrown (Range 20/60)",
+          "Versatile (1d8)"
+        ],
+        "meisterschaft": "srd521:mastery/sap",
+        "gewicht": "3 lb.",
+        "kosten": "1 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/dart",
+      "titel": "Dart",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Simple Ranged Weapons",
+      "kurzfassung": [
+        "Damage: 1d4 Piercing",
+        "Properties: Finesse, Thrown (Range 20/60)",
+        "Mastery Vex: If you hit a creature with this weapon and deal damage to the creature, you have Advantage on your next attack roll against that creature before…",
+        "Weight: 1/4 lb. · Cost: 5 CP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d4 Piercing"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Finesse, Thrown (Range 20/60)"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Vex"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "1/4 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "5 CP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/finesse",
+        "srd521:property/thrown",
+        "srd521:property/range",
+        "srd521:mastery/vex"
+      ],
+      "daten": {
+        "typ": "Simple Ranged Weapons",
+        "schaden": "1d4 Piercing",
+        "eigenschaften": [
+          "Finesse",
+          "Thrown (Range 20/60)"
+        ],
+        "meisterschaft": "srd521:mastery/vex",
+        "gewicht": "1/4 lb.",
+        "kosten": "5 CP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/light-crossbow",
+      "titel": "Light Crossbow",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Simple Ranged Weapons",
+      "kurzfassung": [
+        "Damage: 1d8 Piercing",
+        "Properties: Ammunition (Range 80/320; Bolt), Loading, Two-Handed",
+        "Mastery Slow: If you hit a creature with this weapon and deal damage to it, you can reduce its Speed by 10 feet until the start of your next turn.",
+        "Weight: 5 lb. · Cost: 25 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d8 Piercing"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Ammunition (Range 80/320; Bolt), Loading, Two-Handed"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Slow"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "5 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "25 GP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/ammunition",
+        "srd521:property/range",
+        "srd521:property/loading",
+        "srd521:property/two-handed",
+        "srd521:mastery/slow"
+      ],
+      "daten": {
+        "typ": "Simple Ranged Weapons",
+        "schaden": "1d8 Piercing",
+        "eigenschaften": [
+          "Ammunition (Range 80/320; Bolt)",
+          "Loading",
+          "Two-Handed"
+        ],
+        "meisterschaft": "srd521:mastery/slow",
+        "gewicht": "5 lb.",
+        "kosten": "25 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/shortbow",
+      "titel": "Shortbow",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Simple Ranged Weapons",
+      "kurzfassung": [
+        "Damage: 1d6 Piercing",
+        "Properties: Ammunition (Range 80/320; Arrow), Two-Handed",
+        "Mastery Vex: If you hit a creature with this weapon and deal damage to the creature, you have Advantage on your next attack roll against that creature before…",
+        "Weight: 2 lb. · Cost: 25 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d6 Piercing"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Ammunition (Range 80/320; Arrow), Two-Handed"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Vex"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "2 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "25 GP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/ammunition",
+        "srd521:property/range",
+        "srd521:property/two-handed",
+        "srd521:mastery/vex"
+      ],
+      "daten": {
+        "typ": "Simple Ranged Weapons",
+        "schaden": "1d6 Piercing",
+        "eigenschaften": [
+          "Ammunition (Range 80/320; Arrow)",
+          "Two-Handed"
+        ],
+        "meisterschaft": "srd521:mastery/vex",
+        "gewicht": "2 lb.",
+        "kosten": "25 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/sling",
+      "titel": "Sling",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Simple Ranged Weapons",
+      "kurzfassung": [
+        "Damage: 1d4 Bludgeoning",
+        "Properties: Ammunition (Range 30/120; Bullet)",
+        "Mastery Slow: If you hit a creature with this weapon and deal damage to it, you can reduce its Speed by 10 feet until the start of your next turn.",
+        "Weight: - · Cost: 1 SP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d4 Bludgeoning"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Ammunition (Range 30/120; Bullet)"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Slow"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "-"
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "1 SP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/ammunition",
+        "srd521:property/range",
+        "srd521:mastery/slow"
+      ],
+      "daten": {
+        "typ": "Simple Ranged Weapons",
+        "schaden": "1d4 Bludgeoning",
+        "eigenschaften": [
+          "Ammunition (Range 30/120; Bullet)"
+        ],
+        "meisterschaft": "srd521:mastery/slow",
+        "gewicht": "-",
+        "kosten": "1 SP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/battleaxe",
+      "titel": "Battleaxe",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Martial Melee Weapons",
+      "kurzfassung": [
+        "Damage: 1d8 Slashing",
+        "Properties: Versatile (1d10)",
+        "Mastery Topple: If you hit a creature with this weapon, you can force the creature to make a Constitution saving throw (DC 8 plus the ability modifier used to…",
+        "Weight: 4 lb. · Cost: 10 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d8 Slashing"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Versatile (1d10)"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Topple"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "4 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "10 GP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/versatile",
+        "srd521:mastery/topple"
+      ],
+      "daten": {
+        "typ": "Martial Melee Weapons",
+        "schaden": "1d8 Slashing",
+        "eigenschaften": [
+          "Versatile (1d10)"
+        ],
+        "meisterschaft": "srd521:mastery/topple",
+        "gewicht": "4 lb.",
+        "kosten": "10 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/flail",
+      "titel": "Flail",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Martial Melee Weapons",
+      "kurzfassung": [
+        "Damage: 1d8 Bludgeoning",
+        "Mastery Sap: If you hit a creature with this weapon, that creature has Disadvantage on its next attack roll before the start of your next turn.",
+        "Weight: 2 lb. · Cost: 10 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d8 Bludgeoning"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "–"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Sap"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "2 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "10 GP"
+        }
+      ],
+      "verweise": [
+        "srd521:mastery/sap"
+      ],
+      "daten": {
+        "typ": "Martial Melee Weapons",
+        "schaden": "1d8 Bludgeoning",
+        "eigenschaften": [],
+        "meisterschaft": "srd521:mastery/sap",
+        "gewicht": "2 lb.",
+        "kosten": "10 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/glaive",
+      "titel": "Glaive",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Martial Melee Weapons",
+      "kurzfassung": [
+        "Damage: 1d10 Slashing",
+        "Properties: Heavy, Reach, Two-Handed",
+        "Mastery Graze: If your attack roll with this weapon misses a creature, you can deal damage to that creature equal to the ability modifier you used to make the…",
+        "Weight: 6 lb. · Cost: 20 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d10 Slashing"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Heavy, Reach, Two-Handed"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Graze"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "6 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "20 GP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/heavy",
+        "srd521:property/reach",
+        "srd521:property/two-handed",
+        "srd521:mastery/graze"
+      ],
+      "daten": {
+        "typ": "Martial Melee Weapons",
+        "schaden": "1d10 Slashing",
+        "eigenschaften": [
+          "Heavy",
+          "Reach",
+          "Two-Handed"
+        ],
+        "meisterschaft": "srd521:mastery/graze",
+        "gewicht": "6 lb.",
+        "kosten": "20 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/greataxe",
+      "titel": "Greataxe",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Martial Melee Weapons",
+      "kurzfassung": [
+        "Damage: 1d12 Slashing",
+        "Properties: Heavy, Two-Handed",
+        "Mastery Cleave: If you hit a creature with a melee attack roll using this weapon, you can make a melee attack roll with the weapon against a second creature…",
+        "Weight: 7 lb. · Cost: 30 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d12 Slashing"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Heavy, Two-Handed"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Cleave"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "7 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "30 GP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/heavy",
+        "srd521:property/two-handed",
+        "srd521:mastery/cleave"
+      ],
+      "daten": {
+        "typ": "Martial Melee Weapons",
+        "schaden": "1d12 Slashing",
+        "eigenschaften": [
+          "Heavy",
+          "Two-Handed"
+        ],
+        "meisterschaft": "srd521:mastery/cleave",
+        "gewicht": "7 lb.",
+        "kosten": "30 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/greatsword",
+      "titel": "Greatsword",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Martial Melee Weapons",
+      "kurzfassung": [
+        "Damage: 2d6 Slashing",
+        "Properties: Heavy, Two-Handed",
+        "Mastery Graze: If your attack roll with this weapon misses a creature, you can deal damage to that creature equal to the ability modifier you used to make the…",
+        "Weight: 6 lb. · Cost: 50 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "2d6 Slashing"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Heavy, Two-Handed"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Graze"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "6 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "50 GP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/heavy",
+        "srd521:property/two-handed",
+        "srd521:mastery/graze"
+      ],
+      "daten": {
+        "typ": "Martial Melee Weapons",
+        "schaden": "2d6 Slashing",
+        "eigenschaften": [
+          "Heavy",
+          "Two-Handed"
+        ],
+        "meisterschaft": "srd521:mastery/graze",
+        "gewicht": "6 lb.",
+        "kosten": "50 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/halberd",
+      "titel": "Halberd",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Martial Melee Weapons",
+      "kurzfassung": [
+        "Damage: 1d10 Slashing",
+        "Properties: Heavy, Reach, Two-Handed",
+        "Mastery Cleave: If you hit a creature with a melee attack roll using this weapon, you can make a melee attack roll with the weapon against a second creature…",
+        "Weight: 6 lb. · Cost: 20 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d10 Slashing"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Heavy, Reach, Two-Handed"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Cleave"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "6 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "20 GP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/heavy",
+        "srd521:property/reach",
+        "srd521:property/two-handed",
+        "srd521:mastery/cleave"
+      ],
+      "daten": {
+        "typ": "Martial Melee Weapons",
+        "schaden": "1d10 Slashing",
+        "eigenschaften": [
+          "Heavy",
+          "Reach",
+          "Two-Handed"
+        ],
+        "meisterschaft": "srd521:mastery/cleave",
+        "gewicht": "6 lb.",
+        "kosten": "20 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/lance",
+      "titel": "Lance",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Martial Melee Weapons",
+      "kurzfassung": [
+        "Damage: 1d10 Piercing",
+        "Properties: Heavy, Reach, Two-Handed (unless mounted)",
+        "Mastery Topple: If you hit a creature with this weapon, you can force the creature to make a Constitution saving throw (DC 8 plus the ability modifier used to…",
+        "Weight: 6 lb. · Cost: 10 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d10 Piercing"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Heavy, Reach, Two-Handed (unless mounted)"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Topple"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "6 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "10 GP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/heavy",
+        "srd521:property/reach",
+        "srd521:property/two-handed",
+        "srd521:mastery/topple"
+      ],
+      "daten": {
+        "typ": "Martial Melee Weapons",
+        "schaden": "1d10 Piercing",
+        "eigenschaften": [
+          "Heavy",
+          "Reach",
+          "Two-Handed (unless mounted)"
+        ],
+        "meisterschaft": "srd521:mastery/topple",
+        "gewicht": "6 lb.",
+        "kosten": "10 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/longsword",
+      "titel": "Longsword",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Martial Melee Weapons",
+      "kurzfassung": [
+        "Damage: 1d8 Slashing",
+        "Properties: Versatile (1d10)",
+        "Mastery Sap: If you hit a creature with this weapon, that creature has Disadvantage on its next attack roll before the start of your next turn.",
+        "Weight: 3 lb. · Cost: 15 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d8 Slashing"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Versatile (1d10)"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Sap"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "3 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "15 GP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/versatile",
+        "srd521:mastery/sap"
+      ],
+      "daten": {
+        "typ": "Martial Melee Weapons",
+        "schaden": "1d8 Slashing",
+        "eigenschaften": [
+          "Versatile (1d10)"
+        ],
+        "meisterschaft": "srd521:mastery/sap",
+        "gewicht": "3 lb.",
+        "kosten": "15 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/maul",
+      "titel": "Maul",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Martial Melee Weapons",
+      "kurzfassung": [
+        "Damage: 2d6 Bludgeoning",
+        "Properties: Heavy, Two-Handed",
+        "Mastery Topple: If you hit a creature with this weapon, you can force the creature to make a Constitution saving throw (DC 8 plus the ability modifier used to…",
+        "Weight: 10 lb. · Cost: 10 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "2d6 Bludgeoning"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Heavy, Two-Handed"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Topple"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "10 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "10 GP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/heavy",
+        "srd521:property/two-handed",
+        "srd521:mastery/topple"
+      ],
+      "daten": {
+        "typ": "Martial Melee Weapons",
+        "schaden": "2d6 Bludgeoning",
+        "eigenschaften": [
+          "Heavy",
+          "Two-Handed"
+        ],
+        "meisterschaft": "srd521:mastery/topple",
+        "gewicht": "10 lb.",
+        "kosten": "10 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/morningstar",
+      "titel": "Morningstar",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Martial Melee Weapons",
+      "kurzfassung": [
+        "Damage: 1d8 Piercing",
+        "Mastery Sap: If you hit a creature with this weapon, that creature has Disadvantage on its next attack roll before the start of your next turn.",
+        "Weight: 4 lb. · Cost: 15 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d8 Piercing"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "–"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Sap"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "4 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "15 GP"
+        }
+      ],
+      "verweise": [
+        "srd521:mastery/sap"
+      ],
+      "daten": {
+        "typ": "Martial Melee Weapons",
+        "schaden": "1d8 Piercing",
+        "eigenschaften": [],
+        "meisterschaft": "srd521:mastery/sap",
+        "gewicht": "4 lb.",
+        "kosten": "15 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/pike",
+      "titel": "Pike",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Martial Melee Weapons",
+      "kurzfassung": [
+        "Damage: 1d10 Piercing",
+        "Properties: Heavy, Reach, Two-Handed",
+        "Mastery Push: If you hit a creature with this weapon, you can push the creature up to 10 feet straight away from yourself if it is Large or smaller.",
+        "Weight: 18 lb. · Cost: 5 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d10 Piercing"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Heavy, Reach, Two-Handed"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Push"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "18 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "5 GP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/heavy",
+        "srd521:property/reach",
+        "srd521:property/two-handed",
+        "srd521:mastery/push"
+      ],
+      "daten": {
+        "typ": "Martial Melee Weapons",
+        "schaden": "1d10 Piercing",
+        "eigenschaften": [
+          "Heavy",
+          "Reach",
+          "Two-Handed"
+        ],
+        "meisterschaft": "srd521:mastery/push",
+        "gewicht": "18 lb.",
+        "kosten": "5 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/rapier",
+      "titel": "Rapier",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Martial Melee Weapons",
+      "kurzfassung": [
+        "Damage: 1d8 Piercing",
+        "Properties: Finesse",
+        "Mastery Vex: If you hit a creature with this weapon and deal damage to the creature, you have Advantage on your next attack roll against that creature before…",
+        "Weight: 2 lb. · Cost: 25 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d8 Piercing"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Finesse"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Vex"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "2 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "25 GP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/finesse",
+        "srd521:mastery/vex"
+      ],
+      "daten": {
+        "typ": "Martial Melee Weapons",
+        "schaden": "1d8 Piercing",
+        "eigenschaften": [
+          "Finesse"
+        ],
+        "meisterschaft": "srd521:mastery/vex",
+        "gewicht": "2 lb.",
+        "kosten": "25 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/scimitar",
+      "titel": "Scimitar",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Martial Melee Weapons",
+      "kurzfassung": [
+        "Damage: 1d6 Slashing",
+        "Properties: Finesse, Light",
+        "Mastery Nick: When you make the extra attack of the Light property, you can make it as part of the Attack action instead of as a Bonus Action.",
+        "Weight: 3 lb. · Cost: 25 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d6 Slashing"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Finesse, Light"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Nick"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "3 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "25 GP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/finesse",
+        "srd521:property/light",
+        "srd521:mastery/nick"
+      ],
+      "daten": {
+        "typ": "Martial Melee Weapons",
+        "schaden": "1d6 Slashing",
+        "eigenschaften": [
+          "Finesse",
+          "Light"
+        ],
+        "meisterschaft": "srd521:mastery/nick",
+        "gewicht": "3 lb.",
+        "kosten": "25 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/shortsword",
+      "titel": "Shortsword",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Martial Melee Weapons",
+      "kurzfassung": [
+        "Damage: 1d6 Piercing",
+        "Properties: Finesse, Light",
+        "Mastery Vex: If you hit a creature with this weapon and deal damage to the creature, you have Advantage on your next attack roll against that creature before…",
+        "Weight: 2 lb. · Cost: 10 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d6 Piercing"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Finesse, Light"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Vex"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "2 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "10 GP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/finesse",
+        "srd521:property/light",
+        "srd521:mastery/vex"
+      ],
+      "daten": {
+        "typ": "Martial Melee Weapons",
+        "schaden": "1d6 Piercing",
+        "eigenschaften": [
+          "Finesse",
+          "Light"
+        ],
+        "meisterschaft": "srd521:mastery/vex",
+        "gewicht": "2 lb.",
+        "kosten": "10 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/trident",
+      "titel": "Trident",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Martial Melee Weapons",
+      "kurzfassung": [
+        "Damage: 1d8 Piercing",
+        "Properties: Thrown (Range 20/60), Versatile (1d10)",
+        "Mastery Topple: If you hit a creature with this weapon, you can force the creature to make a Constitution saving throw (DC 8 plus the ability modifier used to…",
+        "Weight: 4 lb. · Cost: 5 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d8 Piercing"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Thrown (Range 20/60), Versatile (1d10)"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Topple"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "4 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "5 GP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/thrown",
+        "srd521:property/range",
+        "srd521:property/versatile",
+        "srd521:mastery/topple"
+      ],
+      "daten": {
+        "typ": "Martial Melee Weapons",
+        "schaden": "1d8 Piercing",
+        "eigenschaften": [
+          "Thrown (Range 20/60)",
+          "Versatile (1d10)"
+        ],
+        "meisterschaft": "srd521:mastery/topple",
+        "gewicht": "4 lb.",
+        "kosten": "5 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/warhammer",
+      "titel": "Warhammer",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Martial Melee Weapons",
+      "kurzfassung": [
+        "Damage: 1d8 Bludgeoning",
+        "Properties: Versatile (1d10)",
+        "Mastery Push: If you hit a creature with this weapon, you can push the creature up to 10 feet straight away from yourself if it is Large or smaller.",
+        "Weight: 5 lb. · Cost: 15 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d8 Bludgeoning"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Versatile (1d10)"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Push"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "5 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "15 GP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/versatile",
+        "srd521:mastery/push"
+      ],
+      "daten": {
+        "typ": "Martial Melee Weapons",
+        "schaden": "1d8 Bludgeoning",
+        "eigenschaften": [
+          "Versatile (1d10)"
+        ],
+        "meisterschaft": "srd521:mastery/push",
+        "gewicht": "5 lb.",
+        "kosten": "15 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/war-pick",
+      "titel": "War Pick",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Martial Melee Weapons",
+      "kurzfassung": [
+        "Damage: 1d8 Piercing",
+        "Properties: Versatile (1d10)",
+        "Mastery Sap: If you hit a creature with this weapon, that creature has Disadvantage on its next attack roll before the start of your next turn.",
+        "Weight: 2 lb. · Cost: 5 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d8 Piercing"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Versatile (1d10)"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Sap"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "2 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "5 GP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/versatile",
+        "srd521:mastery/sap"
+      ],
+      "daten": {
+        "typ": "Martial Melee Weapons",
+        "schaden": "1d8 Piercing",
+        "eigenschaften": [
+          "Versatile (1d10)"
+        ],
+        "meisterschaft": "srd521:mastery/sap",
+        "gewicht": "2 lb.",
+        "kosten": "5 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/whip",
+      "titel": "Whip",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Martial Melee Weapons",
+      "kurzfassung": [
+        "Damage: 1d4 Slashing",
+        "Properties: Finesse, Reach",
+        "Mastery Slow: If you hit a creature with this weapon and deal damage to it, you can reduce its Speed by 10 feet until the start of your next turn.",
+        "Weight: 3 lb. · Cost: 2 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d4 Slashing"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Finesse, Reach"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Slow"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "3 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "2 GP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/finesse",
+        "srd521:property/reach",
+        "srd521:mastery/slow"
+      ],
+      "daten": {
+        "typ": "Martial Melee Weapons",
+        "schaden": "1d4 Slashing",
+        "eigenschaften": [
+          "Finesse",
+          "Reach"
+        ],
+        "meisterschaft": "srd521:mastery/slow",
+        "gewicht": "3 lb.",
+        "kosten": "2 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/blowgun",
+      "titel": "Blowgun",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Martial Ranged Weapons",
+      "kurzfassung": [
+        "Damage: 1 Piercing",
+        "Properties: Ammunition (Range 25/100; Needle), Loading",
+        "Mastery Vex: If you hit a creature with this weapon and deal damage to the creature, you have Advantage on your next attack roll against that creature before…",
+        "Weight: 1 lb. · Cost: 10 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1 Piercing"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Ammunition (Range 25/100; Needle), Loading"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Vex"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "1 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "10 GP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/ammunition",
+        "srd521:property/range",
+        "srd521:property/loading",
+        "srd521:mastery/vex"
+      ],
+      "daten": {
+        "typ": "Martial Ranged Weapons",
+        "schaden": "1 Piercing",
+        "eigenschaften": [
+          "Ammunition (Range 25/100; Needle)",
+          "Loading"
+        ],
+        "meisterschaft": "srd521:mastery/vex",
+        "gewicht": "1 lb.",
+        "kosten": "10 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/hand-crossbow",
+      "titel": "Hand Crossbow",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Martial Ranged Weapons",
+      "kurzfassung": [
+        "Damage: 1d6 Piercing",
+        "Properties: Ammunition (Range 30/120; Bolt), Light, Loading",
+        "Mastery Vex: If you hit a creature with this weapon and deal damage to the creature, you have Advantage on your next attack roll against that creature before…",
+        "Weight: 3 lb. · Cost: 75 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d6 Piercing"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Ammunition (Range 30/120; Bolt), Light, Loading"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Vex"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "3 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "75 GP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/ammunition",
+        "srd521:property/range",
+        "srd521:property/light",
+        "srd521:property/loading",
+        "srd521:mastery/vex"
+      ],
+      "daten": {
+        "typ": "Martial Ranged Weapons",
+        "schaden": "1d6 Piercing",
+        "eigenschaften": [
+          "Ammunition (Range 30/120; Bolt)",
+          "Light",
+          "Loading"
+        ],
+        "meisterschaft": "srd521:mastery/vex",
+        "gewicht": "3 lb.",
+        "kosten": "75 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/heavy-crossbow",
+      "titel": "Heavy Crossbow",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Martial Ranged Weapons",
+      "kurzfassung": [
+        "Damage: 1d10 Piercing",
+        "Properties: Ammunition (Range 100/400; Bolt), Heavy, Loading, Two-Handed",
+        "Mastery Push: If you hit a creature with this weapon, you can push the creature up to 10 feet straight away from yourself if it is Large or smaller.",
+        "Weight: 18 lb. · Cost: 50 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d10 Piercing"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Ammunition (Range 100/400; Bolt), Heavy, Loading, Two-Handed"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Push"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "18 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "50 GP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/ammunition",
+        "srd521:property/range",
+        "srd521:property/heavy",
+        "srd521:property/loading",
+        "srd521:property/two-handed",
+        "srd521:mastery/push"
+      ],
+      "daten": {
+        "typ": "Martial Ranged Weapons",
+        "schaden": "1d10 Piercing",
+        "eigenschaften": [
+          "Ammunition (Range 100/400; Bolt)",
+          "Heavy",
+          "Loading",
+          "Two-Handed"
+        ],
+        "meisterschaft": "srd521:mastery/push",
+        "gewicht": "18 lb.",
+        "kosten": "50 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/longbow",
+      "titel": "Longbow",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Martial Ranged Weapons",
+      "kurzfassung": [
+        "Damage: 1d8 Piercing",
+        "Properties: Ammunition (Range 150/600; Arrow), Heavy, Two-Handed",
+        "Mastery Slow: If you hit a creature with this weapon and deal damage to it, you can reduce its Speed by 10 feet until the start of your next turn.",
+        "Weight: 2 lb. · Cost: 50 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d8 Piercing"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Ammunition (Range 150/600; Arrow), Heavy, Two-Handed"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Slow"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "2 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "50 GP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/ammunition",
+        "srd521:property/range",
+        "srd521:property/heavy",
+        "srd521:property/two-handed",
+        "srd521:mastery/slow"
+      ],
+      "daten": {
+        "typ": "Martial Ranged Weapons",
+        "schaden": "1d8 Piercing",
+        "eigenschaften": [
+          "Ammunition (Range 150/600; Arrow)",
+          "Heavy",
+          "Two-Handed"
+        ],
+        "meisterschaft": "srd521:mastery/slow",
+        "gewicht": "2 lb.",
+        "kosten": "50 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/musket",
+      "titel": "Musket",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Martial Ranged Weapons",
+      "kurzfassung": [
+        "Damage: 1d12 Piercing",
+        "Properties: Ammunition (Range 40/120; Bullet), Loading, Two-Handed",
+        "Mastery Slow: If you hit a creature with this weapon and deal damage to it, you can reduce its Speed by 10 feet until the start of your next turn.",
+        "Weight: 10 lb. · Cost: 500 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d12 Piercing"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Ammunition (Range 40/120; Bullet), Loading, Two-Handed"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Slow"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "10 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "500 GP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/ammunition",
+        "srd521:property/range",
+        "srd521:property/loading",
+        "srd521:property/two-handed",
+        "srd521:mastery/slow"
+      ],
+      "daten": {
+        "typ": "Martial Ranged Weapons",
+        "schaden": "1d12 Piercing",
+        "eigenschaften": [
+          "Ammunition (Range 40/120; Bullet)",
+          "Loading",
+          "Two-Handed"
+        ],
+        "meisterschaft": "srd521:mastery/slow",
+        "gewicht": "10 lb.",
+        "kosten": "500 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:weapon/pistol",
+      "titel": "Pistol",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Martial Ranged Weapons",
+      "kurzfassung": [
+        "Damage: 1d10 Piercing",
+        "Properties: Ammunition (Range 30/90; Bullet), Loading",
+        "Mastery Vex: If you hit a creature with this weapon and deal damage to the creature, you have Advantage on your next attack roll against that creature before…",
+        "Weight: 3 lb. · Cost: 250 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Damage",
+          "effekt": "1d10 Piercing"
+        },
+        {
+          "betrifft": "Properties",
+          "effekt": "Ammunition (Range 30/90; Bullet), Loading"
+        },
+        {
+          "betrifft": "Mastery",
+          "effekt": "Vex"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "3 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "250 GP"
+        }
+      ],
+      "verweise": [
+        "srd521:property/ammunition",
+        "srd521:property/range",
+        "srd521:property/loading",
+        "srd521:mastery/vex"
+      ],
+      "daten": {
+        "typ": "Martial Ranged Weapons",
+        "schaden": "1d10 Piercing",
+        "eigenschaften": [
+          "Ammunition (Range 30/90; Bullet)",
+          "Loading"
+        ],
+        "meisterschaft": "srd521:mastery/vex",
+        "gewicht": "3 lb.",
+        "kosten": "250 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:property/ammunition",
+      "titel": "Ammunition",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Weapon Property",
+      "kurzfassung": [
+        "You can use a weapon that has the Ammunition property to make a ranged attack only if you have ammunition to fire from it.",
+        "The type of ammunition required is specified with the weapon's range."
+      ],
+      "details": "You can use a weapon that has the Ammunition property to make a ranged attack only if you have ammunition to fire from it. The type of ammunition required is specified with the weapon's range. Each attack expends one piece of ammunition. Drawing the ammunition is part of the attack (you need a free hand to load a one-handed weapon). After a fight, you can spend 1 minute to recover half the ammunition (round down) you used in the fight; the rest is lost.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:property/finesse",
+      "titel": "Finesse",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Weapon Property",
+      "kurzfassung": [
+        "When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls.",
+        "You must use the same modifier for both rolls."
+      ],
+      "details": "When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:property/heavy",
+      "titel": "Heavy",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Weapon Property",
+      "kurzfassung": [
+        "You have Disadvantage on attack rolls with a Heavy weapon if it's a Melee weapon and your Strength score isn't at least 13 or if it's a Ranged weapon and your…"
+      ],
+      "details": "You have Disadvantage on attack rolls with a Heavy weapon if it's a Melee weapon and your Strength score isn't at least 13 or if it's a Ranged weapon and your Dexterity score isn't at least 13.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:property/light",
+      "titel": "Light",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Weapon Property",
+      "kurzfassung": [
+        "When you take the Attack action on your turn and attack with a Light weapon, you can make one extra attack as a Bonus Action later on the same turn.",
+        "That extra attack must be made with a different Light weapon, and you don't add your ability modifier to the extra attack's damage unless that modifier is…"
+      ],
+      "details": "When you take the Attack action on your turn and attack with a Light weapon, you can make one extra attack as a Bonus Action later on the same turn.\n\nThat extra attack must be made with a different Light weapon, and you don't add your ability modifier to the extra attack's damage unless that modifier is negative. For example, you can attack with a Shortsword in one hand and a Dagger in the other using the Attack action and a Bonus Action, but you don't add your Strength or Dexterity modifier to the damage roll of the Bonus Action unless that modifier is negative.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:property/loading",
+      "titel": "Loading",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Weapon Property",
+      "kurzfassung": [
+        "You can fire only one piece of ammunition from a Loading weapon when you use an action, a Bonus Action, or a Reaction to fire it, regardless of the number of…"
+      ],
+      "details": "You can fire only one piece of ammunition from a Loading weapon when you use an action, a Bonus Action, or a Reaction to fire it, regardless of the number of attacks you can normally make.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:property/range",
+      "titel": "Range",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Weapon Property",
+      "kurzfassung": [
+        "A Range weapon has a range in parentheses after the Ammunition or Thrown property.",
+        "The range lists two numbers."
+      ],
+      "details": "A Range weapon has a range in parentheses after the Ammunition or Thrown property. The range lists two numbers. The first is the weapon's normal range in feet, and the second is the weapon's long range. When attacking a target beyond normal range, you have Disadvantage on the attack roll. You can't attack a target beyond the long range.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:property/reach",
+      "titel": "Reach",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Weapon Property",
+      "kurzfassung": [
+        "A Reach weapon adds 5 feet to your reach when you attack with it, as well as when determining your reach for Opportunity Attacks with it."
+      ],
+      "details": "A Reach weapon adds 5 feet to your reach when you attack with it, as well as when determining your reach for Opportunity Attacks with it.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:property/thrown",
+      "titel": "Thrown",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Weapon Property",
+      "kurzfassung": [
+        "If a weapon has the Thrown property, you can throw the weapon to make a ranged attack, and you can draw that weapon as part of the attack.",
+        "If the weapon is a Melee weapon, use the same ability modifier for the attack and damage rolls that you use for a melee attack with that weapon."
+      ],
+      "details": "If a weapon has the Thrown property, you can throw the weapon to make a ranged attack, and you can draw that weapon as part of the attack. If the weapon is a Melee weapon, use the same ability modifier for the attack and damage rolls that you use for a melee attack with that weapon.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:property/two-handed",
+      "titel": "Two-Handed",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Weapon Property",
+      "kurzfassung": [
+        "A Two-Handed weapon requires two hands when you attack with it."
+      ],
+      "details": "A Two-Handed weapon requires two hands when you attack with it.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:property/versatile",
+      "titel": "Versatile",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Weapon Property",
+      "kurzfassung": [
+        "A Versatile weapon can be used with one or two hands.",
+        "A damage value in parentheses appears with the property."
+      ],
+      "details": "A Versatile weapon can be used with one or two hands. A damage value in parentheses appears with the property. The weapon deals that damage when used with two hands to make a melee attack.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Weapons",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:armor/padded-armor",
+      "titel": "Padded Armor",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Light Armor",
+      "kurzfassung": [
+        "AC: 11 + Dex modifier",
+        "Stealth: Disadvantage",
+        "Don/Doff: 1 Minute to Don or Doff",
+        "Weight: 8 lb. · Cost: 5 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "AC",
+          "effekt": "11 + Dex modifier"
+        },
+        {
+          "betrifft": "Strength",
+          "effekt": "-"
+        },
+        {
+          "betrifft": "Stealth",
+          "effekt": "Disadvantage"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "8 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "5 GP"
+        }
+      ],
+      "daten": {
+        "typ": "Light Armor",
+        "ruestungsklasse": "11 + Dex modifier",
+        "gewicht": "8 lb.",
+        "kosten": "5 GP",
+        "heimlichkeit": "Disadvantage",
+        "anlegen": "1 Minute to Don or Doff"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Armor",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:armor/leather-armor",
+      "titel": "Leather Armor",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Light Armor",
+      "kurzfassung": [
+        "AC: 11 + Dex modifier",
+        "Don/Doff: 1 Minute to Don or Doff",
+        "Weight: 10 lb. · Cost: 10 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "AC",
+          "effekt": "11 + Dex modifier"
+        },
+        {
+          "betrifft": "Strength",
+          "effekt": "-"
+        },
+        {
+          "betrifft": "Stealth",
+          "effekt": "-"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "10 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "10 GP"
+        }
+      ],
+      "daten": {
+        "typ": "Light Armor",
+        "ruestungsklasse": "11 + Dex modifier",
+        "gewicht": "10 lb.",
+        "kosten": "10 GP",
+        "anlegen": "1 Minute to Don or Doff"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Armor",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:armor/studded-leather-armor",
+      "titel": "Studded Leather Armor",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Light Armor",
+      "kurzfassung": [
+        "AC: 12 + Dex modifier",
+        "Don/Doff: 1 Minute to Don or Doff",
+        "Weight: 13 lb. · Cost: 45 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "AC",
+          "effekt": "12 + Dex modifier"
+        },
+        {
+          "betrifft": "Strength",
+          "effekt": "-"
+        },
+        {
+          "betrifft": "Stealth",
+          "effekt": "-"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "13 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "45 GP"
+        }
+      ],
+      "daten": {
+        "typ": "Light Armor",
+        "ruestungsklasse": "12 + Dex modifier",
+        "gewicht": "13 lb.",
+        "kosten": "45 GP",
+        "anlegen": "1 Minute to Don or Doff"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Armor",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:armor/hide-armor",
+      "titel": "Hide Armor",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Medium Armor",
+      "kurzfassung": [
+        "AC: 12 + Dex modifier (max 2)",
+        "Don/Doff: 5 Minutes to Don and 1 Minute to Doff",
+        "Weight: 12 lb. · Cost: 10 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "AC",
+          "effekt": "12 + Dex modifier (max 2)"
+        },
+        {
+          "betrifft": "Strength",
+          "effekt": "-"
+        },
+        {
+          "betrifft": "Stealth",
+          "effekt": "-"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "12 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "10 GP"
+        }
+      ],
+      "daten": {
+        "typ": "Medium Armor",
+        "ruestungsklasse": "12 + Dex modifier (max 2)",
+        "gewicht": "12 lb.",
+        "kosten": "10 GP",
+        "anlegen": "5 Minutes to Don and 1 Minute to Doff"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Armor",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:armor/chain-shirt",
+      "titel": "Chain Shirt",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Medium Armor",
+      "kurzfassung": [
+        "AC: 13 + Dex modifier (max 2)",
+        "Don/Doff: 5 Minutes to Don and 1 Minute to Doff",
+        "Weight: 20 lb. · Cost: 50 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "AC",
+          "effekt": "13 + Dex modifier (max 2)"
+        },
+        {
+          "betrifft": "Strength",
+          "effekt": "-"
+        },
+        {
+          "betrifft": "Stealth",
+          "effekt": "-"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "20 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "50 GP"
+        }
+      ],
+      "daten": {
+        "typ": "Medium Armor",
+        "ruestungsklasse": "13 + Dex modifier (max 2)",
+        "gewicht": "20 lb.",
+        "kosten": "50 GP",
+        "anlegen": "5 Minutes to Don and 1 Minute to Doff"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Armor",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:armor/scale-mail",
+      "titel": "Scale Mail",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Medium Armor",
+      "kurzfassung": [
+        "AC: 14 + Dex modifier (max 2)",
+        "Stealth: Disadvantage",
+        "Don/Doff: 5 Minutes to Don and 1 Minute to Doff",
+        "Weight: 45 lb. · Cost: 50 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "AC",
+          "effekt": "14 + Dex modifier (max 2)"
+        },
+        {
+          "betrifft": "Strength",
+          "effekt": "-"
+        },
+        {
+          "betrifft": "Stealth",
+          "effekt": "Disadvantage"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "45 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "50 GP"
+        }
+      ],
+      "daten": {
+        "typ": "Medium Armor",
+        "ruestungsklasse": "14 + Dex modifier (max 2)",
+        "gewicht": "45 lb.",
+        "kosten": "50 GP",
+        "heimlichkeit": "Disadvantage",
+        "anlegen": "5 Minutes to Don and 1 Minute to Doff"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Armor",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:armor/breastplate",
+      "titel": "Breastplate",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Medium Armor",
+      "kurzfassung": [
+        "AC: 14 + Dex modifier (max 2)",
+        "Don/Doff: 5 Minutes to Don and 1 Minute to Doff",
+        "Weight: 20 lb. · Cost: 400 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "AC",
+          "effekt": "14 + Dex modifier (max 2)"
+        },
+        {
+          "betrifft": "Strength",
+          "effekt": "-"
+        },
+        {
+          "betrifft": "Stealth",
+          "effekt": "-"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "20 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "400 GP"
+        }
+      ],
+      "daten": {
+        "typ": "Medium Armor",
+        "ruestungsklasse": "14 + Dex modifier (max 2)",
+        "gewicht": "20 lb.",
+        "kosten": "400 GP",
+        "anlegen": "5 Minutes to Don and 1 Minute to Doff"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Armor",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:armor/half-plate-armor",
+      "titel": "Half Plate Armor",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Medium Armor",
+      "kurzfassung": [
+        "AC: 15 + Dex modifier (max 2)",
+        "Stealth: Disadvantage",
+        "Don/Doff: 5 Minutes to Don and 1 Minute to Doff",
+        "Weight: 40 lb. · Cost: 750 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "AC",
+          "effekt": "15 + Dex modifier (max 2)"
+        },
+        {
+          "betrifft": "Strength",
+          "effekt": "-"
+        },
+        {
+          "betrifft": "Stealth",
+          "effekt": "Disadvantage"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "40 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "750 GP"
+        }
+      ],
+      "daten": {
+        "typ": "Medium Armor",
+        "ruestungsklasse": "15 + Dex modifier (max 2)",
+        "gewicht": "40 lb.",
+        "kosten": "750 GP",
+        "heimlichkeit": "Disadvantage",
+        "anlegen": "5 Minutes to Don and 1 Minute to Doff"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Armor",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:armor/ring-mail",
+      "titel": "Ring Mail",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Heavy Armor",
+      "kurzfassung": [
+        "AC: 14",
+        "Stealth: Disadvantage",
+        "Don/Doff: 10 Minutes to Don and 5 Minutes to Doff",
+        "Weight: 40 lb. · Cost: 30 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "AC",
+          "effekt": "14"
+        },
+        {
+          "betrifft": "Strength",
+          "effekt": "-"
+        },
+        {
+          "betrifft": "Stealth",
+          "effekt": "Disadvantage"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "40 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "30 GP"
+        }
+      ],
+      "daten": {
+        "typ": "Heavy Armor",
+        "ruestungsklasse": "14",
+        "gewicht": "40 lb.",
+        "kosten": "30 GP",
+        "heimlichkeit": "Disadvantage",
+        "anlegen": "10 Minutes to Don and 5 Minutes to Doff"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Armor",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:armor/chain-mail",
+      "titel": "Chain Mail",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Heavy Armor",
+      "kurzfassung": [
+        "AC: 16",
+        "Strength: Str 13",
+        "Stealth: Disadvantage",
+        "Don/Doff: 10 Minutes to Don and 5 Minutes to Doff",
+        "Weight: 55 lb. · Cost: 75 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "AC",
+          "effekt": "16"
+        },
+        {
+          "betrifft": "Strength",
+          "effekt": "Str 13"
+        },
+        {
+          "betrifft": "Stealth",
+          "effekt": "Disadvantage"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "55 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "75 GP"
+        }
+      ],
+      "daten": {
+        "typ": "Heavy Armor",
+        "ruestungsklasse": "16",
+        "gewicht": "55 lb.",
+        "kosten": "75 GP",
+        "staerke": "Str 13",
+        "heimlichkeit": "Disadvantage",
+        "anlegen": "10 Minutes to Don and 5 Minutes to Doff"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Armor",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:armor/splint-armor",
+      "titel": "Splint Armor",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Heavy Armor",
+      "kurzfassung": [
+        "AC: 17",
+        "Strength: Str 15",
+        "Stealth: Disadvantage",
+        "Don/Doff: 10 Minutes to Don and 5 Minutes to Doff",
+        "Weight: 60 lb. · Cost: 200 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "AC",
+          "effekt": "17"
+        },
+        {
+          "betrifft": "Strength",
+          "effekt": "Str 15"
+        },
+        {
+          "betrifft": "Stealth",
+          "effekt": "Disadvantage"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "60 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "200 GP"
+        }
+      ],
+      "daten": {
+        "typ": "Heavy Armor",
+        "ruestungsklasse": "17",
+        "gewicht": "60 lb.",
+        "kosten": "200 GP",
+        "staerke": "Str 15",
+        "heimlichkeit": "Disadvantage",
+        "anlegen": "10 Minutes to Don and 5 Minutes to Doff"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Armor",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:armor/plate-armor",
+      "titel": "Plate Armor",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Heavy Armor",
+      "kurzfassung": [
+        "AC: 18",
+        "Strength: Str 15",
+        "Stealth: Disadvantage",
+        "Don/Doff: 10 Minutes to Don and 5 Minutes to Doff",
+        "Weight: 65 lb. · Cost: 1,500 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "AC",
+          "effekt": "18"
+        },
+        {
+          "betrifft": "Strength",
+          "effekt": "Str 15"
+        },
+        {
+          "betrifft": "Stealth",
+          "effekt": "Disadvantage"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "65 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "1,500 GP"
+        }
+      ],
+      "daten": {
+        "typ": "Heavy Armor",
+        "ruestungsklasse": "18",
+        "gewicht": "65 lb.",
+        "kosten": "1,500 GP",
+        "staerke": "Str 15",
+        "heimlichkeit": "Disadvantage",
+        "anlegen": "10 Minutes to Don and 5 Minutes to Doff"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Armor",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:armor/shield",
+      "titel": "Shield",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Shield",
+      "kurzfassung": [
+        "AC: +2",
+        "Weight: 6 lb. · Cost: 10 GP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "AC",
+          "effekt": "+2"
+        },
+        {
+          "betrifft": "Strength",
+          "effekt": "-"
+        },
+        {
+          "betrifft": "Stealth",
+          "effekt": "-"
+        },
+        {
+          "betrifft": "Weight",
+          "effekt": "6 lb."
+        },
+        {
+          "betrifft": "Cost",
+          "effekt": "10 GP"
+        }
+      ],
+      "daten": {
+        "typ": "Shield",
+        "ruestungsklasse": "+2",
+        "gewicht": "6 lb.",
+        "kosten": "10 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Armor",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/acid",
+      "titel": "Acid",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "When you take the Attack action, you can replace one of your attacks with throwing a vial of Acid.",
+        "Target one creature or object you can see within 20 feet of yourself.",
+        "Cost: 25 GP"
+      ],
+      "details": "When you take the Attack action, you can replace one of your attacks with throwing a vial of Acid. Target one creature or object you can see within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or take 2d6 Acid damage.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "25 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/alchemist-s-fire",
+      "titel": "Alchemist's Fire",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "When you take the Attack action, you can replace one of your attacks with throwing a flask of Alchemist's Fire.",
+        "Target one creature or object you can see within 20 feet of yourself.",
+        "Cost: 50 GP"
+      ],
+      "details": "When you take the Attack action, you can replace one of your attacks with throwing a flask of Alchemist's Fire. Target one creature or object you can see within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or take 1d4 Fire damage and start burning (see \"Rules Glossary\").",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "50 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/ammunition",
+      "titel": "Ammunition",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "Ammunition is required by a weapon that has the Ammunition property.",
+        "Ammunition",
+        "Cost: Varies"
+      ],
+      "details": "Ammunition is required by a weapon that has the Ammunition property. A weapon's description specifies the type of ammunition used by the weapon.\n\nThe Ammunition table lists the different types and the amount you get when you buy them. The table also lists the item that is typically used to store each type; storage must be bought separately.\n\n**Ammunition**\n\n| **Type**         | **Amount** | **Storage** | **Weight** | **Cost** |\n| :--------------- | :--------- | :---------- | :--------- | :------- |\n| Arrows           | 20         | Quiver      | 1 lb.      | 1 GP     |\n| Bolts            | 20         | Case        | 1.5 lb.    | 1 GP     |\n| Bullets, Firearm | 10         | Pouch       | 2 lb.      | 3 GP     |\n| Bullets, Sling   | 20         | Pouch       | 1.5 lb.    | 4 CP     |\n| Needles          | 50         | Pouch       | 1 lb.      | 1 GP     |",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "Varies"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/antitoxin",
+      "titel": "Antitoxin",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "As a Bonus Action, you can drink a vial of Antitoxin to gain Advantage on saving throws to avoid or end the Poisoned condition for 1 hour.",
+        "Cost: 50 GP"
+      ],
+      "details": "As a Bonus Action, you can drink a vial of Antitoxin to gain Advantage on saving throws to avoid or end the Poisoned condition for 1 hour.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "50 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/arcane-focus",
+      "titel": "Arcane Focus",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "An Arcane Focus takes one of the forms in the Arcane Focuses table and is bejeweled or carved to channel arcane magic.",
+        "Arcane Focuses",
+        "Cost: Varies"
+      ],
+      "details": "An Arcane Focus takes one of the forms in the Arcane Focuses table and is bejeweled or carved to channel arcane magic. A Sorcerer, Warlock, or Wizard can use such an item as a Spellcasting Focus.\n\n**Arcane Focuses**\n\n| **Focus**                   | **Weight** | **Cost** |\n| :-------------------------- | :--------- | :------- |\n| Crystal                     | 1 lb.      | 10 GP    |\n| Orb                         | 3 lb.      | 20 GP    |\n| Rod                         | 2 lb.      | 10 GP    |\n| Staff (also a Quarterstaff) | 4 lb.      | 5 GP     |\n| Wand                        | 1 lb.      | 10 GP    |",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "Varies"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/backpack",
+      "titel": "Backpack",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Backpack holds up to 30 pounds within 1 cubic foot.",
+        "It can also serve as a saddlebag.",
+        "Cost: 2 GP"
+      ],
+      "details": "A Backpack holds up to 30 pounds within 1 cubic foot. It can also serve as a saddlebag.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "2 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/ball-bearings",
+      "titel": "Ball Bearings",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "As a Utilize action, you can spill Ball Bearings from their pouch.",
+        "They spread to cover a level, 10-footsquare area within 10 feet of yourself.",
+        "Cost: 1 GP"
+      ],
+      "details": "As a Utilize action, you can spill Ball Bearings from their pouch. They spread to cover a level, 10-footsquare area within 10 feet of yourself. A creature that enters this area for the first time on a turn must succeed on a DC 10 Dexterity saving throw or have the Prone condition. It takes 10 minutes to recover the Ball Bearings.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "1 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/barrel",
+      "titel": "Barrel",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Barrel holds up to 40 gallons of liquid or up to 4 cubic feet of dry goods.",
+        "Cost: 2 GP"
+      ],
+      "details": "A Barrel holds up to 40 gallons of liquid or up to 4 cubic feet of dry goods.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "2 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/basket",
+      "titel": "Basket",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Basket holds up to 40 pounds within 2 cubic feet.",
+        "Cost: 4 SP"
+      ],
+      "details": "A Basket holds up to 40 pounds within 2 cubic feet.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "4 SP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/bedroll",
+      "titel": "Bedroll",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Bedroll sleeps one Small or Medium creature.",
+        "While in a Bedroll, you automatically succeed on saving throws against extreme cold (see \"Gameplay Toolbox\").",
+        "Cost: 1 GP"
+      ],
+      "details": "A Bedroll sleeps one Small or Medium creature. While in a Bedroll, you automatically succeed on saving throws against extreme cold (see \"Gameplay Toolbox\").",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "1 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/bell",
+      "titel": "Bell",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "When rung as a Utilize action, a Bell produces a sound that can be heard up to 60 feet away.",
+        "Cost: 1 GP"
+      ],
+      "details": "When rung as a Utilize action, a Bell produces a sound that can be heard up to 60 feet away.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "1 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/blanket",
+      "titel": "Blanket",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "While wrapped in a blanket, you have Advantage on saving throws against extreme cold (see \"Gameplay Toolbox\").",
+        "Cost: 5 SP"
+      ],
+      "details": "While wrapped in a blanket, you have Advantage on saving throws against extreme cold (see \"Gameplay Toolbox\").",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "5 SP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/block-and-tackle",
+      "titel": "Block and Tackle",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Block and Tackle allows you to hoist up to four times the weight you can normally lift.",
+        "Cost: 1 GP"
+      ],
+      "details": "A Block and Tackle allows you to hoist up to four times the weight you can normally lift.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "1 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/book",
+      "titel": "Book",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Book contains fiction or nonfiction.",
+        "If you consult an accurate nonfiction Book about its topic, you gain a +5 bonus to Intelligence (Arcana, History, Nature, or Religion) checks you make about…",
+        "Cost: 25 GP"
+      ],
+      "details": "A Book contains fiction or nonfiction. If you consult an accurate nonfiction Book about its topic, you gain a +5 bonus to Intelligence (Arcana, History, Nature, or Religion) checks you make about that topic.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "25 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/bottle-glass",
+      "titel": "Bottle, Glass",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Glass Bottle holds up to 11/2 pints.",
+        "Cost: 2 GP"
+      ],
+      "details": "A Glass Bottle holds up to 11/2 pints.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "2 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/bucket",
+      "titel": "Bucket",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Bucket holds up to half a cubic foot of contents.",
+        "Cost: 5 CP"
+      ],
+      "details": "A Bucket holds up to half a cubic foot of contents.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "5 CP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/burglar-s-pack",
+      "titel": "Burglar's Pack",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Burglar's Pack contains the following items: Backpack, Ball Bearings, Bell, 10 Candles, Crowbar, Hooded Lantern, 7 flasks of Oil, 5 days of Rations, Rope…",
+        "Cost: 16 GP"
+      ],
+      "details": "A Burglar's Pack contains the following items: Backpack, Ball Bearings, Bell, 10 Candles, Crowbar, Hooded Lantern, 7 flasks of Oil, 5 days of Rations, Rope, Tinderbox, and Waterskin.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "16 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/caltrops",
+      "titel": "Caltrops",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "As a Utilize action, you can spread Caltrops from their bag to cover a 5-foot-square area within 5 feet of yourself.",
+        "A creature that enters this area for the first time on a turn must succeed on a DC 15 Dexterity saving throw or take 1 Piercing damage and have its Speed…",
+        "Cost: 1 GP"
+      ],
+      "details": "As a Utilize action, you can spread Caltrops from their bag to cover a 5-foot-square area within 5 feet of yourself. A creature that enters this area for the first time on a turn must succeed on a DC 15 Dexterity saving throw or take 1 Piercing damage and have its Speed reduced to 0 until the start of its next turn. It takes 10 minutes to recover the Caltrops.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "1 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/candle",
+      "titel": "Candle",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "For 1 hour, a lit Candle sheds Bright Light in a 5-foot radius and Dim Light for an additional 5 feet.",
+        "Cost: 1 CP"
+      ],
+      "details": "For 1 hour, a lit Candle sheds Bright Light in a 5-foot radius and Dim Light for an additional 5 feet.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "1 CP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/case-crossbow-bolt",
+      "titel": "Case, Crossbow Bolt",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Crossbow Bolt Case holds up to 20 Bolts.",
+        "Cost: 1 GP"
+      ],
+      "details": "A Crossbow Bolt Case holds up to 20 Bolts.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "1 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/case-map-or-scroll",
+      "titel": "Case, Map or Scroll",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Map or Scroll Case holds up to 10 sheets of paper or 5 sheets of parchment.",
+        "Cost: 1 GP"
+      ],
+      "details": "A Map or Scroll Case holds up to 10 sheets of paper or 5 sheets of parchment.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "1 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/chain",
+      "titel": "Chain",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "As a Utilize action, you can wrap a Chain around an unwilling creature within 5 feet of yourself that has the Grappled, Incapacitated, or Restrained condition…",
+        "If the creature's legs are bound, the creature has the Restrained condition until it escapes.",
+        "Cost: 5 GP"
+      ],
+      "details": "As a Utilize action, you can wrap a Chain around an unwilling creature within 5 feet of yourself that has the Grappled, Incapacitated, or Restrained condition if you succeed on a DC 13 Strength (Athletics) check. If the creature's legs are bound, the creature has the Restrained condition until it escapes. Escaping the Chain requires the creature to make a successful DC 18 Dexterity (Acrobatics) check as an action. Bursting the Chain requires a successful DC 20 Strength (Athletics) check as an action.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "5 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/chest",
+      "titel": "Chest",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Chest holds up to 12 cubic feet of contents.",
+        "Cost: 5 GP"
+      ],
+      "details": "A Chest holds up to 12 cubic feet of contents.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "5 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/climber-s-kit",
+      "titel": "Climber's Kit",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Climber's Kit includes boot tips, gloves, pitons, and a harness.",
+        "As a Utilize action, you can use the Climber's Kit to anchor yourself; when you do, you can't fall more than 25 feet from the anchor point, and you can't move…",
+        "Cost: 25 GP"
+      ],
+      "details": "A Climber's Kit includes boot tips, gloves, pitons, and a harness. As a Utilize action, you can use the Climber's Kit to anchor yourself; when you do, you can't fall more than 25 feet from the anchor point, and you can't move more than 25 feet from there without undoing the anchor as a Bonus Action.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "25 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/clothes-fine",
+      "titel": "Clothes, Fine",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "Fine Clothes are made of expensive fabrics and adorned with expertly crafted details.",
+        "Some events and locations admit only people wearing these clothes.",
+        "Cost: 15 GP"
+      ],
+      "details": "Fine Clothes are made of expensive fabrics and adorned with expertly crafted details. Some events and locations admit only people wearing these clothes.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "15 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/clothes-traveler-s",
+      "titel": "Clothes, Traveler's",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "Traveler's Clothes are resilient garments designed for travel in various environments.",
+        "Cost: 2 GP"
+      ],
+      "details": "Traveler's Clothes are resilient garments designed for travel in various environments.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "2 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/component-pouch",
+      "titel": "Component Pouch",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Component Pouch is watertight and filled with compartments that hold all the free Material components of your spells.",
+        "Cost: 25 GP"
+      ],
+      "details": "A Component Pouch is watertight and filled with compartments that hold all the free Material components of your spells.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "25 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/costume",
+      "titel": "Costume",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "While wearing a Costume, you have Advantage on any ability check you make to impersonate the person or type of person it represents.",
+        "Cost: 5 GP"
+      ],
+      "details": "While wearing a Costume, you have Advantage on any ability check you make to impersonate the person or type of person it represents.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "5 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/crowbar",
+      "titel": "Crowbar",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "Using a Crowbar gives you Advantage on Strength checks where the Crowbar's leverage can be applied.",
+        "Cost: 2 GP"
+      ],
+      "details": "Using a Crowbar gives you Advantage on Strength checks where the Crowbar's leverage can be applied.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "2 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/diplomat-s-pack",
+      "titel": "Diplomat's Pack",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Diplomat's Pack contains the following items: Chest, Fine Clothes, Ink, 5 Ink Pens, Lamp, 2 Map or Scroll Cases, 4 flasks of Oil, 5 sheets of Paper, 5…",
+        "Cost: 39 GP"
+      ],
+      "details": "A Diplomat's Pack contains the following items: Chest, Fine Clothes, Ink, 5 Ink Pens, Lamp, 2 Map or Scroll Cases, 4 flasks of Oil, 5 sheets of Paper, 5 sheets of Parchment, Perfume, and Tinderbox.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "39 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/druidic-focus",
+      "titel": "Druidic Focus",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Druidic Focus takes one of the forms in the Druidic Focuses table and is carved, tied with ribbon, or painted to channel primal magic.",
+        "Druidic Focuses",
+        "Cost: Varies"
+      ],
+      "details": "A Druidic Focus takes one of the forms in the Druidic Focuses table and is carved, tied with ribbon, or painted to channel primal magic. A Druid or Ranger can use such an object as a Spellcasting Focus.\n\n**Druidic Focuses**\n\n| **Focus**                          | **Weight** | **Cost** |\n| :--------------------------------- | :--------- | :------- |\n| Sprig of mistletoe                 | -          | 1 GP     |\n| Wooden staff (also a Quarterstaff) | 4 lb.      | 5 GP     |\n| Yew wand                           | 1 lb.      | 10 GP    |",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "Varies"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/dungeoneer-s-pack",
+      "titel": "Dungeoneer's Pack",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Dungeoneer's Pack contains the following items: Backpack, Caltrops, Crowbar, 2 flasks of Oil, 10 days of Rations, Rope, Tinderbox, 10 Torches, and Waterskin.",
+        "Cost: 12 GP"
+      ],
+      "details": "A Dungeoneer's Pack contains the following items: Backpack, Caltrops, Crowbar, 2 flasks of Oil, 10 days of Rations, Rope, Tinderbox, 10 Torches, and Waterskin.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "12 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/entertainer-s-pack",
+      "titel": "Entertainer's Pack",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "An Entertainer's Pack contains the following items: Backpack, Bedroll, Bell, Bullseye Lantern, 3 Costumes, Mirror, 8 flasks of Oil, 9 days of Rations…",
+        "Cost: 40 GP"
+      ],
+      "details": "An Entertainer's Pack contains the following items: Backpack, Bedroll, Bell, Bullseye Lantern, 3 Costumes, Mirror, 8 flasks of Oil, 9 days of Rations, Tinderbox, and Waterskin.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "40 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/explorer-s-pack",
+      "titel": "Explorer's Pack",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "An Explorer's Pack contains the following items: Backpack, Bedroll, 2 flasks of Oil, 10 days of Rations, Rope, Tinderbox, 10 Torches, and Waterskin.",
+        "Cost: 10 GP"
+      ],
+      "details": "An Explorer's Pack contains the following items: Backpack, Bedroll, 2 flasks of Oil, 10 days of Rations, Rope, Tinderbox, 10 Torches, and Waterskin.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "10 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/flask",
+      "titel": "Flask",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Flask holds up to 1 pint.",
+        "Cost: 2 CP"
+      ],
+      "details": "A Flask holds up to 1 pint.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "2 CP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/grappling-hook",
+      "titel": "Grappling Hook",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "As a Utilize action, you can throw the Grappling Hook at a railing, a ledge, or another catch within 50 feet of yourself, and the hook catches on if you…",
+        "If you tied a Rope to the hook, you can then climb it.",
+        "Cost: 2 GP"
+      ],
+      "details": "As a Utilize action, you can throw the Grappling Hook at a railing, a ledge, or another catch within 50 feet of yourself, and the hook catches on if you succeed on a DC 13 Dexterity (Acrobatics) check. If you tied a Rope to the hook, you can then climb it.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "2 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/healer-s-kit",
+      "titel": "Healer's Kit",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Healer's Kit has ten uses.",
+        "As a Utilize action, you can expend one of its uses to stabilize an Unconscious creature that has 0 Hit Points without needing to make a Wisdom (Medicine)…",
+        "Cost: 5 GP"
+      ],
+      "details": "A Healer's Kit has ten uses. As a Utilize action, you can expend one of its uses to stabilize an Unconscious creature that has 0 Hit Points without needing to make a Wisdom (Medicine) check.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "5 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/holy-symbol",
+      "titel": "Holy Symbol",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Holy Symbol takes one of the forms in the Holy Symbol table and is bejeweled or painted to channel divine magic.",
+        "Holy Symbols",
+        "Cost: Varies"
+      ],
+      "details": "A Holy Symbol takes one of the forms in the Holy Symbol table and is bejeweled or painted to channel divine magic. A Cleric or Paladin can use a Holy Symbol as a Spellcasting Focus.\n\nThe table indicates whether a Holy Symbol needs to be held, worn, or borne on fabric (such as a tabard or banner) or a Shield.\n\n**Holy Symbols**\n\n| **Symbol**                           | **Weight** | **Cost** |\n| :----------------------------------- | :--------- | :------- |\n| Amulet (worn or held)                | 1 lb.      | 5 GP     |\n| Emblem (borne on fabric or a Shield) | -          | 5 GP     |\n| Reliquary (held)                     | 2 lb.      | 5 GP     |",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "Varies"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/holy-water",
+      "titel": "Holy Water",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "When you take the Attack action, you can replace one of your attacks with throwing a flask of Holy Water.",
+        "Target one creature you can see within 20 feet of yourself.",
+        "Cost: 25 GP"
+      ],
+      "details": "When you take the Attack action, you can replace one of your attacks with throwing a flask of Holy Water. Target one creature you can see within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or take 2d8 Radiant damage if it is a Fiend or an Undead.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "25 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/hunting-trap",
+      "titel": "Hunting Trap",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "As a Utilize action, you can set a Hunting Trap, which is a sawtooth steel ring that snaps shut when a creature steps on a pressure plate in the center.",
+        "The trap is affixed by a heavy chain to an immobile object, such as a tree or a spike driven into the ground.",
+        "Cost: 5 GP"
+      ],
+      "details": "As a Utilize action, you can set a Hunting Trap, which is a sawtooth steel ring that snaps shut when a creature steps on a pressure plate in the center.\n\nThe trap is affixed by a heavy chain to an immobile object, such as a tree or a spike driven into the ground. A creature that steps on the plate must succeed on a DC 13 Dexterity saving throw or take 1d4 Piercing damage and have its Speed reduced to 0 until the start of its next turn. Thereafter, until the creature breaks free of the trap, its movement is limited by the length of the chain (typically 3 feet). A creature can use its action to make a DC 13 Strength (Athletics) check, freeing itself or another creature within its reach on a success. Each failed check deals 1 Piercing damage to the trapped creature.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "5 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/ink",
+      "titel": "Ink",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "Ink comes in a 1-ounce bottle, which provides enough ink to write about 500 pages.",
+        "Cost: 10 GP"
+      ],
+      "details": "Ink comes in a 1-ounce bottle, which provides enough ink to write about 500 pages.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "10 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/ink-pen",
+      "titel": "Ink Pen",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "Using Ink, an Ink Pen is used to write or draw.",
+        "Cost: 2 CP"
+      ],
+      "details": "Using Ink, an Ink Pen is used to write or draw.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "2 CP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/jug",
+      "titel": "Jug",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Jug holds up to 1 gallon.",
+        "Cost: 2 CP"
+      ],
+      "details": "A Jug holds up to 1 gallon.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "2 CP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/ladder",
+      "titel": "Ladder",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Ladder is 10 feet tall.",
+        "You must climb to move up or down it.",
+        "Cost: 1 SP"
+      ],
+      "details": "A Ladder is 10 feet tall. You must climb to move up or down it.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "1 SP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/lamp",
+      "titel": "Lamp",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Lamp burns Oil as fuel to cast Bright Light in a 15foot radius and Dim Light for an additional 30 feet.",
+        "Cost: 5 SP"
+      ],
+      "details": "A Lamp burns Oil as fuel to cast Bright Light in a 15foot radius and Dim Light for an additional 30 feet.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "5 SP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/lantern-bullseye",
+      "titel": "Lantern, Bullseye",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Bullseye Lantern burns Oil as fuel to cast Bright Light in a 60-foot Cone and Dim Light for an additional 60 feet.",
+        "Cost: 10 GP"
+      ],
+      "details": "A Bullseye Lantern burns Oil as fuel to cast Bright Light in a 60-foot Cone and Dim Light for an additional 60 feet.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "10 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/lantern-hooded",
+      "titel": "Lantern, Hooded",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Hooded Lantern burns Oil as fuel to cast Bright Light in a 30-foot radius and Dim Light for an additional 30 feet.",
+        "As a Bonus Action, you can lower the hood, reducing the light to Dim Light in a 5-foot radius, or raise it again.",
+        "Cost: 5 GP"
+      ],
+      "details": "A Hooded Lantern burns Oil as fuel to cast Bright Light in a 30-foot radius and Dim Light for an additional 30 feet. As a Bonus Action, you can lower the hood, reducing the light to Dim Light in a 5-foot radius, or raise it again.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "5 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/lock",
+      "titel": "Lock",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Lock comes with a key.",
+        "Without the key, a creature can use Thieves' Tools to pick this Lock with a successful DC 15 Dexterity (Sleight of Hand) check.",
+        "Cost: 10 GP"
+      ],
+      "details": "A Lock comes with a key. Without the key, a creature can use Thieves' Tools to pick this Lock with a successful DC 15 Dexterity (Sleight of Hand) check.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "10 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/magnifying-glass",
+      "titel": "Magnifying Glass",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Magnifying Glass grants Advantage on any ability check made to appraise or inspect a highly detailed item.",
+        "Lighting a fire with a Magnifying Glass requires light as bright as sunlight to focus, tinder to ignite, and about 5 minutes for the fire to ignite.",
+        "Cost: 100 GP"
+      ],
+      "details": "A Magnifying Glass grants Advantage on any ability check made to appraise or inspect a highly detailed item. Lighting a fire with a Magnifying Glass requires light as bright as sunlight to focus, tinder to ignite, and about 5 minutes for the fire to ignite.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "100 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/manacles",
+      "titel": "Manacles",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "As a Utilize action, you can use Manacles to bind an unwilling Small or Medium creature within 5 feet of yourself that has the Grappled, Incapacitated, or…",
+        "While bound, a creature has Disadvantage on attack rolls, and the creature is Restrained if the Manacles are attached to a chain or hook that is fixed in place.",
+        "Cost: 2 GP"
+      ],
+      "details": "As a Utilize action, you can use Manacles to bind an unwilling Small or Medium creature within 5 feet of yourself that has the Grappled, Incapacitated, or Restrained condition if you succeed on a DC 13 Dexterity (Sleight of Hand) check. While bound, a creature has Disadvantage on attack rolls, and the creature is Restrained if the Manacles are attached to a chain or hook that is fixed in place. Escaping the Manacles requires a successful DC 20 Dexterity (Sleight of Hand) check as an action. Bursting them requires a successful DC 25 Strength (Athletics) check as an action.\n\nEach set of Manacles comes with a key. Without the key, a creature can use Thieves' Tools to pick the Manacles' lock with a successful DC 15 Dexterity (Sleight of Hand) check.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "2 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/map",
+      "titel": "Map",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "If you consult an accurate Map, you gain a +5 bonus to Wisdom (Survival) checks you make to find your way in the place represented on it.",
+        "Cost: 1 GP"
+      ],
+      "details": "If you consult an accurate Map, you gain a +5 bonus to Wisdom (Survival) checks you make to find your way in the place represented on it.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "1 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/mirror",
+      "titel": "Mirror",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A handheld steel Mirror is useful for personal cosmetics but also for peeking around corners and reflecting light as a signal.",
+        "Cost: 5 GP"
+      ],
+      "details": "A handheld steel Mirror is useful for personal cosmetics but also for peeking around corners and reflecting light as a signal.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "5 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/net",
+      "titel": "Net",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "When you take the Attack action, you can replace one of your attacks with throwing a Net.",
+        "Target a creature you can see within 15 feet of yourself.",
+        "Cost: 1 GP"
+      ],
+      "details": "When you take the Attack action, you can replace one of your attacks with throwing a Net. Target a creature you can see within 15 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or have the Restrained condition until it escapes. The target succeeds automatically if it is Huge or larger.\n\nTo escape, the target or a creature within 5 feet of it must take an action to make a DC 10 Strength (Athletics) check, freeing the Restrained creature on a success. Destroying the Net (AC 10; 5 HP; Immunity to Bludgeoning, Poison, and Psychic damage) also frees the target, ending the effect.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "1 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/oil",
+      "titel": "Oil",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "You can douse a creature, object, or space with Oil or use it as fuel, as detailed below.",
+        "*Dousing a Creature or an Object: * When you take the Attack action, you can replace one of your attacks with throwing an Oil flask.",
+        "*Dousing a Space: * You can take the Utilize action to pour an Oil flask on level ground to cover a 5-foot-square area within 5 feet of yourself.",
+        "*Fuel: * Oil serves as fuel for Lamps and Lanterns.",
+        "Cost: 1 SP"
+      ],
+      "details": "You can douse a creature, object, or space with Oil or use it as fuel, as detailed below.\n\n***Dousing a Creature or an Object.*** When you take the Attack action, you can replace one of your attacks with throwing an Oil flask. Target one creature or object within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or be covered in oil. If the target takes Fire damage before the oil dries (after 1 minute), the target takes an extra 5 Fire damage from burning oil.\n\n***Dousing a Space.*** You can take the Utilize action to pour an Oil flask on level ground to cover a 5-foot-square area within 5 feet of yourself. If lit, the oil burns until the end of the turn 2 rounds from when the oil was lit (or 12 seconds) and deals 5 Fire damage to any creature that enters the area or ends its turn there. A creature can take this damage only once per turn.\n\n***Fuel.*** Oil serves as fuel for Lamps and Lanterns. Once lit, a flask of Oil burns for 6 hours in a Lamp or Lantern. That duration doesn't need to be consecutive; you can extinguish the burning Oil (as a Utilize action) and rekindle it again until it has burned for a total of 6 hours.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "1 SP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/paper",
+      "titel": "Paper",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "One sheet of Paper can hold about 250 handwritten words.",
+        "Cost: 2 SP"
+      ],
+      "details": "One sheet of Paper can hold about 250 handwritten words.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "2 SP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/parchment",
+      "titel": "Parchment",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "One sheet of Parchment can hold about 250 handwritten words.",
+        "Cost: 1 SP"
+      ],
+      "details": "One sheet of Parchment can hold about 250 handwritten words.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "1 SP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/perfume",
+      "titel": "Perfume",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "Perfume comes in a 4-ounce vial.",
+        "For 1 hour after applying Perfume to yourself, you have Advantage on Charisma (Persuasion) checks made to influence an Indifferent Humanoid within 5 feet of…",
+        "Cost: 5 GP"
+      ],
+      "details": "Perfume comes in a 4-ounce vial. For 1 hour after applying Perfume to yourself, you have Advantage on Charisma (Persuasion) checks made to influence an Indifferent Humanoid within 5 feet of yourself.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "5 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/poison-basic",
+      "titel": "Poison, Basic",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "As a Bonus Action, you can use a vial of Basic Poison to coat one weapon or up to three pieces of ammunition.",
+        "A creature that takes Piercing or Slashing damage from the poisoned weapon or ammunition takes an extra 1d4 Poison damage.",
+        "Cost: 100 GP"
+      ],
+      "details": "As a Bonus Action, you can use a vial of Basic Poison to coat one weapon or up to three pieces of ammunition. A creature that takes Piercing or Slashing damage from the poisoned weapon or ammunition takes an extra 1d4 Poison damage. Once applied, the poison retains potency for 1 minute or until its damage is dealt, whichever comes first.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "100 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/pole",
+      "titel": "Pole",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Pole is 10 feet long.",
+        "You can use it to touch something up to 10 feet away.",
+        "Cost: 5 CP"
+      ],
+      "details": "A Pole is 10 feet long. You can use it to touch something up to 10 feet away. If you must make a Strength (Athletics) check as part of a High or Long Jump, you can use the Pole to vault, giving yourself Advantage on the check.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "5 CP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/pot-iron",
+      "titel": "Pot, Iron",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "An Iron Pot holds up to 1 gallon.",
+        "Cost: 2 GP"
+      ],
+      "details": "An Iron Pot holds up to 1 gallon.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "2 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/potion-of-healing",
+      "titel": "Potion of Healing",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "This potion is a magic item.",
+        "As a Bonus Action, you can drink it or administer it to another creature within 5 feet of yourself.",
+        "Cost: 50 GP"
+      ],
+      "details": "This potion is a magic item. As a Bonus Action, you can drink it or administer it to another creature within 5 feet of yourself. The creature that drinks the magical red fluid in this vial regains 2d4 + 2 Hit Points.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "50 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/pouch",
+      "titel": "Pouch",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Pouch holds up to 6 pounds within one-fifth of a cubic foot.",
+        "Cost: 5 SP"
+      ],
+      "details": "A Pouch holds up to 6 pounds within one-fifth of a cubic foot.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "5 SP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/priest-s-pack",
+      "titel": "Priest's Pack",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Priest's Pack contains the following items: Backpack, Blanket, Holy Water, Lamp, 7 days of Rations, Robe, and Tinderbox.",
+        "Cost: 33 GP"
+      ],
+      "details": "A Priest's Pack contains the following items: Backpack, Blanket, Holy Water, Lamp, 7 days of Rations, Robe, and Tinderbox.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "33 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/quiver",
+      "titel": "Quiver",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Quiver holds up to 20 Arrows.",
+        "Cost: 1 GP"
+      ],
+      "details": "A Quiver holds up to 20 Arrows.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "1 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/ram-portable",
+      "titel": "Ram, Portable",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "You can use a Portable Ram to break down doors.",
+        "When doing so, you gain a +4 bonus to the Strength check.",
+        "Cost: 4 GP"
+      ],
+      "details": "You can use a Portable Ram to break down doors. When doing so, you gain a +4 bonus to the Strength check. One other character can help you use the ram, giving you Advantage on this check.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "4 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/rations",
+      "titel": "Rations",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts.",
+        "See \"Malnutrition\" in \"Rules Glossary\" for the risks of not eating.",
+        "Cost: 5 SP"
+      ],
+      "details": "Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See \"Malnutrition\" in \"Rules Glossary\" for the risks of not eating.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "5 SP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/robe",
+      "titel": "Robe",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Robe has vocational or ceremonial significance.",
+        "Some events and locations admit only people wearing a Robe bearing certain colors or symbols.",
+        "Cost: 1 GP"
+      ],
+      "details": "A Robe has vocational or ceremonial significance. Some events and locations admit only people wearing a Robe bearing certain colors or symbols.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "1 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/rope",
+      "titel": "Rope",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "As a Utilize action, you can tie a knot with Rope if you succeed on a DC 10 Dexterity (Sleight of Hand) check.",
+        "The Rope can be burst with a successful DC 20 Strength (Athletics) check.",
+        "Cost: 1 GP"
+      ],
+      "details": "As a Utilize action, you can tie a knot with Rope if you succeed on a DC 10 Dexterity (Sleight of Hand) check. The Rope can be burst with a successful DC 20 Strength (Athletics) check.\n\nYou can bind an unwilling creature with the Rope only if the creature has the Grappled, Incapacitated, or Restrained condition. If the creature's legs are bound, the creature has the Restrained condition until it escapes. Escaping the Rope requires the creature to make a successful DC 15 Dexterity (Acrobatics) check as an action.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "1 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/sack",
+      "titel": "Sack",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Sack holds up to 30 pounds within 1 cubic foot.",
+        "Cost: 1 CP"
+      ],
+      "details": "A Sack holds up to 30 pounds within 1 cubic foot.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "1 CP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/scholar-s-pack",
+      "titel": "Scholar's Pack",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Scholar's Pack contains the following items: Backpack, Book, Ink, Ink Pen, Lamp, 10 flasks of Oil, 10 sheets of Parchment, and Tinderbox.",
+        "Cost: 40 GP"
+      ],
+      "details": "A Scholar's Pack contains the following items: Backpack, Book, Ink, Ink Pen, Lamp, 10 flasks of Oil, 10 sheets of Parchment, and Tinderbox.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "40 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/shovel",
+      "titel": "Shovel",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "Working for 1 hour, you can use a Shovel to dig a hole that is 5 feet on each side in soil or similar material.",
+        "Cost: 2 GP"
+      ],
+      "details": "Working for 1 hour, you can use a Shovel to dig a hole that is 5 feet on each side in soil or similar material.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "2 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/signal-whistle",
+      "titel": "Signal Whistle",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "When blown as a Utilize action, a Signal Whistle produces a sound that can be heard up to 600 feet away.",
+        "Cost: 5 CP"
+      ],
+      "details": "When blown as a Utilize action, a Signal Whistle produces a sound that can be heard up to 600 feet away.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "5 CP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/spell-scroll",
+      "titel": "Spell Scroll",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Spell Scroll (Cantrip) or Spell Scroll (Level 1) is a magic item that bears the words of a cantrip or level 1 spell, respectively, determined by the…",
+        "If the spell is on your class's spell list, you can read the scroll and cast the spell using its normal casting time and without providing any Material…",
+        "Cost: Cantrip, 30 GP; Level 1, 50 GP"
+      ],
+      "details": "A *Spell Scroll* (Cantrip) or *Spell Scroll* (Level 1) is a magic item that bears the words of a cantrip or level 1 spell, respectively, determined by the scroll's creator. If the spell is on your class's spell list, you can read the scroll and cast the spell using its normal casting time and without providing any Material components.\n\nIf the spell requires a saving throw or an attack roll, the spell save DC is 13, and the attack bonus is +5. The scroll disintegrates when the casting is completed.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "Cantrip, 30 GP; Level 1, 50 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/spikes-iron",
+      "titel": "Spikes, Iron",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "Iron Spikes come in bundles of ten.",
+        "As a Utilize action, you can use a blunt object, such as a Light Hammer, to hammer a spike into wood, earth, or a similar material.",
+        "Cost: 1 GP"
+      ],
+      "details": "Iron Spikes come in bundles of ten. As a Utilize action, you can use a blunt object, such as a Light Hammer, to hammer a spike into wood, earth, or a similar material. You can do so to jam a door shut or to then tie a Rope or Chain to the Spike.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "1 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/spyglass",
+      "titel": "Spyglass",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "Objects viewed through a Spyglass are magnified to twice their size.",
+        "Cost: 1,000 GP"
+      ],
+      "details": "Objects viewed through a Spyglass are magnified to twice their size.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "1,000 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/string",
+      "titel": "String",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "String is 10 feet long.",
+        "You can tie a knot in it as a Utilize action.",
+        "Cost: 1 SP"
+      ],
+      "details": "String is 10 feet long. You can tie a knot in it as a Utilize action.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "1 SP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/tent",
+      "titel": "Tent",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Tent sleeps up to two Small or Medium creatures.",
+        "Cost: 2 GP"
+      ],
+      "details": "A Tent sleeps up to two Small or Medium creatures.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "2 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/tinderbox",
+      "titel": "Tinderbox",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Tinderbox is a small container holding flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire.",
+        "Using it to light a Candle, Lamp, Lantern, or Torch--or anything else with exposed fuel--takes a Bonus Action.",
+        "Cost: 5 SP"
+      ],
+      "details": "A Tinderbox is a small container holding flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a Candle, Lamp, Lantern, or Torch--or anything else with exposed fuel--takes a Bonus Action. Lighting any other fire takes 1 minute.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "5 SP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/torch",
+      "titel": "Torch",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet.",
+        "When you take the Attack action, you can attack with the Torch, using it as a Simple Melee weapon.",
+        "Cost: 1 CP"
+      ],
+      "details": "A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee weapon. On a hit, the target takes 1 Fire damage.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "1 CP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/vial",
+      "titel": "Vial",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Vial holds up to 4 ounces.",
+        "Cost: 1 GP"
+      ],
+      "details": "A Vial holds up to 4 ounces.",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "1 GP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:item/waterskin",
+      "titel": "Waterskin",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Adventuring Gear",
+      "kurzfassung": [
+        "A Waterskin holds up to 4 pints.",
+        "If you don't drink sufficient water, you risk dehydration (see \"Rules Glossary\").",
+        "Cost: 2 SP"
+      ],
+      "details": "A Waterskin holds up to 4 pints. If you don't drink sufficient water, you risk dehydration (see \"Rules Glossary\").",
+      "daten": {
+        "typ": "Adventuring Gear",
+        "kosten": "2 SP"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Adventuring Gear",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/alchemist-s-supplies",
+      "titel": "Alchemist's Supplies",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Tool",
+      "kurzfassung": [
+        "Ability: Intelligence",
+        "Weight: 8 lb.",
+        "Utilize: Identify a substance (DC 15), or start a fire (DC 15)",
+        "Craft: Acid, Alchemist's Fire, Component Pouch, Oil, Paper, Perfume",
+        "Cost: 50 GP"
+      ],
+      "details": "**Ability:** Intelligence\n\n**Weight:** 8 lb.\n\n**Utilize:** Identify a substance (DC 15), or start a fire (DC 15)\n\n**Craft:** Acid, Alchemist's Fire, Component Pouch, Oil, Paper, Perfume",
+      "daten": {
+        "typ": "Tool",
+        "kosten": "50 GP",
+        "gewicht": "8 lb.",
+        "attribut": "Intelligence"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Tool",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/brewer-s-supplies",
+      "titel": "Brewer's Supplies",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Tool",
+      "kurzfassung": [
+        "Ability: Intelligence",
+        "Weight: 9 lb.",
+        "Utilize: Detect poisoned drink (DC 15), or identify alcohol (DC 10)",
+        "Craft: Antitoxin",
+        "Cost: 20 GP"
+      ],
+      "details": "**Ability:** Intelligence\n\n**Weight:** 9 lb.\n\n**Utilize:** Detect poisoned drink (DC 15), or identify alcohol (DC 10)\n\n**Craft:** Antitoxin",
+      "daten": {
+        "typ": "Tool",
+        "kosten": "20 GP",
+        "gewicht": "9 lb.",
+        "attribut": "Intelligence"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Tool",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/calligrapher-s-supplies",
+      "titel": "Calligrapher's Supplies",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Tool",
+      "kurzfassung": [
+        "Ability: Dexterity",
+        "Weight: 5 lb.",
+        "Utilize: Write text with impressive flourishes that guard against forgery (DC 15)",
+        "Craft: Ink, Spell Scroll",
+        "Cost: 10 GP"
+      ],
+      "details": "**Ability:** Dexterity\n\n**Weight:** 5 lb.\n\n**Utilize:** Write text with impressive flourishes that guard against forgery (DC 15)\n\n**Craft:** Ink, Spell Scroll",
+      "daten": {
+        "typ": "Tool",
+        "kosten": "10 GP",
+        "gewicht": "5 lb.",
+        "attribut": "Dexterity"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Tool",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/carpenter-s-tools",
+      "titel": "Carpenter's Tools",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Tool",
+      "kurzfassung": [
+        "Ability: Strength",
+        "Weight: 6 lb.",
+        "Utilize: Seal or pry open a door or container (DC 20)",
+        "Craft: Club, Greatclub, Quarterstaff, Barrel, Chest, Ladder, Pole, Portable Ram, Torch",
+        "Cost: 8 GP"
+      ],
+      "details": "**Ability:** Strength\n\n**Weight:** 6 lb.\n\n**Utilize:** Seal or pry open a door or container (DC 20)\n\n**Craft:** Club, Greatclub, Quarterstaff, Barrel, Chest, Ladder, Pole, Portable Ram, Torch",
+      "daten": {
+        "typ": "Tool",
+        "kosten": "8 GP",
+        "gewicht": "6 lb.",
+        "attribut": "Strength"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Tool",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/cartographer-s-tools",
+      "titel": "Cartographer's Tools",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Tool",
+      "kurzfassung": [
+        "Ability: Wisdom",
+        "Weight: 6 lb.",
+        "Utilize: Draft a map of a small area (DC 15)",
+        "Craft: Map",
+        "Cost: 15 GP"
+      ],
+      "details": "**Ability:** Wisdom\n\n**Weight:** 6 lb.\n\n**Utilize:** Draft a map of a small area (DC 15)\n\n**Craft:** Map",
+      "daten": {
+        "typ": "Tool",
+        "kosten": "15 GP",
+        "gewicht": "6 lb.",
+        "attribut": "Wisdom"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Tool",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/cobbler-s-tools",
+      "titel": "Cobbler's Tools",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Tool",
+      "kurzfassung": [
+        "Ability: Dexterity",
+        "Weight: 5 lb.",
+        "Utilize: Modify footwear to give Advantage on the wearer's next Dexterity (Acrobatics) check (DC 10)",
+        "Craft: Climber's Kit",
+        "Cost: 5 GP"
+      ],
+      "details": "**Ability:** Dexterity\n\n**Weight:** 5 lb.\n\n**Utilize:** Modify footwear to give Advantage on the wearer's next Dexterity (Acrobatics) check (DC 10)\n\n**Craft:** Climber's Kit",
+      "daten": {
+        "typ": "Tool",
+        "kosten": "5 GP",
+        "gewicht": "5 lb.",
+        "attribut": "Dexterity"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Tool",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/cook-s-utensils",
+      "titel": "Cook's Utensils",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Tool",
+      "kurzfassung": [
+        "Ability: Wisdom",
+        "Weight: 8 lb.",
+        "Utilize: Improve food's flavor (DC 10), or detect spoiled or poisoned food (DC 15)",
+        "Craft: Rations",
+        "Cost: 1 GP"
+      ],
+      "details": "**Ability:** Wisdom\n\n**Weight:** 8 lb.\n\n**Utilize:** Improve food's flavor (DC 10), or detect spoiled or poisoned food (DC 15)\n\n**Craft:** Rations",
+      "daten": {
+        "typ": "Tool",
+        "kosten": "1 GP",
+        "gewicht": "8 lb.",
+        "attribut": "Wisdom"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Tool",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/disguise-kit",
+      "titel": "Disguise Kit",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Tool",
+      "kurzfassung": [
+        "Ability: Charisma",
+        "Weight: 3 lb.",
+        "Utilize: Apply makeup (DC 10)",
+        "Craft: Costume",
+        "Cost: 25 GP"
+      ],
+      "details": "**Ability:** Charisma\n\n**Weight:** 3 lb.\n\n**Utilize:** Apply makeup (DC 10)\n\n**Craft:** Costume",
+      "daten": {
+        "typ": "Tool",
+        "kosten": "25 GP",
+        "gewicht": "3 lb.",
+        "attribut": "Charisma"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Tool",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/forgery-kit",
+      "titel": "Forgery Kit",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Tool",
+      "kurzfassung": [
+        "Ability: Dexterity",
+        "Weight: 5 lb.",
+        "Utilize: Mimic 10 or fewer words of someone else's handwriting (DC 15), or duplicate a wax seal (DC 20)",
+        "Cost: 15 GP"
+      ],
+      "details": "**Ability:** Dexterity\n\n**Weight:** 5 lb.\n\n**Utilize:** Mimic 10 or fewer words of someone else's handwriting (DC 15), or duplicate a wax seal (DC 20)",
+      "daten": {
+        "typ": "Tool",
+        "kosten": "15 GP",
+        "gewicht": "5 lb.",
+        "attribut": "Dexterity"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Tool",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/gaming-set",
+      "titel": "Gaming Set",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Tool",
+      "kurzfassung": [
+        "Ability: Wisdom",
+        "Weight: --",
+        "Utilize: Discern whether someone is cheating (DC 10), or win the game (DC 20)",
+        "Variants: Dice (1 SP), dragonchess (1 GP), playing cards (5 SP), three-dragon ante (1 GP)",
+        "Cost: Varies"
+      ],
+      "details": "**Ability:** Wisdom\n\n**Weight:** --\n\n**Utilize:** Discern whether someone is cheating (DC 10), or win the game (DC 20)\n\n**Variants:** Dice (1 SP), dragonchess (1 GP), playing cards (5 SP), three-dragon ante (1 GP)",
+      "daten": {
+        "typ": "Tool",
+        "kosten": "Varies",
+        "gewicht": "--",
+        "attribut": "Wisdom"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Tool",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/glassblower-s-tools",
+      "titel": "Glassblower's Tools",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Tool",
+      "kurzfassung": [
+        "Ability: Intelligence",
+        "Weight: 5 lb.",
+        "Utilize: Discern what a glass object held in the past 24 hours (DC 15)",
+        "Craft: Glass Bottle, Magnifying Glass, Spyglass, Vial",
+        "Cost: 30 GP"
+      ],
+      "details": "**Ability:** Intelligence\n\n**Weight:** 5 lb.\n\n**Utilize:** Discern what a glass object held in the past 24 hours (DC 15)\n\n**Craft:** Glass Bottle, Magnifying Glass, Spyglass, Vial",
+      "daten": {
+        "typ": "Tool",
+        "kosten": "30 GP",
+        "gewicht": "5 lb.",
+        "attribut": "Intelligence"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Tool",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/herbalism-kit",
+      "titel": "Herbalism Kit",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Tool",
+      "kurzfassung": [
+        "Ability: Intelligence",
+        "Weight: 3 lb.",
+        "Utilize: Identify a plant (DC 10)",
+        "Craft: Antitoxin, Candle, Healer's Kit, Potion of Healing",
+        "Cost: 5 GP"
+      ],
+      "details": "**Ability:** Intelligence\n\n**Weight:** 3 lb.\n\n**Utilize:** Identify a plant (DC 10)\n\n**Craft:** Antitoxin, Candle, Healer's Kit, Potion of Healing",
+      "daten": {
+        "typ": "Tool",
+        "kosten": "5 GP",
+        "gewicht": "3 lb.",
+        "attribut": "Intelligence"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Tool",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/jeweler-s-tools",
+      "titel": "Jeweler's Tools",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Tool",
+      "kurzfassung": [
+        "Ability: Intelligence",
+        "Weight: 2 lb.",
+        "Utilize: Discern a gem's value (DC 15)",
+        "Craft: Arcane Focus, Holy Symbol",
+        "Cost: 25 GP"
+      ],
+      "details": "**Ability:** Intelligence\n\n**Weight:** 2 lb.\n\n**Utilize:** Discern a gem's value (DC 15)\n\n**Craft:** Arcane Focus, Holy Symbol",
+      "daten": {
+        "typ": "Tool",
+        "kosten": "25 GP",
+        "gewicht": "2 lb.",
+        "attribut": "Intelligence"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Tool",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/leatherworker-s-tools",
+      "titel": "Leatherworker's Tools",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Tool",
+      "kurzfassung": [
+        "Ability: Dexterity",
+        "Weight: 5 lb.",
+        "Utilize: Add a design to a leather item (DC 10)",
+        "Craft: Sling, Whip, Hide Armor, Leather Armor, Studded Leather Armor, Backpack, Crossbow Bolt Case, Map or Scroll Case, Parchment, Pouch, Quiver, Waterskin",
+        "Cost: 5 GP"
+      ],
+      "details": "**Ability:** Dexterity\n\n**Weight:** 5 lb.\n\n**Utilize:** Add a design to a leather item (DC 10)\n\n**Craft:** Sling, Whip, Hide Armor, Leather Armor, Studded Leather Armor, Backpack, Crossbow Bolt Case, Map or Scroll Case, Parchment, Pouch, Quiver, Waterskin",
+      "daten": {
+        "typ": "Tool",
+        "kosten": "5 GP",
+        "gewicht": "5 lb.",
+        "attribut": "Dexterity"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Tool",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/mason-s-tools",
+      "titel": "Mason's Tools",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Tool",
+      "kurzfassung": [
+        "Ability: Strength",
+        "Weight: 8 lb.",
+        "Utilize: Chisel a symbol or hole in stone (DC 10)",
+        "Craft: Block and Tackle",
+        "Cost: 10 GP"
+      ],
+      "details": "**Ability:** Strength\n\n**Weight:** 8 lb.\n\n**Utilize:** Chisel a symbol or hole in stone (DC 10)\n\n**Craft:** Block and Tackle",
+      "daten": {
+        "typ": "Tool",
+        "kosten": "10 GP",
+        "gewicht": "8 lb.",
+        "attribut": "Strength"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Tool",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/musical-instrument",
+      "titel": "Musical Instrument",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Tool",
+      "kurzfassung": [
+        "Ability: Charisma",
+        "Weight: Varies",
+        "Utilize: Play a known tune (DC 10), or improvise a song (DC 15)",
+        "Variants: Bagpipes (30 GP, 6 lb.), drum (6 GP, 3 lb.), dulcimer (25 GP, 10 lb.), flute (2 GP, 1 lb.), horn (3 GP, 2 lb.), lute (35 GP, 2 lb.), lyre (30 GP, 2…",
+        "Cost: Varies"
+      ],
+      "details": "**Ability:** Charisma\n\n**Weight:** Varies\n\n**Utilize:** Play a known tune (DC 10), or improvise a song (DC 15)\n\n**Variants:** Bagpipes (30 GP, 6 lb.), drum (6 GP, 3 lb.), dulcimer (25 GP, 10 lb.), flute (2 GP, 1 lb.), horn (3 GP, 2 lb.), lute (35 GP, 2 lb.), lyre (30 GP, 2 lb.), pan flute (12 GP, 2 lb.), shawm (2 GP, 1 lb.), viol (30 GP, 1 lb.)",
+      "daten": {
+        "typ": "Tool",
+        "kosten": "Varies",
+        "gewicht": "Varies",
+        "attribut": "Charisma"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Tool",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/navigator-s-tools",
+      "titel": "Navigator's Tools",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Tool",
+      "kurzfassung": [
+        "Ability: Wisdom",
+        "Weight: 2 lb.",
+        "Utilize: Plot a course (DC 10), or determine position by stargazing (DC 15)",
+        "Cost: 25 GP"
+      ],
+      "details": "**Ability:** Wisdom\n\n**Weight:** 2 lb.\n\n**Utilize:** Plot a course (DC 10), or determine position by stargazing (DC 15)",
+      "daten": {
+        "typ": "Tool",
+        "kosten": "25 GP",
+        "gewicht": "2 lb.",
+        "attribut": "Wisdom"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Tool",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/painter-s-supplies",
+      "titel": "Painter's Supplies",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Tool",
+      "kurzfassung": [
+        "Ability: Wisdom",
+        "Weight: 5 lb.",
+        "Utilize: Paint a recognizable image of something you've seen (DC 10)",
+        "Craft: Druidic Focus, Holy Symbol",
+        "Cost: 10 GP"
+      ],
+      "details": "**Ability:** Wisdom\n\n**Weight:** 5 lb.\n\n**Utilize:** Paint a recognizable image of something you've seen (DC 10)\n\n**Craft:** Druidic Focus, Holy Symbol",
+      "daten": {
+        "typ": "Tool",
+        "kosten": "10 GP",
+        "gewicht": "5 lb.",
+        "attribut": "Wisdom"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Tool",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/poisoner-s-kit",
+      "titel": "Poisoner's Kit",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Tool",
+      "kurzfassung": [
+        "Ability: Intelligence",
+        "Weight: 2 lb.",
+        "Utilize: Detect a poisoned object (DC 10)",
+        "Craft: Basic Poison",
+        "Cost: 50 GP"
+      ],
+      "details": "**Ability:** Intelligence\n\n**Weight:** 2 lb.\n\n**Utilize:** Detect a poisoned object (DC 10)\n\n**Craft:** Basic Poison",
+      "daten": {
+        "typ": "Tool",
+        "kosten": "50 GP",
+        "gewicht": "2 lb.",
+        "attribut": "Intelligence"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Tool",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/potter-s-tools",
+      "titel": "Potter's Tools",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Tool",
+      "kurzfassung": [
+        "Ability: Intelligence",
+        "Weight: 3 lb.",
+        "Utilize: Discern what a ceramic object held in the past 24 hours (DC 15)",
+        "Craft: Jug, Lamp",
+        "Cost: 10 GP"
+      ],
+      "details": "**Ability:** Intelligence\n\n**Weight:** 3 lb.\n\n**Utilize:** Discern what a ceramic object held in the past 24 hours (DC 15)\n\n**Craft:** Jug, Lamp",
+      "daten": {
+        "typ": "Tool",
+        "kosten": "10 GP",
+        "gewicht": "3 lb.",
+        "attribut": "Intelligence"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Tool",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/smith-s-tools",
+      "titel": "Smith's Tools",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Tool",
+      "kurzfassung": [
+        "Ability: Strength",
+        "Weight: 8 lb.",
+        "Utilize: Pry open a door or container (DC 20)",
+        "Craft: Any Melee weapon (except Club, Greatclub, Quarterstaff, and Whip), Medium armor (except Hide), Heavy armor, Ball Bearings, Bucket, Caltrops, Chain…",
+        "Cost: 20 GP"
+      ],
+      "details": "**Ability:** Strength\n\n**Weight:** 8 lb.\n\n**Utilize:** Pry open a door or container (DC 20)\n\n**Craft:** Any Melee weapon (except Club, Greatclub, Quarterstaff, and Whip), Medium armor (except Hide), Heavy armor, Ball Bearings, Bucket, Caltrops, Chain, Crowbar, Firearm Bullets, Grappling Hook, Iron Pot, Iron Spikes, Sling Bullets",
+      "daten": {
+        "typ": "Tool",
+        "kosten": "20 GP",
+        "gewicht": "8 lb.",
+        "attribut": "Strength"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Tool",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/thieves-tools",
+      "titel": "Thieves' Tools",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Tool",
+      "kurzfassung": [
+        "Ability: Dexterity",
+        "Weight: 1 lb.",
+        "Utilize: Pick a lock (DC 15), or disarm a trap (DC 15)",
+        "Cost: 25 GP"
+      ],
+      "details": "**Ability:** Dexterity\n\n**Weight:** 1 lb.\n\n**Utilize:** Pick a lock (DC 15), or disarm a trap (DC 15)",
+      "daten": {
+        "typ": "Tool",
+        "kosten": "25 GP",
+        "gewicht": "1 lb.",
+        "attribut": "Dexterity"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Tool",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/tinker-s-tools",
+      "titel": "Tinker's Tools",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Tool",
+      "kurzfassung": [
+        "Ability: Dexterity",
+        "Weight: 10 lb.",
+        "Utilize: Assemble a Tiny item composed of scrap, which falls apart in 1 minute (DC 20)",
+        "Craft: Musket, Pistol, Bell, Bullseye Lantern, Flask, Hooded Lantern, Hunting Trap, Lock, Manacles, Mirror, Shovel, Signal Whistle, Tinderbox",
+        "Cost: 50 GP"
+      ],
+      "details": "**Ability:** Dexterity\n\n**Weight:** 10 lb.\n\n**Utilize:** Assemble a Tiny item composed of scrap, which falls apart in 1 minute (DC 20)\n\n**Craft:** Musket, Pistol, Bell, Bullseye Lantern, Flask, Hooded Lantern, Hunting Trap, Lock, Manacles, Mirror, Shovel, Signal Whistle, Tinderbox",
+      "daten": {
+        "typ": "Tool",
+        "kosten": "50 GP",
+        "gewicht": "10 lb.",
+        "attribut": "Dexterity"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Tool",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/weaver-s-tools",
+      "titel": "Weaver's Tools",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Tool",
+      "kurzfassung": [
+        "Ability: Dexterity",
+        "Weight: 5 lb.",
+        "Utilize: Mend a tear in clothing (DC 10), or sew a Tiny design (DC 10)",
+        "Craft: Padded Armor, Basket, Bedroll, Blanket, Fine Clothes, Net, Robe, Rope, Sack, String, Tent, Traveler's Clothes",
+        "Cost: 1 GP"
+      ],
+      "details": "**Ability:** Dexterity\n\n**Weight:** 5 lb.\n\n**Utilize:** Mend a tear in clothing (DC 10), or sew a Tiny design (DC 10)\n\n**Craft:** Padded Armor, Basket, Bedroll, Blanket, Fine Clothes, Net, Robe, Rope, Sack, String, Tent, Traveler's Clothes",
+      "daten": {
+        "typ": "Tool",
+        "kosten": "1 GP",
+        "gewicht": "5 lb.",
+        "attribut": "Dexterity"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Tool",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:tool/woodcarver-s-tools",
+      "titel": "Woodcarver's Tools",
+      "kategorie": "ausruestung",
+      "unterkategorie": "Tool",
+      "kurzfassung": [
+        "Ability: Dexterity",
+        "Weight: 5 lb.",
+        "Utilize: Carve a pattern in wood (DC 10)",
+        "Craft: Club, Greatclub, Quarterstaff, Ranged weapons (except Pistol, Musket, and Sling), Arcane Focus, Arrows, Bolts, Druidic Focus, Ink Pen, Needles",
+        "Cost: 1 GP"
+      ],
+      "details": "**Ability:** Dexterity\n\n**Weight:** 5 lb.\n\n**Utilize:** Carve a pattern in wood (DC 10)\n\n**Craft:** Club, Greatclub, Quarterstaff, Ranged weapons (except Pistol, Musket, and Sling), Arcane Focus, Arrows, Bolts, Druidic Focus, Ink Pen, Needles\n\n### Other Tools",
+      "daten": {
+        "typ": "Tool",
+        "kosten": "1 GP",
+        "gewicht": "5 lb.",
+        "attribut": "Dexterity"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Equipment – Tool",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    }
+  ]
+}

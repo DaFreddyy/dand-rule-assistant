@@ -11,6 +11,16 @@ Kuratierte Kurzfassungen, Mechanik-Tabellen, Beispiele, Aliase und Tags liegen i
 
 Beide PDFs: https://www.dndbeyond.com/srd · Lizenz: CC-BY-4.0.
 Die DE↔EN-Zuordnung stammt aus `notes-german/translation_map.yaml` der deutschen Fassung.
+Waffen werden über (Gruppe, Schaden, Schadensart, Meisterschaft, Kosten) zugeordnet, Rüstungen über
+ihre Tabellenposition (mit RK-Gegenprüfung), Waffeneigenschaften und Meisterschaften über eine feste
+Namensliste im Importer.
+
+| Datei                        | Inhalt                                                                                 | Einträge je Sprache |
+| ---------------------------- | -------------------------------------------------------------------------------------- | ------------------- |
+| `regelglossar.json`          | Zustände, Aktionen, Grundmechaniken                                                    | 154                 |
+| `zauber.json`                | alle Zauber mit Grad, Schule, Komponenten, Konzentration, Ritual, Klassen              | 338                 |
+| `ausruestung.json`           | 38 Waffen, 10 Waffeneigenschaften, 13 Rüstungen, 81 Abenteurerausrüstung, 25 Werkzeuge | 167                 |
+| `waffenmeisterschaften.json` | 8 Meisterschaften inkl. Waffenliste                                                    | 8                   |
 
 ## Neu importieren
 
@@ -18,11 +28,21 @@ Die DE↔EN-Zuordnung stammt aus `notes-german/translation_map.yaml` der deutsch
 git clone --depth 1 https://github.com/oldmanumby/dnd.srd.5.2.1 /tmp/srd-en
 git clone --depth 1 https://github.com/netzrenner/dnd.srd.5.2.1-de /tmp/srd-de
 pip install pyyaml
-python3 tools/srd-import/import_glossary.py --en /tmp/srd-en --de /tmp/srd-de
+python3 tools/srd-import/import_srd.py --en /tmp/srd-en --de /tmp/srd-de
 npm run validate
 ```
 
-## Bekannte Lücken in der Quelle
+## Bekannte Lücken und Korrekturen
+
+Belegte Fehler der Markdown-Quellen korrigiert der Importer (`KORREKTUREN` in `import_srd.py`),
+jeweils gegengeprüft mit der anderen Sprachfassung. Außerdem: englische Silbentrennung aus dem PDF
+(„crea- ture“), Feldnamen ohne Fettdruck und Absätze ohne Umbruch werden automatisch bereinigt.
+
+- **Drachen herbeirufen / Summon Dragon**: Die englische Datei fehlt in der Quelle → Zauber fehlt
+  vorerst in beiden Sprachen (sonst wäre er nur einsprachig).
+- **Shield (EN)**: In der Quelle fehlt „_Magic Missile_“ am Satzende → korrigiert
+  (deutsch: „… keinen Schaden durch Magisches Geschoss“).
+- **Glyph of Warding (EN)**: Ein Wort am Satzende fehlt in der Quelle; Volltext unverändert übernommen.
 
 - **Gepackt halten (DE)**: Der Markdown-Fassung fehlen die Unterabschnitte „Zustand Gepackt“,
   „Ein Griff pro Hand“ und „Befreien“, die im englischen Original stehen. Die kuratierte
