@@ -1,9 +1,9 @@
-# D&D Regel-Assistent
+# Regel-Assistent (5E-kompatibel)
 
-Blitzschnelle Regel-Nachschlage-App für Dungeon Master als Windows-.exe: D&D 5e (Regeln 2024), SRD 5.2.1 auf Deutsch und Englisch, umschaltbar.
+Blitzschnelle Regel-Nachschlage-App für Spielleitungen als Windows-.exe: 5E-kompatibel (Regeln 2024), SRD 5.2.1 auf Deutsch und Englisch, umschaltbar.
 Jede Regel in unter 3 Sekunden finden, nur über die Tastatur, ohne Internet.
 
-**Status:** v0.6.0 – 1253 Einträge je Sprache, Pins & Szenen, Hausregeln, Schnittstelle zum Kampagnen-Studio (REST-API + `dndregel://`-Links). Siehe:
+**Status:** v0.7.0 – 1252 Einträge je Sprache, Pins & Szenen, Hausregeln, Schnittstelle zum Kampagnen-Studio, eigenes Symbol, Update-Prüfung. Siehe:
 
 - [docs/ARCHITEKTUR.md](docs/ARCHITEKTUR.md): Tech-Stack, Suche, Datenmodell, UI, API, optionaler LLM-Chat
 - [docs/UMSETZUNGSPLAN.md](docs/UMSETZUNGSPLAN.md): Phasen, MVP zuerst

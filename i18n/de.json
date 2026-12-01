@@ -45,7 +45,6 @@
   "taste.zoom": "Schrift größer/kleiner/normal",
   "taste.global": "App aus dem Hintergrund holen (überall)",
   "taste.praefix": "Filter per Eingabe: z: a: m: zb: r: mg: w: k: h:",
-  "lizenz": "Enthält Material aus dem SRD 5.2.1 von Wizards of the Coast LLC · CC-BY-4.0",
   "pins.label": "Aktive Szene",
   "pins.leer": "Strg+P heftet die offene Regel hier an (max. 6)",
   "pins.anheften": "Anheften",
@@ -111,5 +110,16 @@
   "magie.einstimmung": "Einstimmung",
   "api.aktiv": "Schnittstelle für das Kampagnen-Studio:",
   "api.inaktiv": "Schnittstelle nicht verfügbar (Port belegt):",
-  "api.unbekannt": "Regel „{id}“ aus dem Link nicht gefunden."
+  "api.unbekannt": "Regel „{id}“ aus dem Link nicht gefunden.",
+  "lizenz.kurz": "Enthält Material aus dem SRD 5.2.1 (CC-BY-4.0) · Namensnennung unter ?",
+  "ueber.titel": "Regel-Assistent",
+  "ueber.untertitel": "Inoffizielles Nachschlage-Werkzeug, 5E-kompatibel.",
+  "ueber.namensnennung": "Namensnennung (CC-BY-4.0)",
+  "update.pruefen": "Nach Updates suchen",
+  "update.laeuft": "Suche …",
+  "update.aktuell": "Du hast die neueste Version (v{v}).",
+  "update.neuer": "Version {v} ist verfügbar.",
+  "update.oeffnen": "Download-Seite öffnen",
+  "update.keine": "Bisher ist keine Version veröffentlicht.",
+  "update.fehler": "Update-Prüfung nicht möglich: {m}"
 }

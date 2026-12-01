@@ -107,3 +107,13 @@ export async function apiInfo(): Promise<{
   const { invoke } = await import("@tauri-apps/api/core");
   return invoke("api_info");
 }
+
+/** Öffnet eine Web-Adresse im Standardbrowser. */
+export async function oeffneUrl(url: string): Promise<void> {
+  if (!istTauri()) {
+    window.open(url, "_blank", "noopener");
+    return;
+  }
+  const { openUrl } = await import("@tauri-apps/plugin-opener");
+  await openUrl(url);
+}

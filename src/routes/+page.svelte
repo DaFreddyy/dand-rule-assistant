@@ -33,6 +33,9 @@
     apiInfo,
   } from "$lib/tauri";
   import { beantworte, leseDeeplink } from "$lib/api";
+  import { oeffneUrl } from "$lib/tauri";
+  import { NAMENSNENNUNG } from "$lib/lizenz";
+  import { pruefeUpdate, type UpdateErgebnis } from "$lib/update";
   import { lies, speichere } from "$lib/einstellungen";
   import {
     istTauri,
@@ -48,6 +51,23 @@
   let fehlerOffen = $state(false);
   let editor = $state<{ regel?: Regel; zuSrd?: string } | null>(null);
   let api = $state<{ port: number; aktiv: boolean; url: string } | null>(null);
+  let update = $state<UpdateErgebnis | "laeuft" | null>(null);
+
+  async function sucheUpdate() {
+    update = "laeuft";
+    update = await pruefeUpdate(version);
+  }
+
+  /** Teilt einen Text an URLs auf, damit diese klickbar werden. */
+  function mitLinks(text: string): { text: string; url?: string }[] {
+    return text
+      .split(/(https:\/\/[^\s)]+[^\s).,])/)
+      .map((teil) =>
+        teil.startsWith("https://")
+          ? { text: teil, url: teil }
+          : { text: teil },
+      );
+  }
   const FILTER: Exclude<Filter, null>[] = [
     "zustand",
     "aktion",
@@ -748,7 +768,7 @@
         </button>
       {/if}
     </span>
-    <span>{t(sprache, "lizenz")}</span>
+    <span>{t(sprache, "lizenz.kurz")}</span>
   </footer>
 
   {#if szenenOffen}
@@ -834,6 +854,56 @@
         <dt>z: verg</dt>
         <dd>{t(sprache, "taste.praefix")}</dd>
       </dl>
+      <section class="ueber">
+        <h2>
+          {t(sprache, "ueber.titel")} <span class="version">v{version}</span>
+        </h2>
+        <p class="leise">{t(sprache, "ueber.untertitel")}</p>
+        <p class="knoepfe">
+          <button onclick={sucheUpdate} disabled={update === "laeuft"}>
+            {t(
+              sprache,
+              update === "laeuft" ? "update.laeuft" : "update.pruefen",
+            )}
+          </button>
+          {#if istTauri()}
+            <button onclick={oeffneDatenordner}>
+              {t(sprache, "haus.ordner")}
+            </button>
+          {/if}
+        </p>
+        {#if update && update !== "laeuft"}
+          {@const u = update}
+          <p class="update" role="status">
+            {#if u.status === "neuer"}
+              {t(sprache, "update.neuer").replace("{v}", u.neueste)}
+              <button onclick={() => oeffneUrl(u.url)}>
+                {t(sprache, "update.oeffnen")}
+              </button>
+            {:else if u.status === "aktuell"}
+              {t(sprache, "update.aktuell").replace("{v}", u.neueste)}
+            {:else if u.status === "keine"}
+              {t(sprache, "update.keine")}
+            {:else}
+              {t(sprache, "update.fehler").replace("{m}", u.meldung)}
+            {/if}
+          </p>
+        {/if}
+        <h3>{t(sprache, "ueber.namensnennung")}</h3>
+        {#each [sprache, sprache === "de" ? "en" : "de"] as sp (sp)}
+          <p class="namensnennung" lang={sp}>
+            {#each mitLinks(NAMENSNENNUNG[sp as "de" | "en"]) as teil, i (i)}{#if teil.url}<a
+                  href={teil.url}
+                  onclick={(e) => {
+                    e.preventDefault();
+                    oeffneUrl(teil.url!);
+                  }}
+                >
+                  {teil.text}
+                </a>{:else}{teil.text}{/if}{/each}
+          </p>
+        {/each}
+      </section>
       {#if api}
         <p class="api-info">
           {t(sprache, api.aktiv ? "api.aktiv" : "api.inaktiv")}
@@ -1142,6 +1212,35 @@
     border: 2px solid var(--akzent);
     border-radius: 8px;
     box-shadow: 0 8px 30px rgb(0 0 0 / 0.5);
+  }
+  .ueber {
+    margin-top: 1rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--rahmen);
+  }
+  .ueber h3 {
+    margin: 0.75rem 0 0.25rem;
+    font-size: 0.85rem;
+    color: var(--text-leise);
+  }
+  .version,
+  .leise {
+    color: var(--text-leise);
+    font-weight: normal;
+  }
+  .knoepfe {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+  }
+  .namensnennung {
+    margin: 0.3rem 0;
+    font-size: 0.8rem;
+    line-height: 1.4;
+    color: var(--text-leise);
+  }
+  .namensnennung a {
+    color: var(--akzent);
   }
   .api-info {
     font-size: 0.85rem;

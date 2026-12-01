@@ -45,7 +45,6 @@
   "taste.zoom": "Text larger/smaller/reset",
   "taste.global": "Bring app to front (anywhere)",
   "taste.praefix": "Filter by typing: c: a: m: s: e: mi: w: cr: h:",
-  "lizenz": "Includes material from the SRD 5.2.1 by Wizards of the Coast LLC · CC-BY-4.0",
   "pins.label": "Active scene",
   "pins.leer": "Ctrl+P pins the open rule here (max. 6)",
   "pins.anheften": "Pin",
@@ -111,5 +110,16 @@
   "magie.einstimmung": "Attunement",
   "api.aktiv": "Interface for the campaign studio:",
   "api.inaktiv": "Interface unavailable (port in use):",
-  "api.unbekannt": "Rule “{id}” from the link was not found."
+  "api.unbekannt": "Rule “{id}” from the link was not found.",
+  "lizenz.kurz": "Includes material from the SRD 5.2.1 (CC-BY-4.0) · attribution under ?",
+  "ueber.titel": "Rules Assistant",
+  "ueber.untertitel": "Unofficial lookup tool, 5E compatible.",
+  "ueber.namensnennung": "Attribution (CC-BY-4.0)",
+  "update.pruefen": "Check for updates",
+  "update.laeuft": "Checking …",
+  "update.aktuell": "You have the latest version (v{v}).",
+  "update.neuer": "Version {v} is available.",
+  "update.oeffnen": "Open download page",
+  "update.keine": "No version has been published yet.",
+  "update.fehler": "Update check failed: {m}"
 }

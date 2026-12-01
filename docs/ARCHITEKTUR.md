@@ -1,4 +1,4 @@
-# D&D Regel-Assistent – Architektur
+# Regel-Assistent – Architektur
 
 > Ziel: Jede Regel in **< 3 Sekunden** finden, mitten in der Session, ohne Maus, ohne Internet.
 > Auslieferung: **Windows-.exe** (Installer + portable Einzeldatei).

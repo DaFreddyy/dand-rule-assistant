@@ -1,6 +1,6 @@
 openapi: 3.1.0
 info:
-  title: D&D Regel-Assistent – lokale API
+  title: Regel-Assistent – lokale API
   version: 1.0.0
   description: |
     Läuft, solange die Regel-Assistent-App geöffnet ist. Nur über `127.0.0.1` erreichbar.

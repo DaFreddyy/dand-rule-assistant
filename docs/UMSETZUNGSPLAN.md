@@ -78,7 +78,7 @@ Jede Phase endet mit etwas, das **am echten Spieltisch testbar** ist. Ab Phase 3
 
 **DoD:** Der DM-Assistent öffnet per Link eine Regel in der laufenden .exe.
 
-## Phase 8 – Feinschliff Auslieferung (1 Tag)
+## Phase 8 – Feinschliff Auslieferung (1 Tag) ✅ v0.7.0 (ohne Code-Signing)
 
 - App-Icon, Versionsanzeige, Hinweis auf neue Version (nur bei Klick prüfen, nie automatisch online)
 - Optional Code-Signing, damit Windows SmartScreen nicht warnt. Das kostet ein Zertifikat, ohne Zertifikat erscheint beim ersten Start „Trotzdem ausführen“.
