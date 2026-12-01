@@ -1,7 +1,8 @@
 import de from "../../i18n/de.json";
 import en from "../../i18n/en.json";
+import type { Sprache } from "./types";
 
-export type Sprache = "de" | "en";
+export type { Sprache };
 
 const texte: Record<Sprache, Record<string, string>> = { de, en };
 

@@ -1,0 +1,236 @@
+import MiniSearch, { type Query, type SearchResult } from "minisearch";
+import type { Kategorie, Regel, Sprache } from "$lib/types";
+import { normalisiere, titelSuffixe, tokenisiere } from "./normalisierung";
+
+/** Kategorie-Präfixe in der Eingabe, z. B. „z: verg“ oder „c: pois“. */
+const PRAEFIXE: Record<Sprache, Record<string, Kategorie | "haus">> = {
+  de: {
+    z: "zustand",
+    a: "aktion",
+    m: "mechanik",
+    zb: "zauber",
+    r: "ausruestung",
+    w: "waffenmeisterschaft",
+    h: "haus",
+  },
+  en: {
+    c: "zustand",
+    a: "aktion",
+    m: "mechanik",
+    s: "zauber",
+    e: "ausruestung",
+    w: "waffenmeisterschaft",
+    h: "haus",
+  },
+};
+
+export type Filter = Kategorie | "haus" | null;
+
+const KOPF_FELDER = ["titel", "aliase", "fremdtitel", "tags", "titelTeile"];
+const TEXT_FELDER = ["kurzfassung", "details"];
+
+export interface Treffer {
+  id: string;
+  titel: string;
+  kategorie: Kategorie;
+  unterkategorie?: string;
+  haus: boolean;
+  score: number;
+  /** normalisierte Suchbegriffe, die getroffen haben (für Hervorhebung) */
+  begriffe: string[];
+}
+
+interface Dokument {
+  id: string;
+  titel: string;
+  aliase: string;
+  fremdtitel: string;
+  tags: string;
+  kurzfassung: string;
+  details: string;
+  titelTeile: string;
+  kategorie: Kategorie;
+  unterkategorie?: string;
+  haus: boolean;
+}
+
+export interface SuchOptionen {
+  filter?: Filter;
+  limit?: number;
+  /** IDs, die leicht bevorzugt werden (z. B. gepinnte Regeln der aktiven Szene) */
+  bevorzugt?: Set<string>;
+}
+
+export class RegelSuche {
+  private index: MiniSearch<Dokument>;
+  private titelNorm = new Map<string, string>();
+
+  constructor(
+    readonly sprache: Sprache,
+    regeln: Regel[],
+    /** Titel derselben IDs in der anderen Sprache (für sprachübergreifende Suche) */
+    fremdtitel: Map<string, string> = new Map(),
+    private synonyme: Record<string, string[]> = {},
+  ) {
+    const proc = (t: string) => normalisiere(t, sprache);
+    this.index = new MiniSearch<Dokument>({
+      fields: [
+        "titel",
+        "aliase",
+        "fremdtitel",
+        "tags",
+        "kurzfassung",
+        "details",
+        "titelTeile",
+      ],
+      storeFields: ["titel", "kategorie", "unterkategorie", "haus"],
+      tokenize: tokenisiere,
+      processTerm: proc,
+      searchOptions: { processTerm: proc },
+    });
+    this.index.addAll(
+      regeln.map((r) => {
+        this.titelNorm.set(r.id, this.normText(r.titel));
+        return {
+          id: r.id,
+          titel: r.titel,
+          aliase: (r.aliase ?? []).join(" · "),
+          fremdtitel: fremdtitel.get(r.id) ?? "",
+          tags: (r.tags ?? []).join(" "),
+          kurzfassung: r.kurzfassung.join(" "),
+          details: r.details ?? "",
+          titelTeile: titelSuffixe(r.titel).join(" "),
+          kategorie: r.kategorie,
+          unterkategorie: r.unterkategorie,
+          haus: r.quelle.typ === "custom",
+        };
+      }),
+    );
+  }
+
+  get anzahl(): number {
+    return this.index.documentCount;
+  }
+
+  private normText(text: string): string {
+    return tokenisiere(text)
+      .map((w) => normalisiere(w, this.sprache, false))
+      .join(" ");
+  }
+
+  /** Trennt ein Kategorie-Präfix („z: verg“) von der eigentlichen Suche. */
+  zerlegeEingabe(eingabe: string): { text: string; filter: Filter } {
+    const m = eingabe.match(/^\s*([a-z]{1,2}):\s*(.*)$/i);
+    const kat = m ? PRAEFIXE[this.sprache][m[1].toLowerCase()] : undefined;
+    return kat ? { text: m![2], filter: kat } : { text: eingabe, filter: null };
+  }
+
+  suche(eingabe: string, optionen: SuchOptionen = {}): Treffer[] {
+    const { text, filter: praefixFilter } = this.zerlegeEingabe(eingabe);
+    const filter = praefixFilter ?? optionen.filter ?? null;
+    const limit = optionen.limit ?? 50;
+    const woerter = tokenisiere(text);
+
+    // Leere Suche mit Filter: alle Einträge der Kategorie alphabetisch
+    if (woerter.length === 0) {
+      if (!filter) return [];
+      return this.alle()
+        .filter((t) => passt(t, filter))
+        .sort((a, b) => a.titel.localeCompare(b.titel, this.sprache))
+        .slice(0, limit);
+    }
+
+    // Kopf-Felder: Präfix + Fuzzy (Tippfehler im Titel sind häufig und billig zu prüfen).
+    // Text-Felder: exakt bzw. Präfix ab 5 Zeichen, kein Fuzzy (teuer, kaum Nutzen).
+    const begriff = (wort: string): Query => ({
+      combineWith: "OR",
+      queries: [
+        {
+          queries: [wort],
+          fields: KOPF_FELDER,
+          prefix: true,
+          fuzzy: wort.length >= 4 ? 0.2 : false,
+        },
+        {
+          queries: [wort],
+          fields: TEXT_FELDER,
+          prefix: wort.length >= 5,
+          fuzzy: false,
+        },
+      ],
+    });
+    const teilQuery = (wort: string): Query => {
+      const n = normalisiere(wort, this.sprache, false) ?? wort.toLowerCase();
+      const alternativen = this.synonyme[n];
+      return alternativen
+        ? { combineWith: "OR", queries: [wort, ...alternativen].map(begriff) }
+        : begriff(wort);
+    };
+    const anfrageNorm = this.normText(text);
+    const bevorzugt = optionen.bevorzugt;
+
+    const ausfuehren = (combineWith: "AND" | "OR") =>
+      this.index.search(
+        { combineWith, queries: woerter.map(teilQuery) },
+        {
+          maxFuzzy: 2,
+          weights: { fuzzy: 0.45, prefix: 0.75 },
+          boost: {
+            titel: 5,
+            aliase: 4,
+            fremdtitel: 3,
+            tags: 2,
+            kurzfassung: 1.5,
+            details: 1,
+            titelTeile: 0.5,
+          },
+          filter: filter
+            ? (r) => passt(r as unknown as Treffer, filter)
+            : undefined,
+          boostDocument: (id) => {
+            let faktor = 1;
+            const titel = this.titelNorm.get(id as string) ?? "";
+            if (titel === anfrageNorm) faktor *= 3;
+            else if (titel.startsWith(anfrageNorm)) faktor *= 1.5;
+            if (bevorzugt?.has(id as string)) faktor *= 1.3;
+            return faktor;
+          },
+        },
+      );
+
+    let ergebnisse: SearchResult[] = ausfuehren("AND");
+    if (ergebnisse.length === 0 && woerter.length > 1)
+      ergebnisse = ausfuehren("OR");
+
+    return ergebnisse.slice(0, limit).map((r) => ({
+      id: r.id as string,
+      titel: r.titel as string,
+      kategorie: r.kategorie as Kategorie,
+      unterkategorie: r.unterkategorie as string | undefined,
+      haus: r.haus as boolean,
+      score: r.score,
+      begriffe: r.terms,
+    }));
+  }
+
+  private alle(): Treffer[] {
+    // MiniSearch hat keine „alle Dokumente“-API → Wildcard-Suche
+    return this.index.search(MiniSearch.wildcard).map((r) => ({
+      id: r.id as string,
+      titel: r.titel as string,
+      kategorie: r.kategorie as Kategorie,
+      unterkategorie: r.unterkategorie as string | undefined,
+      haus: r.haus as boolean,
+      score: 0,
+      begriffe: [],
+    }));
+  }
+}
+
+function passt(
+  t: Pick<Treffer, "kategorie" | "haus">,
+  filter: Filter,
+): boolean {
+  if (!filter) return true;
+  return filter === "haus" ? t.haus : t.kategorie === filter;
+}

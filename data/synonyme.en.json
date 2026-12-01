@@ -1,0 +1,13 @@
+{
+  "hp": ["hit"],
+  "ac": ["armor", "cover"],
+  "dc": ["difficulty"],
+  "ko": ["unconscious"],
+  "dying": ["death"],
+  "dead": ["death"],
+  "heal": ["healing"],
+  "underwater": ["swimming", "suffocation"],
+  "drowning": ["suffocation"],
+  "dark": ["darkness", "darkvision"],
+  "sneak": ["hide", "stealth"]
+}

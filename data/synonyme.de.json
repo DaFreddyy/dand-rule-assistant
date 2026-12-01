@@ -1,0 +1,13 @@
+{
+  "tp": ["trefferpunkte"],
+  "rk": ["rüstungsklasse", "deckung"],
+  "sg": ["schwierigkeitsgrad"],
+  "ko": ["bewusstlos"],
+  "tot": ["tod", "todesrettungswurf"],
+  "sterben": ["todesrettungswurf"],
+  "heilen": ["heilung"],
+  "unterwasser": ["schwimmen", "erstickung"],
+  "ertrinken": ["erstickung"],
+  "dunkel": ["dunkelheit", "dunkelsicht"],
+  "schleichen": ["verstecken", "heimlichkeit"]
+}
