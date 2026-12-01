@@ -44,7 +44,7 @@
   "taste.filter": "Kategorie-Filter 1–10",
   "taste.zoom": "Schrift größer/kleiner/normal",
   "taste.global": "App aus dem Hintergrund holen (überall)",
-  "taste.praefix": "Filter per Eingabe: z: a: m: zb: r: mg: w: k: h:",
+  "taste.praefix": "Filter per Eingabe: z: a: m: zb: r: mg: w: k: kl: he: t: h:",
   "pins.label": "Aktive Szene",
   "pins.leer": "Strg+P heftet die offene Regel hier an (max. 6)",
   "pins.anheften": "Anheften",
@@ -121,5 +121,11 @@
   "update.neuer": "Version {v} ist verfügbar.",
   "update.oeffnen": "Download-Seite öffnen",
   "update.keine": "Bisher ist keine Version veröffentlicht.",
-  "update.fehler": "Update-Prüfung nicht möglich: {m}"
+  "update.fehler": "Update-Prüfung nicht möglich: {m}",
+  "kategorie.klasse": "Klasse",
+  "kategorie.herkunft": "Herkunft",
+  "kategorie.talent": "Talent",
+  "filterchip.klasse": "Klassen",
+  "filterchip.herkunft": "Herkunft",
+  "filterchip.talent": "Talente"
 }

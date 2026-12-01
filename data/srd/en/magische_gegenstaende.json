@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "quelle": "srd-5.2.1",
   "sprache": "en",
   "eintraege": [
@@ -481,10 +481,10 @@
       "kategorie": "magisch",
       "unterkategorie": "Wondrous Item, Rare",
       "kurzfassung": [
-        "While wearing this belt, you gain the following benefits:",
         "Dwarvish: You know Dwarvish.",
         "Friend of Dwarvenkind: You have Advantage on Charisma (Persuasion) checks made to interact with dwarves and duergar.",
         "Toughness: Your Constitution increases by 2, to a maximum of 20.",
+        "Darkvision: You have Darkvision with a range of 60 feet.",
         "Requires Attunement"
       ],
       "details": "While wearing this belt, you gain the following benefits:\n\n**Dwarvish.** You know Dwarvish.\n\n**Friend of Dwarvenkind.** You have Advantage on Charisma (Persuasion) checks made to interact with dwarves and duergar.\n\n**Toughness.** Your Constitution increases by 2, to a maximum of 20.\n\nIn addition, while attuned to the belt, you have a 50 percent chance each day at dawn of growing a full beard if you can grow one, or a thicker beard if you already have one.\n\nIf you aren't a dwarf or duergar, you gain the following additional benefits while wearing the belt:\n\n**Darkvision.** You have Darkvision with a range of 60 feet.\n\n**Resilience.** You have Resistance to Poison damage. You also have Advantage on saving throws you make to avoid or end the Poisoned condition.",
@@ -3426,7 +3426,6 @@
       "kategorie": "magisch",
       "unterkategorie": "Wondrous Item, Uncommon",
       "kurzfassung": [
-        "While wearing this pendant, you gain the following benefits.",
         "Life Preservation: Whenever you make a Death Saving Throw, you can change a roll of 9 or lower to a 10, turning a failed save into a successful one.",
         "Natural Healing Boost: Whenever you roll a Hit Point Die to regain Hit Points, double the number of Hit Points it restores.",
         "Requires Attunement"

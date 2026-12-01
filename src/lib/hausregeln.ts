@@ -9,6 +9,9 @@ export const KATEGORIEN: Kategorie[] = [
   "magisch",
   "waffenmeisterschaft",
   "kreatur",
+  "klasse",
+  "herkunft",
+  "talent",
   "sonstiges",
 ];
 
@@ -22,6 +25,9 @@ const ID_TYP: Record<Kategorie, string> = {
   magisch: "magic",
   waffenmeisterschaft: "mastery",
   kreatur: "creature",
+  klasse: "class",
+  herkunft: "origin",
+  talent: "feat",
   sonstiges: "rule",
 };
 
@@ -30,7 +36,7 @@ export const MAX_KURZFASSUNG = 8;
 export const MAX_PUNKT_LAENGE = 160;
 
 export function leereDatei(sprache: Sprache): RegelDatei {
-  return { schemaVersion: "1.1.0", quelle: "custom", sprache, eintraege: [] };
+  return { schemaVersion: "1.2.0", quelle: "custom", sprache, eintraege: [] };
 }
 
 export function slug(text: string): string {

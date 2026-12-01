@@ -129,7 +129,7 @@ data/
 Hülle jeder Datei:
 
 ```json
-{ "schemaVersion": "1.1.0", "quelle": "srd-5.2.1", "sprache": "de", "eintraege": [ ... ] }
+{ "schemaVersion": "1.2.0", "quelle": "srd-5.2.1", "sprache": "de", "eintraege": [ ... ] }
 ```
 
 ### Ein Eintrag (gekürzt, deutsche Fassung)

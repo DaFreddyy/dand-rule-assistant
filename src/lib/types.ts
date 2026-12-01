@@ -9,6 +9,9 @@ export type Kategorie =
   | "magisch"
   | "waffenmeisterschaft"
   | "kreatur"
+  | "klasse"
+  | "herkunft"
+  | "talent"
   | "sonstiges";
 
 export interface MechanikZeile {

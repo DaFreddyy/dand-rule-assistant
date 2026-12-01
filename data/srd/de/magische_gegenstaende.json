@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "quelle": "srd-5.2.1",
   "sprache": "de",
   "eintraege": [
@@ -480,10 +480,10 @@
       "kategorie": "magisch",
       "unterkategorie": "Wundersamer Gegenstand, selten",
       "kurzfassung": [
-        "Wenn du diesen Gürtel trägst, erhältst du die folgenden Vorzüge:",
         "Zähigkeit: Dein Konstitutionswert wird um 2 erhöht (auf höchstens 20).",
         "Zwergenfreund: Du bist bei Charismawürfen (Überzeugen) im Vorteil, die erfolgen, um mit Zwergen und Duergar zu interagieren.",
         "Zwergisch: Du sprichst Zwergisch.",
+        "Dunkelsicht: Du hast Dunkelsicht mit einer Reichweite von 18 Metern.",
         "erfordert Einstimmung"
       ],
       "details": "Wenn du diesen Gürtel trägst, erhältst du die folgenden Vorzüge:\n\n**Zähigkeit.** Dein Konstitutionswert wird um 2 erhöht (auf höchstens 20).\n\n**Zwergenfreund.** Du bist bei Charismawürfen (Überzeugen) im Vorteil, die erfolgen, um mit Zwergen und Duergar zu interagieren.\n\n**Zwergisch.** Du sprichst Zwergisch.\n\nWenn du auf den Gürtel eingestimmt bist, besteht außerdem täglich im Morgengrauen eine Chance von 50 Prozent, dass dir ein Vollbart wächst (sofern dies möglich ist) oder dass dein Bart dichter wird, falls du schon einen hast.\n\nFalls du kein Zwerg oder Duergar bist, erhältst du folgende zusätzliche Vorzüge, wenn du den Gürtel trägst:\n\n**Dunkelsicht.** Du hast Dunkelsicht mit einer Reichweite von 18 Metern.\n\n**Unempfindlichkeit.** Du bist gegen Giftschaden resistent. Außerdem bist du bei Rettungswürfen zum Vermeiden oder Beenden des Zustands Vergiftet im Vorteil.",
@@ -3424,7 +3424,6 @@
       "kategorie": "magisch",
       "unterkategorie": "Wundersamer Gegenstand, ungewöhnlich",
       "kurzfassung": [
-        "Wenn du diesen Anhänger trägst, erhältst du die folgenden Vorzüge:",
         "Lebenserhaltung: Wann immer du einen Todesrettungswurf ausführst, kannst du ein Ergebnis von höchstens 9 in eine 10 verwandeln und einen misslungenen Wurf zu…",
         "Natürlicher Heilungsschub: Wann immer du mit einem Trefferpunktewürfel würfelst, um Trefferpunkte zurückzuerhalten, verdoppelst du die Anzahl von…",
         "erfordert Einstimmung"

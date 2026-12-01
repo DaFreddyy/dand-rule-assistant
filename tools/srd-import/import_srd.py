@@ -2,7 +2,8 @@
 """Importiert das SRD 5.2.1 (DE + EN) in das Datenmodell der App.
 
 Inhalte: Regelglossar, Zauber, Waffen (+ Eigenschaften, Meisterschaften), Rüstungen,
-Abenteurerausrüstung, Werkzeug, magische Gegenstände, Monster und Tiere.
+Abenteurerausrüstung, Werkzeug, magische Gegenstände, Monster und Tiere, Klassen (Merkmale,
+Unterklassen, Zauberlisten, Optionen), Spezies, Hintergründe und Talente.
 
 Quellen (Markdown-Fassungen der offiziellen PDFs, siehe data/srd/QUELLEN.md):
   EN: https://github.com/oldmanumby/dnd.srd.5.2.1
@@ -12,7 +13,7 @@ Aufruf:
   python3 tools/srd-import/import_srd.py --en <pfad-en-repo> --de <pfad-de-repo>
 
 Erzeugt data/srd/{de,en}/{regelglossar,zauber,ausruestung,waffenmeisterschaften,
-magische_gegenstaende,kreaturen}.json. Kuratierte Felder (Kurzfassung, Mechanik,
+magische_gegenstaende,kreaturen,klassen,herkunft,talente}.json. Kuratierte Felder (Kurzfassung, Mechanik,
 Beispiele, Aliase, Tags) aus tools/srd-import/kuratiert/{de,en}.json überschreiben die
 automatisch erzeugten Werte, damit ein erneuter Import keine Handarbeit verliert.
 """
@@ -21,6 +22,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import re
 import subprocess
 import sys
@@ -30,7 +32,7 @@ import yaml
 
 WURZEL = Path(__file__).resolve().parents[2]
 KURATIERT = Path(__file__).resolve().parent / "kuratiert"
-SCHEMA_VERSION = "1.1.0"
+SCHEMA_VERSION = "1.2.0"
 
 # EN-Tag im Dateinamen → (ID-Typ, Kategorie)
 TAGS = {
@@ -152,7 +154,9 @@ def kurzfassung(body: str) -> list[str]:
     # Einleitung voranstellen, wenn sie eine echte Regel enthält (nicht nur „…folgende Effekte:“)
     if einleitung:
         satz = erster_satz(einleitung[0])
-        if not re.search(r"(folgende[rns]?|following)\s+(\w+\s+)?(Effekte?|effects?)", satz, re.I):
+        if not re.search(r"(folgende[rns]?|following)\s+(\w+\s+)?(Effekte?|effects?)", satz, re.I) and not (
+            len(satz) < 90 and re.search(r"(folgende[rns]?|following)\s+(Vorzüge|benefits)", satz, re.I)
+        ):
             punkte.insert(0, kuerzen(satz))
     return punkte[:MAX_PUNKTE]
 
@@ -896,6 +900,369 @@ def importiere_kreaturen(en: Path, de: Path, karte: dict) -> tuple[list[Paar], l
     return erg, fehlend
 
 
+# ---------------------------------------------------------------- Charakteroptionen
+# Klassen (inkl. Merkmale, Unterklasse, Zauberliste, Optionen), Spezies, Hintergründe, Talente
+
+
+TEXTE_CHAR = {
+    "de": {
+        "klasse": "Klasse", "unterklasse": "Unterklasse", "zauberliste": "Zauberliste",
+        "stufe": "{n}. Stufe", "spezies": "Spezies", "hintergrund": "Hintergrund", "talent": "Talent",
+        "zaubertricks": "Zaubertricks", "grad": "Grad {n}", "merkmale": "Merkmale",
+        "abschnitt_klasse": "Klassen", "abschnitt_herkunft": "Charakterherkunft", "abschnitt_talent": "Talente",
+    },
+    "en": {
+        "klasse": "Class", "unterklasse": "Subclass", "zauberliste": "Spell List",
+        "stufe": "Level {n}", "spezies": "Species", "hintergrund": "Background", "talent": "Feat",
+        "zaubertricks": "Cantrips", "grad": "Level {n}", "merkmale": "Traits",
+        "abschnitt_klasse": "Character Classes", "abschnitt_herkunft": "Character Origins", "abschnitt_talent": "Feats",
+    },
+}
+OPTIONEN = {"metamagic": "metamagic", "eldritch invocation": "invocation"}
+
+
+def ueberschriften(body: str) -> tuple[str, list[tuple[int, str, str]]]:
+    """Text vor der ersten ##/###-Überschrift und Liste (Ebene, Titel, Inhalt)."""
+    teile = re.split(r"^(#{2,3}) (.+?)\s*$", body, flags=re.M)
+    vorne = teile[0].strip()
+    return vorne, [(len(teile[i]), teile[i + 1].strip(), teile[i + 2].strip()) for i in range(1, len(teile), 3)]
+
+
+def kern_tabelle(text: str) -> list[tuple[str, str]]:
+    """Zeilen einer zweispaltigen Tabelle „| **Label** | Wert |“."""
+    zeilen = []
+    for z in text.splitlines():
+        zellen = [c.strip() for c in z.strip().strip("|").split("|")]
+        if len(zellen) == 2 and not set(zellen[0]) <= set(":- ") and zellen[0]:
+            zeilen.append((ohne_markdown(zellen[0]), ohne_markdown(zellen[1])))
+    return zeilen
+
+
+def merkmal_titel(titel: str) -> tuple[int | None, str]:
+    """„Level 3: Frenzy“ / „3. Stufe: Raserei“ → (3, Name)"""
+    m = re.match(r"^(?:Level (\d+)|(\d+)\. Stufe): (.+)$", titel)
+    if m:
+        return int(m.group(1) or m.group(2)), m.group(3).strip()
+    return None, titel
+
+
+class TitelLinks:
+    """Wikilinks im deutschen Text → Anzeigetext + Verweise (über Dateistämme bzw. Titel)."""
+
+    def __init__(self, paare: list[Paar]):
+        self.karte: dict[str, str] = {}
+        for paar in paare:
+            for sprache in ("de", "en"):
+                self.karte[self.norm(paar[sprache]["titel"])] = paar[sprache]["id"]
+
+    @staticmethod
+    def norm(text: str) -> str:
+        return re.sub(r"[\s_]+", " ", text).strip().lower()
+
+    def __call__(self, text: str) -> tuple[str, list[str]]:
+        verweise: list[str] = []
+
+        def ersetze(m: re.Match[str]) -> str:
+            ziel, label = m.group(1), m.group(2)
+            datei = ziel.split("#")[0].split("/")[-1]
+            stamm, _ = stamm_und_tag(datei + ".md")
+            rid = self.karte.get(self.norm(stamm))
+            if rid and rid not in verweise:
+                verweise.append(rid)
+            return label or stamm.replace("_", " ")
+
+        return WIKILINK.sub(ersetze, text), verweise
+
+
+def char_eintrag(eid: str, titel: str, kategorie: str, unterkategorie: str, body: str, sprache: str,
+                 abschnitt: str, links: TitelLinks, verweise: list[str] | None = None,
+                 kurz: list[str] | None = None, mechanik: list[dict] | None = None, daten: dict | None = None) -> dict:
+    text, gefunden = links(body)
+    e = {
+        "id": eid, "titel": ohne_markdown(titel), "kategorie": kategorie, "unterkategorie": unterkategorie,
+        "kurzfassung": kurz or kurzfassung(text), "details": text,
+        "quelle": quelle(sprache, {"de": TEXTE_CHAR["de"][abschnitt], "en": TEXTE_CHAR["en"][abschnitt]}),
+    }
+    if mechanik:
+        e["mechanik"] = mechanik
+    alle = [v for v in (verweise or []) + gefunden if v != eid]
+    if alle:
+        e["verweise"] = list(dict.fromkeys(alle))
+    if daten:
+        e["daten"] = daten
+    return e
+
+
+def zauberliste(inhalt: str, sprache: str, zauber_ids: dict[str, str]) -> tuple[list[dict], list[str]]:
+    """Zaubernamen aus den Tabellen, gruppiert nach Grad → Mechanik-Zeilen + Verweise."""
+    gruppen: dict[str, list[str]] = {}
+    verweise: list[str] = []
+    label = ""
+    for zeile in inhalt.splitlines():
+        z = zeile.strip()
+        kopf = re.match(r"^(?:#{2,4}\s*|\*\*)(.+?)(?:\*\*)?$", z)
+        if kopf and not z.startswith("|"):
+            t = kopf.group(1)
+            m = re.search(r"(?:Level|Grad|Stufe)\s*(\d)|(\d)\.\s*(?:Grad|Stufe)", t)
+            if re.search(r"Cantrip|Zaubertrick", t, re.I):
+                label = TEXTE_CHAR[sprache]["zaubertricks"]
+            elif m:
+                label = TEXTE_CHAR[sprache]["grad"].format(n=m.group(1) or m.group(2))
+            continue
+        if not z.startswith("|") or not label:
+            continue
+        name = ohne_markdown(z.strip("|").split("|")[0]).strip()
+        if not name or set(name) <= set(":- ") or name.lower() in ("spell", "zauber"):
+            continue
+        name = WIKILINK.sub(lambda m: m.group(2) or m.group(1).split("/")[-1].replace("_", " "), name)
+        gruppen.setdefault(label, []).append(name)
+        rid = zauber_ids.get(TitelLinks.norm(name))
+        if rid and rid not in verweise:
+            verweise.append(rid)
+    return [{"betrifft": k, "effekt": ", ".join(v)} for k, v in gruppen.items()], verweise
+
+
+class Abgleich:
+    """Ordnet EN- und DE-Abschnitte einander zu, wenn die Reihenfolge abweicht
+    (Optionen sind je Sprache alphabetisch sortiert, Merkmale derselben Stufe ebenso).
+    Merkmale: erkannte Begriffe (Zauber, Glossar …) beider Sprachen, Zahlen, Textlänge."""
+
+    def __init__(self, paare: list[Paar]):
+        self.begriffe: dict[str, list[tuple[re.Pattern[str], str]]] = {"de": [], "en": []}
+        for paar in paare:
+            for sprache in ("de", "en"):
+                t = paar[sprache]["titel"]
+                if len(t) >= 4:
+                    self.begriffe[sprache].append((re.compile(rf"\b{re.escape(t)}\b", re.I), paar[sprache]["id"]))
+
+    def merkmale(self, sprache: str, titel: str, text: str) -> tuple[set[str], set[str], int]:
+        voll = f"{titel}\n{text}"
+        ids = {rid for muster, rid in self.begriffe[sprache] if muster.search(voll)}
+        zahlen = set(re.findall(r"\d+", re.sub(r"\d+\s*(?:feet|foot|ft\.|Meter|Metern|m\b)", "", voll)))
+        return ids, zahlen, max(len(text), 1)
+
+    def zuordnen(self, en: list[tuple[str, str]], de: list[tuple[str, str]]) -> list[tuple[int, int]]:
+        if len(en) != len(de):
+            raise SystemExit(f"Abschnittsanzahl EN/DE weicht ab: {[t for t, _ in en]}")
+        if len(en) <= 1:
+            return [(0, 0)] if en else []
+        m_en = [self.merkmale("en", t, x) for t, x in en]
+        m_de = [self.merkmale("de", t, x) for t, x in de]
+
+        def jac(a: set, b: set) -> float:
+            return len(a & b) / len(a | b) if a | b else 0.0
+
+        punkte = []
+        for i, (ie, ze, le) in enumerate(m_en):
+            for j, (id_, zd, ld) in enumerate(m_de):
+                laenge = abs(math.log(ld / le))
+                punkte.append((3 * jac(ie, id_) + jac(ze, zd) - laenge, i, j))
+        frei_en, frei_de, paare = set(range(len(en))), set(range(len(de))), []
+        for i, (t_en, _) in enumerate(en):
+            j = next((j for j, (t_de, _) in enumerate(de) if t_de == FESTE_PAARE.get(t_en)), None)
+            if j is not None:
+                paare.append((i, j))
+                frei_en.discard(i)
+                frei_de.discard(j)
+        for _, i, j in sorted(punkte, reverse=True):
+            if i in frei_en and j in frei_de:
+                paare.append((i, j))
+                frei_en.discard(i)
+                frei_de.discard(j)
+        return sorted(paare)
+
+
+# Zuordnungen, die der Abgleich nicht sicher erkennt (Texte fast gleich lang, keine Fachbegriffe)
+FESTE_PAARE = {"Distant Spell": "Weitreichender Zauber", "Subtle Spell": "Subtiler Zauber"}
+
+VORAUSSETZUNG = re.compile(r"\s*\(?\s*(?:Prerequisite|Voraussetzung)s?:.*$", re.I)
+
+
+def importiere_klassen(en: Path, de: Path, karte: dict, links: TitelLinks, zauber_ids: dict,
+                       abgleich: Abgleich) -> list[Paar]:
+    erg: list[Paar] = []
+    ids: set[str] = set()
+
+    def neue_id(basis: str, stufe: int | None) -> str:
+        eid = basis if basis not in ids else f"{basis}-{stufe}"
+        ids.add(eid)
+        return eid
+
+    for en_rel, de_rel in paare_aus_karte(karte, "/Character_Classes_Each/"):
+        t_en, b_en = lies_eintrag(en / en_rel)
+        t_de, b_de = lies_eintrag(de / de_rel)
+        vorne_en, abs_en = ueberschriften(b_en)
+        vorne_de, abs_de = ueberschriften(b_de)
+        if [a[0] for a in abs_en] != [a[0] for a in abs_de]:
+            raise SystemExit(f"Gliederung EN/DE weicht ab: {en_rel}")
+        klasse = slug(t_en)
+        kid = neue_id(f"srd521:class/{klasse}", None)
+        titel = {"en": t_en, "de": t_de}
+        details = {"en": [vorne_en], "de": [vorne_de]}
+        kinder: list[str] = []
+        liste = {"en": "", "de": ""}
+
+        # 1. In ##-Blöcke gliedern: (Art, Überschriften, Inhalte, Unterabschnitte)
+        bloecke: list[dict] = []
+        for (eb, h_en, i_en), (_, h_de, i_de) in zip(abs_en, abs_de):
+            if eb == 2:
+                if "Subclass:" in h_en:
+                    art = "unterklasse"
+                elif "Spell List" in h_en or (bloecke and bloecke[-1]["art"] == "zauber" and re.search(r"Spells|Cantrips", h_en)):
+                    art = "zauber"
+                elif "Options" in h_en:
+                    art = "option"
+                elif "Class Features" in h_en:
+                    art = "merkmale"
+                else:
+                    art = "text"
+                bloecke.append({"art": art, "h": {"en": h_en, "de": h_de}, "i": {"en": i_en, "de": i_de}, "sub": []})
+            else:
+                bloecke[-1]["sub"].append({"en": (h_en, i_en), "de": (h_de, i_de)})
+
+        unterklasse: dict | None = None
+        for b in bloecke:
+            h, art = b["h"], b["art"]
+            if art in ("text", "zauber") or not b["sub"] and art != "unterklasse":
+                for s in ("en", "de"):
+                    teil = f"## {h[s]}\n\n{b['i'][s]}" + "".join(f"\n\n### {x[s][0]}\n\n{x[s][1]}" for x in b["sub"])
+                    if art == "zauber":
+                        liste[s] += "\n\n" + teil
+                    else:
+                        details[s].append(teil)
+                continue
+            if art == "unterklasse":
+                name = {s: h[s].split(":", 1)[1].strip() for s in ("en", "de")}
+                uid = neue_id(f"srd521:subclass/{slug(name['en'])}", None)
+                unterklasse = {"id": uid, "name": name}
+                kinder.append(uid)
+                paar = {}
+                for s in ("en", "de"):
+                    # kursive Leitzeile („*Kanalisiere Kampfrausch in brachiale Wut*“) als eigener erster Punkt
+                    m = re.match(r"^\*([^*].*?)\*\s*\n", b["i"][s])
+                    rest = b["i"][s][m.end():] if m else b["i"][s]
+                    kurz = ([ohne_markdown(m.group(1))] if m else []) + kurzfassung(links(rest)[0])
+                    paar[s] = char_eintrag(uid, name[s], "klasse", f"{TEXTE_CHAR[s]['unterklasse']} · {titel[s]}",
+                                           b["i"][s], s, "abschnitt_klasse", links, [kid], kurz=kurz[:MAX_PUNKTE])
+                erg.append(paar)
+            else:
+                for s in ("en", "de"):
+                    details[s].append(f"## {h[s]}\n\n{b['i'][s]}")
+            option_name = {s: re.sub(r"[- ]?Option(en|s)$", "", h[s]).replace("-", " ").strip() for s in ("en", "de")}
+            option_typ = next((v for k, v in OPTIONEN.items() if k in h["en"].lower()), slug(option_name["en"]))
+
+            # 2. Unterabschnitte paarweise zuordnen – je Stufe bzw. innerhalb der Optionen
+            gruppen: dict[object, dict[str, list]] = {}
+            for x in b["sub"]:
+                for s in ("en", "de"):
+                    stufe, _ = merkmal_titel(x[s][0])
+                    gruppen.setdefault(stufe if art != "option" else "option", {"en": [], "de": []})[s].append(x[s])
+            for gruppe in gruppen.values():
+                for i, j in abgleich.zuordnen(gruppe["en"], gruppe["de"]):
+                    (h_en, i_en), (h_de, i_de) = gruppe["en"][i], gruppe["de"][j]
+                    stufe, name_en = merkmal_titel(h_en)
+                    _, name_de = merkmal_titel(h_de)
+                    voraus = {"en": VORAUSSETZUNG.search(name_en), "de": VORAUSSETZUNG.search(name_de)}
+                    name = {"en": VORAUSSETZUNG.sub("", name_en).strip(), "de": VORAUSSETZUNG.sub("", name_de).strip()}
+                    inhalt = {"en": i_en, "de": i_de}
+                    for s in ("en", "de"):
+                        if voraus[s]:
+                            inhalt[s] = f"*{voraus[s].group(0).strip(' ()')}*\n\n{inhalt[s]}"
+                    if art == "option":
+                        eid = neue_id(f"srd521:{option_typ}/{slug(name['en'])}", None)
+                        unter = {s: f"{option_name[s]} · {titel[s]}" for s in ("en", "de")}
+                        bezug = [kid]
+                    elif art == "unterklasse" and unterklasse:
+                        eid = neue_id(f"srd521:subclass-feature/{slug(unterklasse['name']['en'])}-{slug(name['en'])}", stufe)
+                        unter = {s: f"{unterklasse['name'][s]} · {TEXTE_CHAR[s]['stufe'].format(n=stufe)}" for s in ("en", "de")}
+                        bezug = [unterklasse["id"], kid]
+                    else:
+                        eid = neue_id(f"srd521:class-feature/{klasse}-{slug(name['en'])}", stufe)
+                        unter = {s: f"{titel[s]} · {TEXTE_CHAR[s]['stufe'].format(n=stufe)}" if stufe else titel[s]
+                                 for s in ("en", "de")}
+                        bezug = [kid]
+                        kinder.append(eid)
+                    daten = {"klasse": klasse, **({"stufe": stufe} if stufe else {})}
+                    erg.append({s: char_eintrag(eid, name[s], "klasse", unter[s], inhalt[s], s, "abschnitt_klasse",
+                                                links, bezug, daten=daten) for s in ("en", "de")})
+
+        if liste["en"]:
+            lid = neue_id(f"srd521:spell-list/{klasse}", None)
+            paar = {}
+            for s in ("en", "de"):
+                mech, verw = zauberliste(liste[s], s, zauber_ids)
+                kurz = [kuerzen(f"{m['betrifft']}: {m['effekt']}") for m in mech][:MAX_PUNKTE]
+                paar[s] = char_eintrag(lid, f"{TEXTE_CHAR[s]['zauberliste']}: {titel[s]}", "klasse",
+                                       TEXTE_CHAR[s]["zauberliste"], liste[s].strip(), s, "abschnitt_klasse",
+                                       links, [kid, *verw], kurz=kurz or None, mechanik=mech)
+            erg.append(paar)
+            kinder.append(lid)
+
+        paar = {}
+        for s in ("en", "de"):
+            zeilen = kern_tabelle(details[s][0])
+            kurz = [kuerzen(f"{a}: {b}") for a, b in zeilen[:4]]
+            paar[s] = char_eintrag(kid, titel[s], "klasse", TEXTE_CHAR[s]["klasse"], "\n\n".join(details[s]), s,
+                                   "abschnitt_klasse", links, kinder,
+                                   kurz=kurz or None, mechanik=[{"betrifft": a, "effekt": b} for a, b in zeilen],
+                                   daten={"klasse": klasse})
+        erg.append(paar)
+    return erg
+
+
+def importiere_herkunft(en: Path, de: Path, karte: dict, links: TitelLinks) -> list[Paar]:
+    erg: list[Paar] = []
+    for teil, typ, art in (("/Species_Each/", "species", "spezies"), ("/Backgrounds_Each/", "background", "hintergrund")):
+        for en_rel, de_rel in paare_aus_karte(karte, teil):
+            t_en, b_en = lies_eintrag(en / en_rel)
+            t_de, b_de = lies_eintrag(de / de_rel)
+            eid = f"srd521:{typ}/{slug(t_en)}"
+            paar = {}
+            for s, t, b in (("en", t_en, b_en), ("de", t_de, b_de)):
+                text, _ = links(b)
+                kopf = kern_tabelle_fett(text)
+                # Merkmale („***Trance.*** …“) je als eigener Stichpunkt, die Kopfwerte stehen in der Mechanik
+                rumpf = "\n\n".join(a for a in absaetze(text) if not re.match(r"^\*\*[^*]", a))
+                merkmale = [k for k in kurzfassung(rumpf) if re.match(r"^[^:]{2,60}: ", k)]
+                kurz = [kuerzen(f"{a}: {w}") for a, w in kopf] + merkmale
+                paar[s] = char_eintrag(eid, t, "herkunft", TEXTE_CHAR[s][art], b, s, "abschnitt_herkunft", links,
+                                       kurz=kurz[:8] or None,
+                                       mechanik=[{"betrifft": a, "effekt": w} for a, w in kopf] or None)
+            erg.append(paar)
+    return erg
+
+
+def kern_tabelle_fett(text: str) -> list[tuple[str, str]]:
+    """Zeilen „**Label:** Wert“ (Spezies, Hintergründe)."""
+    zeilen = []
+    for m in re.finditer(r"^\*\*(.+?):?\*\*:?\s*(.+)$", text, re.M):
+        if m.group(1).startswith("*"):  # ***Merkmal.*** – stehen gesammelt unter „Merkmale“
+            continue
+        label = ohne_markdown(m.group(1)).rstrip(":")
+        zeilen.append((label, ohne_markdown(m.group(2)).strip()))
+    return zeilen
+
+
+def importiere_talente(en: Path, de: Path, karte: dict, links: TitelLinks) -> list[Paar]:
+    erg: list[Paar] = []
+    for en_rel, de_rel in paare_aus_karte(karte, "/Feats_Each/"):
+        t_en, b_en = lies_eintrag(en / en_rel)
+        t_de, b_de = lies_eintrag(de / de_rel)
+        eid = f"srd521:feat/{slug(t_en)}"
+        paar = {}
+        for s, t, b in (("en", t_en, b_en), ("de", t_de, b_de)):
+            m = re.match(r"^\*([^*].*?)\*\s*\n", b)
+            art = ohne_markdown(m.group(1)) if m else TEXTE_CHAR[s]["talent"]
+            rumpf = b[m.end():].strip() if m else b
+            voraus = re.search(r"\((.+)\)\s*$", art)  # „Allgemeines Talent (Voraussetzung: min. 4. Stufe)“
+            kurz = ([voraus.group(1)] if voraus else []) + kurzfassung(links(rumpf)[0])
+            art = art[: voraus.start()].strip() if voraus else art
+            paar[s] = char_eintrag(eid, t, "talent", art, rumpf, s, "abschnitt_talent", links,
+                                   kurz=kurz[:MAX_PUNKTE], daten={"art": art})
+        erg.append(paar)
+    return erg
+
+
 # ---------------------------------------------------------------- Ausgabe
 
 
@@ -960,8 +1327,18 @@ def main() -> int:
     gegenstaende = importiere_gegenstaende(args.en, args.de, karte)
     magische = importiere_magische(args.en, args.de, karte)
     kreaturen, fehlende_kreaturen = importiere_kreaturen(args.en, args.de, karte)
+    links = TitelLinks(glossar + zauber + waffen + eigenschaften + meisterschaften + ruestungen + gegenstaende)
+    # Titel und Aliase nach Kuratierung (Zauberlisten nennen teils andere Namen als die Zauberkarten)
+    zauber_ids = {TitelLinks.norm(name): e["id"] for liste in kuratiere(zauber, kuratiert).values() for e in liste
+                  for name in [e["titel"], *e.get("aliase", [])]}
+    talente = importiere_talente(args.en, args.de, karte, links)
+    herkunft = importiere_herkunft(args.en, args.de, karte, TitelLinks(glossar + zauber + talente))
+    abgleich = Abgleich(glossar + zauber + talente + waffen + meisterschaften + gegenstaende)
+    klassen = importiere_klassen(args.en, args.de, karte,
+                                 TitelLinks(glossar + zauber + talente + waffen + meisterschaften), zauber_ids, abgleich)
 
-    alle = glossar + zauber + waffen + eigenschaften + meisterschaften + ruestungen + gegenstaende + magische + kreaturen
+    alle = (glossar + zauber + waffen + eigenschaften + meisterschaften + ruestungen + gegenstaende + magische
+            + kreaturen + klassen + herkunft + talente)
     for hinweis in markiere_unvollstaendige(alle):
         print(f"Unvollständig markiert: {hinweis}", file=sys.stderr)
     ids = [p["de"]["id"] for p in alle]
@@ -978,6 +1355,9 @@ def main() -> int:
     schreibe("waffenmeisterschaften", kuratiere(meisterschaften, kuratiert))
     schreibe("magische_gegenstaende", kuratiere(magische, kuratiert))
     schreibe("kreaturen", kuratiere(kreaturen, kuratiert))
+    schreibe("klassen", kuratiere(klassen, kuratiert))
+    schreibe("herkunft", kuratiere(herkunft, kuratiert))
+    schreibe("talente", kuratiere(talente, kuratiert))
     for f in fehlende_zauber + fehlende_kreaturen:
         print(f"Übersprungen (Datei fehlt in einer Sprache): {f}", file=sys.stderr)
     print(f"Quellen: EN {git_stand(args.en)[:12]} · DE {git_stand(args.de)[:12]}")

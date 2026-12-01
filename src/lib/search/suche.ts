@@ -13,6 +13,9 @@ const PRAEFIXE: Record<Sprache, Record<string, Kategorie | "haus">> = {
     mg: "magisch",
     w: "waffenmeisterschaft",
     k: "kreatur",
+    kl: "klasse",
+    he: "herkunft",
+    t: "talent",
     h: "haus",
   },
   en: {
@@ -24,6 +27,9 @@ const PRAEFIXE: Record<Sprache, Record<string, Kategorie | "haus">> = {
     mi: "magisch",
     w: "waffenmeisterschaft",
     cr: "kreatur",
+    cl: "klasse",
+    o: "herkunft",
+    f: "talent",
     h: "haus",
   },
 };
@@ -38,6 +44,14 @@ const VOLLTEXT_KATEGORIEN = new Set<string>([
   "waffenmeisterschaft",
   "sonstiges",
 ]);
+/** Charakteroptionen werden am Tisch seltener gesucht als Regeln und Gegenstände – leicht zurückstufen. */
+const KATEGORIE_GEWICHT: Record<string, number> = {
+  klasse: 0.5,
+  herkunft: 0.8,
+  talent: 0.8,
+};
+/** Zauberlisten und Klassen-Übersichten wiederholen nur Namen anderer Karten – Werte nicht indizieren. */
+const SAMMELKARTE = /^srd521:(class|spell-list)\//;
 const KOPF_FELDER = ["titel", "aliase", "fremdtitel", "tags", "titelTeile"];
 const TEXT_FELDER = ["kurzfassung", "details"];
 
@@ -81,6 +95,7 @@ export interface SuchOptionen {
 export class RegelSuche {
   private _index: MiniSearch<Dokument> | null = null;
   private titelNorm = new Map<string, string>();
+  private gewicht = new Map<string, number>();
 
   constructor(
     readonly sprache: Sprache,
@@ -119,6 +134,8 @@ export class RegelSuche {
     index.addAll(
       this.regeln.map((r) => {
         this.titelNorm.set(r.id, this.normText(r.titel));
+        if (KATEGORIE_GEWICHT[r.kategorie])
+          this.gewicht.set(r.id, KATEGORIE_GEWICHT[r.kategorie]);
         return {
           id: r.id,
           titel: r.titel,
@@ -129,7 +146,9 @@ export class RegelSuche {
           // Werteblöcke von Kreaturen (Zahlenkolonnen) würden jede Suche verwässern
           details: VOLLTEXT_KATEGORIEN.has(r.kategorie)
             ? (r.details ?? "")
-            : (r.mechanik ?? []).map((m) => m.effekt).join(" "),
+            : SAMMELKARTE.test(r.id)
+              ? ""
+              : (r.mechanik ?? []).map((m) => m.effekt).join(" "),
           titelTeile: titelSuffixe(r.titel).join(" "),
           kategorie: r.kategorie,
           unterkategorie: r.unterkategorie,
@@ -230,8 +249,11 @@ export class RegelSuche {
           boostDocument: (id) => {
             let faktor = 1;
             const titel = this.titelNorm.get(id as string) ?? "";
+            // exakter Titel zählt voll, sonst Charakteroptionen leicht zurückstufen
             if (titel === anfrageNorm) faktor *= 3;
-            else if (titel.startsWith(anfrageNorm)) faktor *= 1.5;
+            else if (titel.startsWith(anfrageNorm))
+              faktor *= 1.5 * (this.gewicht.get(id as string) ?? 1);
+            else faktor *= this.gewicht.get(id as string) ?? 1;
             if (bevorzugt?.has(id as string)) faktor *= 1.3;
             return faktor;
           },

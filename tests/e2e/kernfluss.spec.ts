@@ -7,6 +7,10 @@ test.beforeEach(async ({ page }) => {
 });
 
 test("tippen → Karte erscheint in unter 1 Sekunde", async ({ page }) => {
+  // gemessen ab „App ist da“: der Suchindex entsteht direkt nach dem Start im Leerlauf
+  await page.waitForFunction(
+    () => document.documentElement.dataset.suchindex === "bereit",
+  );
   const start = Date.now();
   await page.keyboard.type("konz");
   await expect(page.locator("#karte-titel")).toHaveText("Konzentration");
