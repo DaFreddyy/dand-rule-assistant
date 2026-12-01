@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.DS_Store
+# persönliche Daten
+data/custom_rules*.json
+!data/custom_rules.example.*.json
+data/szenen.json
+data/backup/
+data/.cache/

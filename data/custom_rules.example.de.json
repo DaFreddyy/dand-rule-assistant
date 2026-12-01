@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.1.0",
+  "quelle": "custom",
+  "sprache": "de",
+  "eintraege": [
+    {
+      "id": "custom:rule/potions-bonus-action",
+      "titel": "Heiltränke als Bonusaktion (Hausregel)",
+      "kategorie": "mechanik",
+      "aliase": [
+        "Trank trinken",
+        "Heiltrank"
+      ],
+      "tags": [
+        "hausregel",
+        "kampf",
+        "heilung"
+      ],
+      "kurzfassung": [
+        "Selbst trinken: Bonusaktion, Heilung ausgewürfelt",
+        "Als Aktion getrunken: maximale Heilung"
+      ],
+      "ueberschreibt": "srd521:item/potion-of-healing",
+      "ueberschreibModus": "ergaenzt",
+      "quelle": {
+        "typ": "custom",
+        "autor": "Fred"
+      },
+      "geaendert": "2026-12-01T14:00:00Z"
+    }
+  ]
+}

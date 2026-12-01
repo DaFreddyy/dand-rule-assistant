@@ -1,0 +1,179 @@
+{
+  "schemaVersion": "1.1.0",
+  "quelle": "srd-5.2.1",
+  "sprache": "de",
+  "eintraege": [
+    {
+      "id": "srd521:condition/poisoned",
+      "titel": "Vergiftet",
+      "kategorie": "zustand",
+      "aliase": [
+        "Gift",
+        "Vergiftung"
+      ],
+      "tags": [
+        "kampf",
+        "zustand",
+        "nachteil"
+      ],
+      "kurzfassung": [
+        "Nachteil auf Angriffswürfe",
+        "Nachteil auf Attributswürfe"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Angriffswürfe",
+          "effekt": "Nachteil"
+        },
+        {
+          "betrifft": "Attributswürfe",
+          "effekt": "Nachteil"
+        }
+      ],
+      "beispiele": [
+        "Nach einem Spinnenbiss greift die Kämpferin mit Nachteil an, bis der Zustand endet."
+      ],
+      "details": "_Platzhalter – wird beim SRD-Import befüllt._",
+      "verweise": [
+        "srd521:rule/advantage-disadvantage"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0",
+        "werk": "System Reference Document 5.2.1 (DE)",
+        "abschnitt": "Regelglossar"
+      }
+    },
+    {
+      "id": "srd521:rule/concentration",
+      "titel": "Konzentration",
+      "kategorie": "mechanik",
+      "aliase": [
+        "Konzentrationswurf"
+      ],
+      "tags": [
+        "zauber",
+        "rettungswurf",
+        "kampf"
+      ],
+      "kurzfassung": [
+        "Nur ein Konzentrationseffekt gleichzeitig",
+        "Bei Schaden: KON-Rettungswurf, SG 10 oder halber Schaden (höherer Wert, max. SG 30)",
+        "Endet bei Kampfunfähigkeit oder Tod"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Rettungswurf",
+          "effekt": "Konstitution",
+          "bedingung": "jedes Mal, wenn Schaden erlitten wird"
+        },
+        {
+          "betrifft": "SG",
+          "effekt": "10 oder ½ Schaden, max. 30"
+        }
+      ],
+      "beispiele": [
+        "Der Magier erleidet 26 Schaden: SG 13. Bei Misserfolg endet sein Zauber."
+      ],
+      "details": "_Platzhalter – SRD-Text folgt beim Import._",
+      "verweise": [
+        "srd521:condition/incapacitated"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0",
+        "werk": "System Reference Document 5.2.1 (DE)",
+        "abschnitt": "Regelglossar"
+      }
+    },
+    {
+      "id": "srd521:rule/cover",
+      "titel": "Deckung",
+      "kategorie": "mechanik",
+      "aliase": [
+        "Halbe Deckung",
+        "Dreivierteldeckung",
+        "Volle Deckung"
+      ],
+      "tags": [
+        "kampf",
+        "rk",
+        "fernkampf"
+      ],
+      "kurzfassung": [
+        "Halbe Deckung: +2 auf RK und GES-Rettungswürfe",
+        "Dreivierteldeckung: +5 auf RK und GES-Rettungswürfe",
+        "Volle Deckung: Ziel kann nicht direkt anvisiert werden"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "RK & GES-Rettungswürfe",
+          "effekt": "+2",
+          "bedingung": "halbe Deckung"
+        },
+        {
+          "betrifft": "RK & GES-Rettungswürfe",
+          "effekt": "+5",
+          "bedingung": "Dreivierteldeckung"
+        },
+        {
+          "betrifft": "Anvisieren",
+          "effekt": "unmöglich",
+          "bedingung": "volle Deckung"
+        }
+      ],
+      "beispiele": [
+        "Ein Goblin hinter einer niedrigen Mauer hat halbe Deckung: RK 15 wird zu 17."
+      ],
+      "quelle": {
+        "typ": "srd",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0",
+        "werk": "System Reference Document 5.2.1 (DE)",
+        "abschnitt": "Regelglossar"
+      }
+    },
+    {
+      "id": "srd521:action/opportunity-attack",
+      "titel": "Gelegenheitsangriff",
+      "kategorie": "aktion",
+      "unterkategorie": "Reaktion",
+      "aliase": [
+        "AoO"
+      ],
+      "tags": [
+        "kampf",
+        "reaktion",
+        "bewegung"
+      ],
+      "kurzfassung": [
+        "Reaktion, wenn eine sichtbare Kreatur deine Reichweite verlässt",
+        "Ein Nahkampfangriff (Waffe oder waffenloser Schlag)",
+        "Kein Auslöser bei Rückzug oder unfreiwilliger Bewegung"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Kosten",
+          "effekt": "Reaktion"
+        },
+        {
+          "betrifft": "Auslöser",
+          "effekt": "Ziel verlässt Reichweite",
+          "bedingung": "Ziel ist sichtbar"
+        }
+      ],
+      "verweise": [
+        "srd521:action/disengage"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0",
+        "werk": "System Reference Document 5.2.1 (DE)",
+        "abschnitt": "Regelglossar"
+      }
+    }
+  ]
+}

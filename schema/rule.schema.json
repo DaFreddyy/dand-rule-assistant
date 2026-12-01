@@ -1,0 +1,409 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/DaFreddyy/dand-rule-assistant/schema/rule.schema.json",
+  "title": "D&D Regel-Datei",
+  "description": "Hülle für eine Datei mit Regeleinträgen (SRD oder Hausregeln). Gemeinsames Format für Regel-Assistent und Kampagnen-Studio.",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "quelle",
+    "sprache",
+    "eintraege"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$",
+      "description": "SemVer des Schemas. Major-Sprung = inkompatibel."
+    },
+    "quelle": {
+      "type": "string",
+      "description": "Kennung der Datei-Herkunft, z. B. 'srd-5.2.1' oder 'custom'."
+    },
+    "sprache": {
+      "type": "string",
+      "enum": [
+        "de",
+        "en"
+      ],
+      "description": "Sprache aller Einträge dieser Datei. Gleiche IDs in verschiedenen Sprachdateien = Sprachfassungen derselben Regel."
+    },
+    "eintraege": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/eintrag"
+      }
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+:[a-z-]+/[a-z0-9-]+$",
+      "description": "Sprachneutral: <namespace>:<typ>/<englischer-slug>, z. B. 'srd521:condition/poisoned'. Stabil, ändert sich nie."
+    },
+    "kategorie": {
+      "type": "string",
+      "enum": [
+        "zustand",
+        "aktion",
+        "mechanik",
+        "zauber",
+        "ausruestung",
+        "waffenmeisterschaft",
+        "kreatur",
+        "sonstiges"
+      ]
+    },
+    "eintrag": {
+      "type": "object",
+      "required": [
+        "id",
+        "titel",
+        "kategorie",
+        "kurzfassung",
+        "quelle"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "titel": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "kategorie": {
+          "$ref": "#/$defs/kategorie"
+        },
+        "unterkategorie": {
+          "type": "string",
+          "description": "Optional, z. B. 'Bonusaktion', 'Reaktion', 'Rasten'."
+        },
+        "aliase": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true,
+          "description": "Synonyme, englische Begriffe, Abkürzungen. Hoch gewichtet in der Suche."
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9äöüß-]+$"
+          },
+          "uniqueItems": true
+        },
+        "kurzfassung": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 8,
+          "items": {
+            "type": "string",
+            "maxLength": 160
+          },
+          "description": "Scannbare Stichpunkte (eigene Formulierung)."
+        },
+        "mechanik": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "betrifft",
+              "effekt"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "betrifft": {
+                "type": "string",
+                "description": "z. B. 'Angriffswürfe', 'RK', 'Bewegung'"
+              },
+              "effekt": {
+                "type": "string",
+                "description": "z. B. 'Nachteil', '+2', 'halbiert'"
+              },
+              "bedingung": {
+                "type": "string",
+                "description": "optional, z. B. 'nur Nahkampf innerhalb 1,5 m'"
+              }
+            }
+          },
+          "description": "Tabellarische mechanische Auswirkungen."
+        },
+        "beispiele": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 300
+          }
+        },
+        "details": {
+          "type": "string",
+          "description": "Volltext in Markdown (bei SRD-Einträgen der SRD-Text)."
+        },
+        "verweise": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "uniqueItems": true
+        },
+        "ueberschreibt": {
+          "$ref": "#/$defs/id",
+          "description": "Nur Hausregeln: ID der SRD-Regel, die ergänzt/ersetzt wird."
+        },
+        "ueberschreibModus": {
+          "type": "string",
+          "enum": [
+            "ersetzt",
+            "ergaenzt"
+          ],
+          "default": "ergaenzt"
+        },
+        "daten": {
+          "type": "object",
+          "description": "Kategorie-spezifische strukturierte Felder (siehe zauberDaten, ausruestungDaten, waffenmeisterschaftDaten)."
+        },
+        "quelle": {
+          "$ref": "#/$defs/quelle"
+        },
+        "geaendert": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Letzte Änderung (vom Server gesetzt bei Hausregeln)."
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kategorie": {
+                "const": "zauber"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "daten": {
+                "$ref": "#/$defs/zauberDaten"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kategorie": {
+                "const": "ausruestung"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "daten": {
+                "$ref": "#/$defs/ausruestungDaten"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kategorie": {
+                "const": "waffenmeisterschaft"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "daten": {
+                "$ref": "#/$defs/waffenmeisterschaftDaten"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "quelle": {
+                "properties": {
+                  "typ": {
+                    "const": "srd"
+                  }
+                }
+              }
+            }
+          },
+          "then": {
+            "not": {
+              "required": [
+                "ueberschreibt"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "quelle": {
+      "type": "object",
+      "required": [
+        "typ"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "typ": {
+          "type": "string",
+          "enum": [
+            "srd",
+            "custom"
+          ]
+        },
+        "werk": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "abschnitt": {
+          "type": "string"
+        },
+        "seite": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "lizenz": {
+          "type": "string"
+        },
+        "autor": {
+          "type": "string",
+          "description": "Bei Hausregeln: wer sie eingeführt hat."
+        }
+      }
+    },
+    "zauberDaten": {
+      "type": "object",
+      "required": [
+        "grad",
+        "schule"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "grad": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9,
+          "description": "0 = Zaubertrick"
+        },
+        "schule": {
+          "type": "string"
+        },
+        "zeitaufwand": {
+          "type": "string"
+        },
+        "reichweite": {
+          "type": "string"
+        },
+        "komponenten": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "V",
+              "G",
+              "M"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "material": {
+          "type": "string"
+        },
+        "wirkungsdauer": {
+          "type": "string"
+        },
+        "konzentration": {
+          "type": "boolean"
+        },
+        "ritual": {
+          "type": "boolean"
+        },
+        "klassen": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "rettungswurf": {
+          "type": "string"
+        },
+        "schadensart": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "schuleCode": {
+          "type": "string",
+          "enum": [
+            "abjuration",
+            "conjuration",
+            "divination",
+            "enchantment",
+            "evocation",
+            "illusion",
+            "necromancy",
+            "transmutation"
+          ],
+          "description": "Sprachneutraler Code der Schule (für DE↔EN-Abgleich)."
+        }
+      }
+    },
+    "ausruestungDaten": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "typ": {
+          "type": "string",
+          "description": "Waffe, Rüstung, Werkzeug, Abenteurerausrüstung …"
+        },
+        "kosten": {
+          "type": "string"
+        },
+        "gewicht": {
+          "type": "string"
+        },
+        "schaden": {
+          "type": "string"
+        },
+        "eigenschaften": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "meisterschaft": {
+          "$ref": "#/$defs/id"
+        },
+        "ruestungsklasse": {
+          "type": "string"
+        }
+      }
+    },
+    "waffenmeisterschaftDaten": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "waffen": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "description": "Waffen mit dieser Meisterschaftseigenschaft."
+        }
+      }
+    }
+  }
+}
