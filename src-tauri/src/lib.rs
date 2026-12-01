@@ -6,7 +6,9 @@
 #[cfg(desktop)]
 mod hotkey {
     use tauri::{App, Emitter, Manager};
-    use tauri_plugin_global_shortcut::{Code, GlobalShortcutExt, Modifiers, Shortcut, ShortcutState};
+    use tauri_plugin_global_shortcut::{
+        Code, GlobalShortcutExt, Modifiers, Shortcut, ShortcutState,
+    };
 
     /// Registriert Strg+Alt+R. Ist die Kombination schon belegt, läuft die App ohne Hotkey weiter.
     pub fn einrichten(app: &App) -> tauri::Result<()> {
