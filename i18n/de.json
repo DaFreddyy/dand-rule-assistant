@@ -1,0 +1,11 @@
+{
+  "suche.platzhalter": "Regel suchen … (z. B. verg, konz, deck)",
+  "suche.label": "Regelsuche",
+  "sprache.label": "Sprache des Regelwerks",
+  "phase0.hinweis": "Grundgerüst steht. Suche und Regelkarten folgen in den nächsten Phasen.",
+  "phase0.suche_folgt": "Die Suche wird in Phase 2 eingebaut.",
+  "taste.suche": "Suche",
+  "taste.sprache": "Sprache",
+  "taste.leeren": "leeren",
+  "lizenz": "Enthält Material aus dem SRD 5.2.1 von Wizards of the Coast LLC · CC-BY-4.0"
+}

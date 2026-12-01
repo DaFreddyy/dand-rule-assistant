@@ -4,12 +4,7 @@
   "title": "D&D Regel-Datei",
   "description": "Hülle für eine Datei mit Regeleinträgen (SRD oder Hausregeln). Gemeinsames Format für Regel-Assistent und Kampagnen-Studio.",
   "type": "object",
-  "required": [
-    "schemaVersion",
-    "quelle",
-    "sprache",
-    "eintraege"
-  ],
+  "required": ["schemaVersion", "quelle", "sprache", "eintraege"],
   "additionalProperties": false,
   "properties": {
     "schemaVersion": {
@@ -23,10 +18,7 @@
     },
     "sprache": {
       "type": "string",
-      "enum": [
-        "de",
-        "en"
-      ],
+      "enum": ["de", "en"],
       "description": "Sprache aller Einträge dieser Datei. Gleiche IDs in verschiedenen Sprachdateien = Sprachfassungen derselben Regel."
     },
     "eintraege": {
@@ -57,13 +49,7 @@
     },
     "eintrag": {
       "type": "object",
-      "required": [
-        "id",
-        "titel",
-        "kategorie",
-        "kurzfassung",
-        "quelle"
-      ],
+      "required": ["id", "titel", "kategorie", "kurzfassung", "quelle"],
       "additionalProperties": false,
       "properties": {
         "id": {
@@ -111,10 +97,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "required": [
-              "betrifft",
-              "effekt"
-            ],
+            "required": ["betrifft", "effekt"],
             "additionalProperties": false,
             "properties": {
               "betrifft": {
@@ -157,10 +140,7 @@
         },
         "ueberschreibModus": {
           "type": "string",
-          "enum": [
-            "ersetzt",
-            "ergaenzt"
-          ],
+          "enum": ["ersetzt", "ergaenzt"],
           "default": "ergaenzt"
         },
         "daten": {
@@ -239,9 +219,7 @@
           },
           "then": {
             "not": {
-              "required": [
-                "ueberschreibt"
-              ]
+              "required": ["ueberschreibt"]
             }
           }
         }
@@ -249,17 +227,12 @@
     },
     "quelle": {
       "type": "object",
-      "required": [
-        "typ"
-      ],
+      "required": ["typ"],
       "additionalProperties": false,
       "properties": {
         "typ": {
           "type": "string",
-          "enum": [
-            "srd",
-            "custom"
-          ]
+          "enum": ["srd", "custom"]
         },
         "werk": {
           "type": "string"
@@ -285,10 +258,7 @@
     },
     "zauberDaten": {
       "type": "object",
-      "required": [
-        "grad",
-        "schule"
-      ],
+      "required": ["grad", "schule"],
       "additionalProperties": false,
       "properties": {
         "grad": {
@@ -310,11 +280,7 @@
           "type": "array",
           "items": {
             "type": "string",
-            "enum": [
-              "V",
-              "G",
-              "M"
-            ]
+            "enum": ["V", "G", "M"]
           },
           "uniqueItems": true
         },

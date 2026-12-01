@@ -1,7 +1,16 @@
+# Abhängigkeiten & Builds
 node_modules/
+/build
+/.svelte-kit
+/package
 dist/
 .DS_Store
-# persönliche Daten
+.env
+.env.*
+!.env.example
+vite.config.*.timestamp-*
+
+# persönliche Daten (gehören in den Nutzerordner, nie ins Repo)
 data/custom_rules*.json
 !data/custom_rules.example.*.json
 data/szenen.json

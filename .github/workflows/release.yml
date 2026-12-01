@@ -1,0 +1,69 @@
+name: Windows-Release
+
+# Tag v1.2.3 pushen → baut Installer + portable .exe und legt einen Release-ENTWURF an.
+# Manuell starten (workflow_dispatch) → baut nur und hängt die .exe-Dateien als Artefakt an.
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri
+
+      - name: Version prüfen
+        id: version
+        shell: pwsh
+        run: |
+          $v = (Get-Content src-tauri/tauri.conf.json | ConvertFrom-Json).version
+          if ($env:GITHUB_REF_TYPE -eq "tag" -and $env:GITHUB_REF_NAME -ne "v$v") {
+            throw "Tag $env:GITHUB_REF_NAME passt nicht zur Version $v in tauri.conf.json"
+          }
+          "version=$v" >> $env:GITHUB_OUTPUT
+
+      - run: npm ci
+      - run: npm run validate
+      - run: npm test
+      - run: npm run tauri build
+
+      - name: Dateien einsammeln
+        shell: pwsh
+        run: |
+          $v = "${{ steps.version.outputs.version }}"
+          New-Item -ItemType Directory -Force release | Out-Null
+          Copy-Item "src-tauri/target/release/bundle/nsis/Regel-Assistent_${v}_x64-setup.exe" "release/Regel-Assistent_${v}_x64-setup.exe"
+          Copy-Item "src-tauri/target/release/Regel-Assistent.exe" "release/Regel-Assistent_${v}_x64_portable.exe"
+          Get-ChildItem release | Format-Table Name, Length
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Regel-Assistent-${{ steps.version.outputs.version }}-windows
+          path: release/*.exe
+
+      - name: Release-Entwurf anlegen
+        if: github.ref_type == 'tag'
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $notes = @"
+          **Installer:** ``Regel-Assistent_*_x64-setup.exe`` – mit Startmenü-Eintrag, Hausregeln in %APPDATA%.
+          **Portabel:** ``Regel-Assistent_*_x64_portable.exe`` – Doppelklick und los.
+
+          Benötigt Windows 10/11 (WebView2 ist dort vorinstalliert).
+          Noch nicht code-signiert: Beim ersten Start ggf. SmartScreen → „Weitere Informationen“ → „Trotzdem ausführen“.
+          "@
+          gh release create "$env:GITHUB_REF_NAME" release/*.exe --draft --title "Regel-Assistent $env:GITHUB_REF_NAME" --notes $notes

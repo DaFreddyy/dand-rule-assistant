@@ -7,15 +7,8 @@
       "id": "srd521:condition/poisoned",
       "titel": "Vergiftet",
       "kategorie": "zustand",
-      "aliase": [
-        "Gift",
-        "Vergiftung"
-      ],
-      "tags": [
-        "kampf",
-        "zustand",
-        "nachteil"
-      ],
+      "aliase": ["Gift", "Vergiftung"],
+      "tags": ["kampf", "zustand", "nachteil"],
       "kurzfassung": [
         "Nachteil auf Angriffswürfe",
         "Nachteil auf Attributswürfe"
@@ -34,9 +27,7 @@
         "Nach einem Spinnenbiss greift die Kämpferin mit Nachteil an, bis der Zustand endet."
       ],
       "details": "_Platzhalter – wird beim SRD-Import befüllt._",
-      "verweise": [
-        "srd521:rule/advantage-disadvantage"
-      ],
+      "verweise": ["srd521:rule/advantage-disadvantage"],
       "quelle": {
         "typ": "srd",
         "version": "5.2.1",
@@ -49,14 +40,8 @@
       "id": "srd521:rule/concentration",
       "titel": "Konzentration",
       "kategorie": "mechanik",
-      "aliase": [
-        "Konzentrationswurf"
-      ],
-      "tags": [
-        "zauber",
-        "rettungswurf",
-        "kampf"
-      ],
+      "aliase": ["Konzentrationswurf"],
+      "tags": ["zauber", "rettungswurf", "kampf"],
       "kurzfassung": [
         "Nur ein Konzentrationseffekt gleichzeitig",
         "Bei Schaden: KON-Rettungswurf, SG 10 oder halber Schaden (höherer Wert, max. SG 30)",
@@ -77,9 +62,7 @@
         "Der Magier erleidet 26 Schaden: SG 13. Bei Misserfolg endet sein Zauber."
       ],
       "details": "_Platzhalter – SRD-Text folgt beim Import._",
-      "verweise": [
-        "srd521:condition/incapacitated"
-      ],
+      "verweise": ["srd521:condition/incapacitated"],
       "quelle": {
         "typ": "srd",
         "version": "5.2.1",
@@ -92,16 +75,8 @@
       "id": "srd521:rule/cover",
       "titel": "Deckung",
       "kategorie": "mechanik",
-      "aliase": [
-        "Halbe Deckung",
-        "Dreivierteldeckung",
-        "Volle Deckung"
-      ],
-      "tags": [
-        "kampf",
-        "rk",
-        "fernkampf"
-      ],
+      "aliase": ["Halbe Deckung", "Dreivierteldeckung", "Volle Deckung"],
+      "tags": ["kampf", "rk", "fernkampf"],
       "kurzfassung": [
         "Halbe Deckung: +2 auf RK und GES-Rettungswürfe",
         "Dreivierteldeckung: +5 auf RK und GES-Rettungswürfe",
@@ -140,14 +115,8 @@
       "titel": "Gelegenheitsangriff",
       "kategorie": "aktion",
       "unterkategorie": "Reaktion",
-      "aliase": [
-        "AoO"
-      ],
-      "tags": [
-        "kampf",
-        "reaktion",
-        "bewegung"
-      ],
+      "aliase": ["AoO"],
+      "tags": ["kampf", "reaktion", "bewegung"],
       "kurzfassung": [
         "Reaktion, wenn eine sichtbare Kreatur deine Reichweite verlässt",
         "Ein Nahkampfangriff (Waffe oder waffenloser Schlag)",
@@ -164,9 +133,7 @@
           "bedingung": "Ziel ist sichtbar"
         }
       ],
-      "verweise": [
-        "srd521:action/disengage"
-      ],
+      "verweise": ["srd521:action/disengage"],
       "quelle": {
         "typ": "srd",
         "version": "5.2.1",

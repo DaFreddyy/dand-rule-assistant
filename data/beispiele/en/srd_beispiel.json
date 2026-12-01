@@ -7,14 +7,8 @@
       "id": "srd521:condition/poisoned",
       "titel": "Poisoned",
       "kategorie": "zustand",
-      "aliase": [
-        "Poison"
-      ],
-      "tags": [
-        "combat",
-        "condition",
-        "disadvantage"
-      ],
+      "aliase": ["Poison"],
+      "tags": ["combat", "condition", "disadvantage"],
       "kurzfassung": [
         "Disadvantage on attack rolls",
         "Disadvantage on ability checks"
@@ -33,9 +27,7 @@
         "After a spider bite, the fighter attacks with disadvantage until the condition ends."
       ],
       "details": "_Placeholder – filled in by the SRD import._",
-      "verweise": [
-        "srd521:rule/advantage-disadvantage"
-      ],
+      "verweise": ["srd521:rule/advantage-disadvantage"],
       "quelle": {
         "typ": "srd",
         "version": "5.2.1",
@@ -48,14 +40,8 @@
       "id": "srd521:rule/concentration",
       "titel": "Concentration",
       "kategorie": "mechanik",
-      "aliase": [
-        "Concentration check"
-      ],
-      "tags": [
-        "spell",
-        "saving-throw",
-        "combat"
-      ],
+      "aliase": ["Concentration check"],
+      "tags": ["spell", "saving-throw", "combat"],
       "kurzfassung": [
         "Only one concentration effect at a time",
         "On damage: CON save, DC 10 or half the damage (higher, max DC 30)",
@@ -76,9 +62,7 @@
         "The wizard takes 26 damage: DC 13. On a failure, the spell ends."
       ],
       "details": "_Placeholder – SRD text added by import._",
-      "verweise": [
-        "srd521:condition/incapacitated"
-      ],
+      "verweise": ["srd521:condition/incapacitated"],
       "quelle": {
         "typ": "srd",
         "version": "5.2.1",
@@ -91,16 +75,8 @@
       "id": "srd521:rule/cover",
       "titel": "Cover",
       "kategorie": "mechanik",
-      "aliase": [
-        "Half Cover",
-        "Three-Quarters Cover",
-        "Total Cover"
-      ],
-      "tags": [
-        "combat",
-        "ac",
-        "ranged"
-      ],
+      "aliase": ["Half Cover", "Three-Quarters Cover", "Total Cover"],
+      "tags": ["combat", "ac", "ranged"],
       "kurzfassung": [
         "Half cover: +2 to AC and DEX saves",
         "Three-quarters cover: +5 to AC and DEX saves",
@@ -139,14 +115,8 @@
       "titel": "Opportunity Attack",
       "kategorie": "aktion",
       "unterkategorie": "Reaction",
-      "aliase": [
-        "AoO"
-      ],
-      "tags": [
-        "combat",
-        "reaction",
-        "movement"
-      ],
+      "aliase": ["AoO"],
+      "tags": ["combat", "reaction", "movement"],
       "kurzfassung": [
         "Reaction when a creature you can see leaves your reach",
         "One melee attack (weapon or unarmed strike)",
@@ -163,9 +133,7 @@
           "bedingung": "target is visible"
         }
       ],
-      "verweise": [
-        "srd521:action/disengage"
-      ],
+      "verweise": ["srd521:action/disengage"],
       "quelle": {
         "typ": "srd",
         "version": "5.2.1",

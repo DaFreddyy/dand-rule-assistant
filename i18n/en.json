@@ -1,0 +1,11 @@
+{
+  "suche.platzhalter": "Search rules … (e.g. pois, conc, cov)",
+  "suche.label": "Rule search",
+  "sprache.label": "Rules language",
+  "phase0.hinweis": "Scaffold is ready. Search and rule cards follow in the next phases.",
+  "phase0.suche_folgt": "Search will be added in phase 2.",
+  "taste.suche": "search",
+  "taste.sprache": "language",
+  "taste.leeren": "clear",
+  "lizenz": "Includes material from the SRD 5.2.1 by Wizards of the Coast LLC · CC-BY-4.0"
+}

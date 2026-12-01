@@ -8,22 +8,22 @@
 
 ## 1. Tech-Stack
 
-| Schicht | Wahl | Warum |
-|---|---|---|
-| Desktop-Hülle | **Tauri 2** | Erzeugt eine native Windows-.exe (~10 MB statt ~100 MB bei Electron). Nutzt das in Windows 10/11 vorhandene WebView2. Das Frontend wird **in die .exe eingebettet**, die Regeldaten also mit. |
-| Frontend | **Svelte 5 + TypeScript + Vite** | Kleines Bundle, sehr schnelles Rendern langer Trefferlisten. |
-| Suche | **MiniSearch** (Web Worker) | BM25, Präfix + Fuzzy, Feld-Boosting. Zwei vorberechnete Indizes (DE, EN), Umschalten ohne Wartezeit. |
-| Backend (in der .exe) | **Rust** (Tauri-Commands + kleiner **axum**-HTTP-Server auf `127.0.0.1`) | Hausregeln lesen/schreiben, Szenen speichern, REST-API fürs Kampagnen-Studio, Proxy zu Ollama. Wenig Logik, daher überschaubarer Rust-Anteil. |
-| Datenformat | **JSON** + JSON Schema 2020-12 (Ajv im Build, `jsonschema`-Crate zur Laufzeit) | Lesbar, versionierbar, gemeinsam mit dem Kampagnen-Studio. |
-| SRD-Import | **Python-Skripte** (PyMuPDF) unter `tools/` | Läuft nur zur Entwicklungszeit, nicht in der .exe. |
-| Build/Release | **GitHub Actions** (`windows-latest` + `tauri-action`) | Jeder Git-Tag `v*` baut automatisch `Regel-Assistent_x.y.z_x64-setup.exe` und die portable `Regel-Assistent.exe` als GitHub-Release. |
-| Tests | Vitest (Suche, Daten), Playwright (Tastatur-Flows), `cargo test` (Backend) | |
+| Schicht               | Wahl                                                                           | Warum                                                                                                                                                                                         |
+| --------------------- | ------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Desktop-Hülle         | **Tauri 2**                                                                    | Erzeugt eine native Windows-.exe (~10 MB statt ~100 MB bei Electron). Nutzt das in Windows 10/11 vorhandene WebView2. Das Frontend wird **in die .exe eingebettet**, die Regeldaten also mit. |
+| Frontend              | **Svelte 5 (SvelteKit, SPA)**                                                  | Kleines Bundle, sehr schnelles Rendern langer Trefferlisten.                                                                                                                                  |
+| Suche                 | **MiniSearch** (Web Worker)                                                    | BM25, Präfix + Fuzzy, Feld-Boosting. Zwei vorberechnete Indizes (DE, EN), Umschalten ohne Wartezeit.                                                                                          |
+| Backend (in der .exe) | **Rust** (Tauri-Commands + kleiner **axum**-HTTP-Server auf `127.0.0.1`)       | Hausregeln lesen/schreiben, Szenen speichern, REST-API fürs Kampagnen-Studio, Proxy zu Ollama. Wenig Logik, daher überschaubarer Rust-Anteil.                                                 |
+| Datenformat           | **JSON** + JSON Schema 2020-12 (Ajv im Build, `jsonschema`-Crate zur Laufzeit) | Lesbar, versionierbar, gemeinsam mit dem Kampagnen-Studio.                                                                                                                                    |
+| SRD-Import            | **Python-Skripte** (PyMuPDF) unter `tools/`                                    | Läuft nur zur Entwicklungszeit, nicht in der .exe.                                                                                                                                            |
+| Build/Release         | **GitHub Actions** (`windows-latest` + `tauri-action`)                         | Jeder Git-Tag `v*` baut automatisch `Regel-Assistent_x.y.z_x64-setup.exe` und die portable `Regel-Assistent.exe` als GitHub-Release.                                                          |
+| Tests                 | Vitest (Suche, Daten), Playwright (Tastatur-Flows), `cargo test` (Backend)     |                                                                                                                                                                                               |
 
 **Bewusste Abwägung:** Electron würde den TypeScript-Server unverändert übernehmen, wäre aber 10× größer und langsamer beim Start. Tauri kostet etwas Rust. Das Backend ist aber klein (Dateien, ein paar HTTP-Routen), und Startzeit zählt am Spieltisch.
 
 ### Was der Nutzer bekommt
 
-- **`Regel-Assistent_x.y.z_x64-setup.exe`**: Installer mit Startmenü-Eintrag. Installiert WebView2 bei Bedarf mit, der Bootstrapper ist eingebettet und braucht kein Internet.
+- **`Regel-Assistent_x.y.z_x64-setup.exe`**: Installer mit Startmenü-Eintrag. Installation pro Benutzer, keine Admin-Rechte nötig. WebView2 ist in Windows 10/11 vorhanden. Falls es fehlt, lädt der Installer es einmalig nach.
 - **`Regel-Assistent.exe` (portabel)**: Doppelklick und los, z. B. vom USB-Stick. Liegt neben der .exe ein Ordner `daten/`, landen Hausregeln dort (portabler Modus). Sonst landen sie in `%APPDATA%\dand-rule-assistant\`.
 - Kaltstart bis zur Suchbereitschaft: **< 1 s**.
 
@@ -57,7 +57,7 @@ srd521:condition/poisoned
 
 ### Suche über Sprachgrenzen
 
-Beim Build wird jedem Eintrag der **Titel der anderen Sprache** als niedrig gewichtetes Suchfeld (`fremdtitel`) mitgegeben. Im deutschen Modus findet „poisoned“ also *Vergiftet*, im englischen Modus findet „vergiftet“ *Poisoned*. Englische Aliase müssen dafür nicht mehr von Hand gepflegt werden.
+Beim Build wird jedem Eintrag der **Titel der anderen Sprache** als niedrig gewichtetes Suchfeld (`fremdtitel`) mitgegeben. Im deutschen Modus findet „poisoned“ also _Vergiftet_, im englischen Modus findet „vergiftet“ _Poisoned_. Englische Aliase müssen dafür nicht mehr von Hand gepflegt werden.
 
 ### Zuordnung DE ↔ EN beim Import
 
@@ -75,24 +75,26 @@ Fehlt ein Eintrag in einer Sprache, zeigt die App die vorhandene Fassung mit dem
 ## 3. Suche im Detail
 
 ### Ziel-Latenz
+
 - Tastendruck bis zur gerenderten Trefferliste: **< 30 ms** (p95)
 - Beide Indizes werden beim Build vorberechnet (`MiniSearch.toJSON()`) und in die .exe eingebettet.
 
 ### Index-Felder & Gewichtung
 
-| Feld | Boost | Inhalt |
-|---|---|---|
-| `titel` | 5 | „Vergiftet“ |
-| `aliase` | 4 | Synonyme, Abkürzungen („Gift“, „AoO“) |
-| `fremdtitel` | 3 | Titel in der anderen Sprache („Poisoned“) |
-| `tags` | 2 | „kampf“, „dunkelheit“ |
-| `kurzfassung` | 1.5 | Stichpunkte |
-| `details` | 1 | Volltext |
-| `titelNgramme` | 0.5 | 3-Gramme des Titels (für deutsche Komposita) |
+| Feld           | Boost | Inhalt                                       |
+| -------------- | ----- | -------------------------------------------- |
+| `titel`        | 5     | „Vergiftet“                                  |
+| `aliase`       | 4     | Synonyme, Abkürzungen („Gift“, „AoO“)        |
+| `fremdtitel`   | 3     | Titel in der anderen Sprache („Poisoned“)    |
+| `tags`         | 2     | „kampf“, „dunkelheit“                        |
+| `kurzfassung`  | 1.5   | Stichpunkte                                  |
+| `details`      | 1     | Volltext                                     |
+| `titelNgramme` | 0.5   | 3-Gramme des Titels (für deutsche Komposita) |
 
 Zusätzlich wirkt ein Dokument-Boost: ein exakter Titeltreffer zählt ×2, gepinnte Einträge ×1.3.
 
 ### Sprachspezifische Normalisierung
+
 - **DE**: Kleinschreibung, ä→a, ö→o, ü→u, ß→ss. Die Eingaben „ae/oe/ue“ werden zusätzlich gemappt. Titel-N-Gramme sorgen für Komposita: „angriff“ findet *Gelegenheits*angriff.
 - **EN**: Kleinschreibung, einfacher Plural-Stemmer (attacks → attack).
 - **Präfix** ist immer aktiv: „verg“, „konz“, „gelegenheits“, „deck“, „conc“, „opport“.
@@ -100,6 +102,7 @@ Zusätzlich wirkt ein Dokument-Boost: ein exakter Titeltreffer zählt ×2, gepin
 - **Synonyme**: `data/synonyme.de.json` und `data/synonyme.en.json` werden bei der Abfrage expandiert.
 
 ### Filter
+
 Mit einem Präfix in der Eingabe (`z:` Zustand, `a:` Aktion, `m:` Mechanik, `zb:` Zauber, `r:` Ausrüstung, `w:` Waffenmeisterschaft, `h:` Hausregeln) oder mit den Chips. Im englischen Modus funktionieren auch `c: a: m: s: e: w: h:`.
 
 ---
@@ -144,18 +147,25 @@ Hülle jeder Datei:
   "beispiele": ["Nach einem Spinnenbiss greift die Kämpferin mit Nachteil an."],
   "details": "Markdown-Volltext aus dem SRD …",
   "verweise": ["srd521:rule/advantage-disadvantage"],
-  "quelle": { "typ": "srd", "werk": "SRD 5.2.1 (DE)", "version": "5.2.1", "lizenz": "CC-BY-4.0" }
+  "quelle": {
+    "typ": "srd",
+    "werk": "SRD 5.2.1 (DE)",
+    "version": "5.2.1",
+    "lizenz": "CC-BY-4.0"
+  }
 }
 ```
 
 Die englische Fassung hat **dieselbe `id`**, dieselbe `kategorie` und dieselben `daten`. Nur die Textfelder unterscheiden sich.
 
 ### ID-Regeln (wichtig fürs Kampagnen-Studio)
+
 - Format `<namespace>:<typ>/<slug>`, z. B. `srd521:action/dodge`, `srd521:spell/fireball` oder `custom:rule/critical-fumbles`. Die Slugs sind englisch und kleingeschrieben.
 - **IDs ändern sich nie.** Bei SRD-Updates leitet `data/srd/id-migration.json` alte IDs weiter.
 - Hausregeln können SRD-Regeln **ergänzen oder ersetzen** (`"ueberschreibt": "srd521:rule/concentration"`). Die UI zeigt die Hausregel mit Badge und klappt das Original darunter auf.
 
 ### Kategorie-spezifische Daten
+
 Zauber, Ausrüstung und Waffenmeisterschaften haben strukturierte Felder unter `daten`, je Kategorie per Schema geprüft. Diese Felder sind sprachneutral oder sprachspezifisch beschriftet (z. B. Schule „Hervorrufung“ / „Evocation“). Für den Import-Abgleich werden sie zusätzlich normiert (`schuleCode: "evocation"`).
 
 ---
@@ -192,23 +202,24 @@ Zauber, Ausrüstung und Waffenmeisterschaften haben strukturierte Felder unter `
 
 ### Tastatur
 
-| Taste | Aktion |
-|---|---|
-| beliebiges Zeichen | tippt immer in die Suche |
-| `Strg+K` / `/` | Suche fokussieren + markieren |
-| `↑` `↓` / `Enter` | Treffer wählen / Volltext öffnen |
-| `Esc` | Suche leeren → Volltext schließen |
-| `Strg+P` (oder `P` bei leerer Suche) | Karte pinnen/lösen |
-| `Alt+1…6` (oder `1–6` bei leerer Suche) | Pin öffnen |
-| `Alt+Shift+1…8` | Kategorie-Filter |
-| `Strg+L` | Sprache DE ↔ EN |
-| `Alt+L` | Andere Sprachfassung auf der Karte einblenden |
-| `Strg+N` | Neue Hausregel |
-| `Strg+J` | Regel-Chat (optional) |
-| `Strg+Alt+R` (global) | App aus dem Hintergrund holen |
-| `?` | Shortcut-Übersicht |
+| Taste                                   | Aktion                                        |
+| --------------------------------------- | --------------------------------------------- |
+| beliebiges Zeichen                      | tippt immer in die Suche                      |
+| `Strg+K` / `/`                          | Suche fokussieren + markieren                 |
+| `↑` `↓` / `Enter`                       | Treffer wählen / Volltext öffnen              |
+| `Esc`                                   | Suche leeren → Volltext schließen             |
+| `Strg+P` (oder `P` bei leerer Suche)    | Karte pinnen/lösen                            |
+| `Alt+1…6` (oder `1–6` bei leerer Suche) | Pin öffnen                                    |
+| `Alt+Shift+1…8`                         | Kategorie-Filter                              |
+| `Strg+L`                                | Sprache DE ↔ EN                               |
+| `Alt+L`                                 | Andere Sprachfassung auf der Karte einblenden |
+| `Strg+N`                                | Neue Hausregel                                |
+| `Strg+J`                                | Regel-Chat (optional)                         |
+| `Strg+Alt+R` (global)                   | App aus dem Hintergrund holen                 |
+| `?`                                     | Shortcut-Übersicht                            |
 
 ### Aktive Szene (Pins)
+
 - 3–6 Pins. Ab dem 7. Pin wird der älteste verdrängt, mit „Rückgängig“-Toast.
 - **Szenen-Presets** wie „Kampf im Dunkeln“ oder „Unterwasser“ lassen sich speichern und laden. Pins speichern IDs, sind also sprachunabhängig.
 
@@ -232,16 +243,16 @@ Zauber, Ausrüstung und Waffenmeisterschaften haben strukturierte Felder unter `
 1. **Dateien**: Das Studio kann die JSON-Dateien aus dem Repo (`data/srd/**`) selbst einbinden und gegen `schema/rule.schema.json` validieren. Das funktioniert auch ohne laufende Regel-App.
 2. **Lokale REST-API**, solange die .exe läuft (`http://127.0.0.1:5174/api`, Port in den Einstellungen änderbar):
 
-| Methode | Pfad | Zweck |
-|---|---|---|
-| GET | `/api/rules?kategorie=zustand&lang=de` | Liste (Kernfelder) |
-| GET | `/api/rules/:id?lang=en` | Ein Eintrag inkl. Hausregel-Overlay, Fallback auf die andere Sprache |
-| GET | `/api/search?q=verg&lang=de&limit=5` | Dieselbe Suche wie in der UI |
-| GET/PUT | `/api/scenes/:name` | Szenen-Presets |
-| POST | `/api/open` `{ "id": "…" }` | Holt die Regel-App in den Vordergrund und öffnet die Karte |
-| POST | `/api/scenes/aktiv` `{ "ids": [...] }` | Setzt die aktive Szene (z. B. beim Start einer Begegnung) |
-| POST/PUT/DELETE | `/api/custom/:id?lang=de` | Hausregeln |
-| GET | `/api/schema` | JSON-Schema |
+| Methode         | Pfad                                   | Zweck                                                                |
+| --------------- | -------------------------------------- | -------------------------------------------------------------------- |
+| GET             | `/api/rules?kategorie=zustand&lang=de` | Liste (Kernfelder)                                                   |
+| GET             | `/api/rules/:id?lang=en`               | Ein Eintrag inkl. Hausregel-Overlay, Fallback auf die andere Sprache |
+| GET             | `/api/search?q=verg&lang=de&limit=5`   | Dieselbe Suche wie in der UI                                         |
+| GET/PUT         | `/api/scenes/:name`                    | Szenen-Presets                                                       |
+| POST            | `/api/open` `{ "id": "…" }`            | Holt die Regel-App in den Vordergrund und öffnet die Karte           |
+| POST            | `/api/scenes/aktiv` `{ "ids": [...] }` | Setzt die aktive Szene (z. B. beim Start einer Begegnung)            |
+| POST/PUT/DELETE | `/api/custom/:id?lang=de`              | Hausregeln                                                           |
+| GET             | `/api/schema`                          | JSON-Schema                                                          |
 
 - **Deep-Link-Protokoll**: Die .exe registriert `dndregel://open/srd521:condition/poisoned`. So kann das Studio Regeln auch verlinken, wenn es eine reine Web-App ist.
 - Die API bindet nur an `127.0.0.1`. CORS ist nur für den konfigurierten Origin des Studios offen.
