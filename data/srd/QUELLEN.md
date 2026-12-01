@@ -38,8 +38,14 @@ Belegte Fehler der Markdown-Quellen korrigiert der Importer (`KORREKTUREN` in `i
 jeweils gegengeprüft mit der anderen Sprachfassung. Außerdem: englische Silbentrennung aus dem PDF
 („crea- ture“), Feldnamen ohne Fettdruck und Absätze ohne Umbruch werden automatisch bereinigt.
 
-- **Drachen herbeirufen / Summon Dragon**: Die englische Datei fehlt in der Quelle → Zauber fehlt
-  vorerst in beiden Sprachen (sonst wäre er nur einsprachig).
+- **Summon Dragon (EN)**: Die Datei fehlt; der Text steckt als Zitatblock am Ende von
+  `Suggestion.md` → wird dort herausgelöst (und aus _Suggestion_ entfernt).
+- **Dragon Slayer (EN)**: Vor der Kopfzeile steht ein Absatz aus _Dust of Sneezing_ → entfernt.
+- **Cubic Gate, Potion of Poison (EN)**: Kopfzeile fehlt → Seltenheit aus der deutschen Fassung.
+- **Vorpal Sword (EN)** und **Gepackt halten (DE)**: Volltext abgebrochen → Karte zeigt
+  „⚠ Quelltext unvollständig – siehe andere Sprache (Alt+L)“ (automatisch bei < 35 % Textlänge).
+- **Ancient Blue Dragon, Werewolf, Winter Wolf (EN)**: Wertekasten fehlt bzw. Datei leer → Kreatur
+  fehlt vorerst in beiden Sprachen.
 - **Shield (EN)**: In der Quelle fehlt „_Magic Missile_“ am Satzende → korrigiert
   (deutsch: „… keinen Schaden durch Magisches Geschoss“).
 - **Glyph of Warding (EN)**: Ein Wort am Satzende fehlt in der Quelle; Volltext unverändert übernommen.

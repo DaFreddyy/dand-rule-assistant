@@ -77,6 +77,9 @@
     {#if regel.daten?.konzentration === true}<span class="badge zauber">
         {t(sprache, "zauber.konzentration")}
       </span>{/if}
+    {#if regel.daten?.einstimmung === true}<span class="badge zauber">
+        {t(sprache, "magie.einstimmung")}
+      </span>{/if}
     {#if regel.daten?.ritual === true}<span class="badge zauber">
         {t(sprache, "zauber.ritual")}
       </span>{/if}

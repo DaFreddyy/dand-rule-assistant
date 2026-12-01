@@ -19849,6 +19849,74 @@
       }
     },
     {
+      "id": "srd521:spell/summon-dragon",
+      "titel": "Drachen herbeirufen",
+      "kategorie": "zauber",
+      "unterkategorie": "Grad 5 · Beschwörungsmagie",
+      "tags": [
+        "konzentration"
+      ],
+      "kurzfassung": [
+        "Du rufst einen Drachengeist herbei.",
+        "Er erscheint in einem freien Bereich in Reichweite, den du sehen kannst, und verwendet den Wertekasten eines Drakonischen Geists.",
+        "Die Kreatur verschwindet, wenn ihre Trefferpunkte auf 0 sinken oder der Zauber endet.",
+        "Verwenden von Zauberplätzen höheren Grades: Verwende den Zauberplatzgrad als Zaubergrad im Wertekasten."
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Grad",
+          "effekt": "Grad 5 · Beschwörungsmagie"
+        },
+        {
+          "betrifft": "Zeitaufwand",
+          "effekt": "Aktion"
+        },
+        {
+          "betrifft": "Reichweite",
+          "effekt": "18 Meter"
+        },
+        {
+          "betrifft": "Komponenten",
+          "effekt": "V, G, M (ein Gegenstand mit eingraviertem Drachenbildnis im Wert von mindestens 500 GM)"
+        },
+        {
+          "betrifft": "Wirkungsdauer",
+          "effekt": "Konzentration, bis zu 1 Stunde"
+        },
+        {
+          "betrifft": "Klassen",
+          "effekt": "Magier"
+        }
+      ],
+      "details": "Du rufst einen Drachengeist herbei. Er erscheint in einem freien Bereich in Reichweite, den du sehen kannst, und verwendet den Wertekasten eines **Drakonischen Geists**. Die Kreatur verschwindet, wenn ihre Trefferpunkte auf 0 sinken oder der Zauber endet.\n\nDie Kreatur ist mit dir und deinen Verbündeten verbündet. Im Kampf nutzt sie deinen Initiativewert und ist direkt nach dir am Zug. Sie gehorcht deinen mündlichen Befehlen (keine Aktion deinerseits erforderlich). Befiehlst du ihr nichts, so führt sie die Ausweichaktion aus und nutzt ihre Bewegung, um Gefahren zu vermeiden.\n\n***Verwenden von Zauberplätzen höheren Grades.*** Verwende den Zauberplatzgrad als Zaubergrad im Wertekasten.\n\n> ## Drakonischer Geist\n>\n> *Großer Drache, neutral*\n>\n> **RK** 14 + Zaubergrad\n>\n> **TP** 50 + 10 für jeden Zaubergrad ab dem 6.\n>\n> **Bewegungsrate** 9 m, Fliegen 18 m, Schwimmen 9 m\n>\n> |            | MOD  | RW |            | MOD  | RW |            | MOD  | RW |\n> | :--------- | :--- | :--- | :--------- | :--- | :--- | :--------- | :--- | :--- |\n> | **Stä 19** | +4   | +4   | **Ges 14** | +2   | +2   | **Kon 17** | +3   | +3   |\n> | **Int 10** | +0   | +0   | **Wei 14** | +2   | +2   | **Cha 14** | +2   | +2   |\n>\n> **Resistenzen** Blitz, Feuer, Gift, Kälte, Säure\n>\n> **Immunitäten** Bezaubert, Verängstigt, Vergiftet\n>\n> **Sinne** Blindsicht 9 m, Dunkelsicht 18 m; Passive Wahrnehmung 12\n>\n> **Sprachen** Drakonisch, versteht die Sprachen, die du kennst\n>\n> **HG** − (EP 0, ÜB entspricht deinem Übungsbonus)\n>\n> ### Merkmale\n>\n> ***Gemeinsame Resistenzen.*** Wenn du den Geist herbeirufst, wähle eine seiner Resistenzen aus. Du bist gegen die ausgewählte Schadensart resistent, bis der Zauber endet.\n>\n> ### Aktionen\n>\n> ***Mehrfachangriff.*** Der Geist führt eine Anzahl von Zerfetzen-Angriffen in Höhe der Hälfte des Zaubergrades (abgerundet) aus und setzt seine Odemwaffe ein.\n>\n> ***Zerfetzen.*** *Nahkampfangriffswurf:* Bonus in Höhe deines Zauberangriff-Modifikators, Reichweite 3 m. *Treffer:* 1W6+4 + Zaubergrad Stichschaden.\n>\n> ***Odemwaffe.*** *Geschicklichkeitsrettungswurf:* Der SG entspricht deinem Zauberrettungswurf-SG, alle Kreaturen in einem Kegel von neun Metern. *Misserfolg:* 2W6 Schaden von einer Art, gegen die dieser Geist resistent ist (nach deiner Wahl beim Wirken des Zaubers). *Erfolg:* Halber Schaden.",
+      "daten": {
+        "grad": 5,
+        "schule": "Beschwörungsmagie",
+        "schuleCode": "conjuration",
+        "zeitaufwand": "Aktion",
+        "reichweite": "18 Meter",
+        "komponenten": [
+          "V",
+          "G",
+          "M"
+        ],
+        "wirkungsdauer": "Konzentration, bis zu 1 Stunde",
+        "konzentration": true,
+        "ritual": false,
+        "klassen": [
+          "Magier"
+        ],
+        "material": "ein Gegenstand mit eingraviertem Drachenbildnis im Wert von mindestens 500 GM"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Zauber",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
       "id": "srd521:spell/sunbeam",
       "titel": "Sonnenstrahl",
       "kategorie": "zauber",

@@ -41,10 +41,10 @@
   "taste.esc": "Clear search / close full text",
   "taste.sprache": "Language DE ↔ EN",
   "taste.andere": "Show other language version",
-  "taste.filter": "Category filter 1–8",
+  "taste.filter": "Category filter 1–10",
   "taste.zoom": "Text larger/smaller/reset",
   "taste.global": "Bring app to front (anywhere)",
-  "taste.praefix": "Filter by typing: c: a: m: s: e: w: h:",
+  "taste.praefix": "Filter by typing: c: a: m: s: e: mi: w: cr: h:",
   "lizenz": "Includes material from the SRD 5.2.1 by Wizards of the Coast LLC · CC-BY-4.0",
   "pins.label": "Active scene",
   "pins.leer": "Ctrl+P pins the open rule here (max. 6)",
@@ -104,5 +104,9 @@
   "taste.bearbeiten": "Edit house rule / add one to an SRD rule",
   "zauber.konzentration": "Concentration",
   "zauber.ritual": "Ritual",
-  "zauber.k": "C"
+  "zauber.k": "C",
+  "kategorie.magisch": "Magic Item",
+  "filterchip.magisch": "Magic Items",
+  "filterchip.kreatur": "Creatures",
+  "magie.einstimmung": "Attunement"
 }

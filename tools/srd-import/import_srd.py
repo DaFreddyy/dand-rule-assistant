@@ -2,7 +2,7 @@
 """Importiert das SRD 5.2.1 (DE + EN) in das Datenmodell der App.
 
 Inhalte: Regelglossar, Zauber, Waffen (+ Eigenschaften, Meisterschaften), Rüstungen,
-Abenteurerausrüstung und Werkzeug.
+Abenteurerausrüstung, Werkzeug, magische Gegenstände, Monster und Tiere.
 
 Quellen (Markdown-Fassungen der offiziellen PDFs, siehe data/srd/QUELLEN.md):
   EN: https://github.com/oldmanumby/dnd.srd.5.2.1
@@ -11,7 +11,8 @@ Quellen (Markdown-Fassungen der offiziellen PDFs, siehe data/srd/QUELLEN.md):
 Aufruf:
   python3 tools/srd-import/import_srd.py --en <pfad-en-repo> --de <pfad-de-repo>
 
-Erzeugt data/srd/{de,en}/{regelglossar,zauber,ausruestung,waffenmeisterschaften}.json. Kuratierte Felder (Kurzfassung, Mechanik,
+Erzeugt data/srd/{de,en}/{regelglossar,zauber,ausruestung,waffenmeisterschaften,
+magische_gegenstaende,kreaturen}.json. Kuratierte Felder (Kurzfassung, Mechanik,
 Beispiele, Aliase, Tags) aus tools/srd-import/kuratiert/{de,en}.json überschreiben die
 automatisch erzeugten Werte, damit ein erneuter Import keine Handarbeit verliert.
 """
@@ -91,7 +92,9 @@ def ohne_markdown(text: str) -> str:
     text = re.sub(r"\*\*(.+?)\*\*", r"\1", text)
     text = re.sub(r"(?<!\*)\*(?!\*)(.+?)(?<!\*)\*(?!\*)", r"\1", text)
     text = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", text)
-    return text
+    # Reste kaputter Kursivschrift aus der Quelle („*Gate: … Gate* ,“)
+    text = text.replace("*", "")
+    return re.sub(r"\s+([,.;:])", r"\1", text)
 
 
 # Label ohne Fettdruck, z. B. „Ability Checks and Attacks Affected. You have …“
@@ -301,9 +304,9 @@ def absaetze_zusammenfuegen(body: str) -> list[str]:
 
 
 # Belegte Fehler in den Markdown-Quellen (gegengeprüft mit der jeweils anderen Sprachfassung).
-# Format: (Sprache, Dateiname) → [(falsch, richtig)]
+# Format: (Sprache, "Ordner/Dateiname") → [(falsch, richtig)]
 KORREKTUREN: dict[tuple[str, str], list[tuple[str, str]]] = {
-    ("en", "Shield.md"): [
+    ("en", "Spells_Each/Shield.md"): [
         ("*Magic Missile*spell", "*Magic Missile* spell"),
         ("you take no damage from .", "you take no damage from *Magic Missile*."),
     ],
@@ -312,7 +315,8 @@ FELD_NAMEN = "Casting Time|Range|Components|Duration|Zeitaufwand|Reichweite|Komp
 TRENN_AUSNAHMEN = {"or", "and", "to", "nor", "but", "through"}
 
 
-def bereinige_quelle(body: str, sprache: str, dateiname: str) -> str:
+def bereinige_quelle(body: str, sprache: str, pfad: Path) -> str:
+    dateiname = f"{pfad.parent.name}/{pfad.name}"
     for falsch, richtig in KORREKTUREN.get((sprache, dateiname), []):
         if falsch not in body:
             print(f"Warnung: Korrektur für {dateiname} greift nicht mehr – Quelle geändert?", file=sys.stderr)
@@ -331,9 +335,44 @@ def bereinige_quelle(body: str, sprache: str, dateiname: str) -> str:
     return body
 
 
-def parse_zauber(pfad: Path, sprache: str) -> dict:
-    titel, body = lies_eintrag(pfad)
-    body = bereinige_quelle(body, sprache, pfad.name)
+# In der EN-Quelle steckt „Summon Dragon“ als Zitatblock am Ende von „Suggestion.md“.
+EINGEBETTET = {"Summon_Dragon.md": ("Suggestion.md", "> # Summon Dragon")}
+
+
+def zauber_quelltext(repo: Path, rel: str, sprache: str) -> str | None:
+    """Liest eine Zauberdatei; trennt eingebettete fremde Zauber ab bzw. rettet sie."""
+    pfad = repo / rel
+    if sprache == "en":
+        for ziel, (traeger, marke) in EINGEBETTET.items():
+            if pfad.name == traeger and pfad.exists():
+                return pfad.read_text(encoding="utf-8").split("\n" + marke)[0]
+            if pfad.name == ziel and not pfad.exists():
+                t = (pfad.parent / traeger).read_text(encoding="utf-8")
+                if marke not in t:
+                    return None
+                teil = t[t.index(marke):]
+                # Zitatzeichen entfernen; der mitgelieferte Wertekasten bleibt im Volltext
+                zeilen = [re.sub(r"^>\s?", "", z) for z in teil.splitlines()]
+                # offene Klammer über Leerzeilen hinweg wieder zusammenführen („…image of a / dragon…)“)
+                erg: list[str] = []
+                for z in zeilen:
+                    if erg and erg[-1].count("(") > erg[-1].count(")"):
+                        if not z.strip():
+                            continue
+                        erg[-1] = f"{erg[-1]} {z.strip()}"
+                    else:
+                        erg.append(z)
+                return "\n".join(erg)
+    return pfad.read_text(encoding="utf-8") if pfad.exists() else None
+
+
+def parse_zauber(pfad: Path, sprache: str, text: str | None = None) -> dict:
+    if text is None:
+        titel, body = lies_eintrag(pfad)
+    else:
+        m = re.match(r"^#\s+(.+?)\n(.*)$", text.replace("\r\n", "\n").strip(), re.S)
+        titel, body = m.group(1).strip(), m.group(2).strip()
+    body = bereinige_quelle(body, sprache, pfad)
     teile = absaetze_zusammenfuegen(body)
     kopf = teile[0].strip("*").strip()
     m = re.match(r"^(.*?)\s*\((.*)\)$", kopf)
@@ -343,7 +382,7 @@ def parse_zauber(pfad: Path, sprache: str) -> dict:
     for a in teile[1:]:
         fm = re.match(r"^\*\*(.+?):\*\*\s*(.*)$", a, re.S)
         if fm and not beschreibung:
-            felder[fm.group(1).strip()] = fm.group(2).strip()
+            felder[fm.group(1).strip()] = re.sub(r"\s+", " ", fm.group(2)).strip()
         else:
             beschreibung.append(a)
     return {"titel": titel, "art": art, "klassen": klassen, "felder": felder, "beschreibung": beschreibung}
@@ -369,13 +408,16 @@ def zauber_eintrag(z: dict, sprache: str, eintrag_id: str, grad: int, schule_cod
 
     # Kurzfassung: die ersten Sätze der Wirkung + Zusatz-Labels (höhere Grade, Verbesserung)
     punkte: list[str] = []
-    fliesstext = [a for a in z["beschreibung"] if not a.startswith(("***", "**", "|", "-"))]
+    # nur der Zaubertext, nicht ein mitgelieferter Wertekasten (beginnt mit einer Überschrift)
+    ende = next((i for i, a in enumerate(z["beschreibung"]) if a.startswith("#")), len(z["beschreibung"]))
+    eigener_text = z["beschreibung"][:ende]
+    fliesstext = [a for a in eigener_text if not a.startswith(("***", "**", "|", "-"))]
     rest = " ".join(ohne_markdown(a) for a in fliesstext[:2])
     while rest and len(punkte) < 3:
         satz = erster_satz(rest)
         punkte.append(kuerzen(satz))
         rest = rest[len(satz):].strip()
-    for a in z["beschreibung"]:
+    for a in eigener_text:
         lm = re.match(r"^\*\*\*(.+?)\*\*\*\s*(.*)$", a, re.S)
         if lm:
             punkte.append(kuerzen(f"{lm.group(1).strip().rstrip('.')}: {erster_satz(ohne_markdown(lm.group(2)))}"))
@@ -416,10 +458,11 @@ def importiere_zauber(en: Path, de: Path, karte: dict) -> tuple[list[Paar], list
     ergebnis: list[Paar] = []
     fehlend: list[str] = []
     for en_rel, de_rel in paare_aus_karte(karte, "/Spells_Each/"):
-        if not (en / en_rel).exists() or not (de / de_rel).exists():
+        text_en = zauber_quelltext(en, en_rel, "en")
+        if text_en is None or not (de / de_rel).exists():
             fehlend.append(f"{en_rel} ↔ {de_rel}")
             continue
-        z_en = parse_zauber(en / en_rel, "en")
+        z_en = parse_zauber(en / en_rel, "en", text_en)
         z_de = parse_zauber(de / de_rel, "de")
         gm = re.match(r"^Level (\d) (\w+)", z_en["art"])
         grad = int(gm.group(1)) if gm else 0
@@ -650,7 +693,7 @@ def importiere_gegenstaende(en: Path, de: Path, karte: dict) -> list[Paar]:
             paar: Paar = {}
             for sprache, repo, rel in (("en", en, en_rel), ("de", de, de_rel)):
                 titel_roh, body = lies_eintrag(repo / rel)
-                body = bereinige_quelle(body, sprache, Path(rel).name)
+                body = bereinige_quelle(body, sprache, Path(rel))
                 m = re.match(r"^(.*?)\s*\(([^)]*)\)$", titel_roh)
                 titel, kosten = (m.group(1), m.group(2)) if m else (titel_roh, "")
                 daten: dict = {"typ": unter[sprache]}
@@ -674,7 +717,205 @@ def importiere_gegenstaende(en: Path, de: Path, karte: dict) -> list[Paar]:
     return erg
 
 
+# ---------------------------------------------------------------- Magische Gegenstände
+
+SELTENHEIT = {  # Code → Erkennungsmuster je Sprache (längere zuerst prüfen)
+    "very-rare": ("very rare", "sehr selten"),
+    "uncommon": ("uncommon", "ungewöhnlich"),
+    "common": ("common", "gewöhnlich"),
+    "rare": ("rare", "selten"),
+    "legendary": ("legendary", "legendär"),
+    "artifact": ("artifact", "artefakt"),
+    "varies": ("rarity varies", "seltenheit variiert"),
+}
+
+
+def seltenheit_code(kopf: str) -> str | None:
+    k = kopf.lower()
+    if "varies" in k or "variiert" in k:
+        return "varies"
+    for code, muster in SELTENHEIT.items():
+        if any(re.search(rf"(^|[ ,]){re.escape(m)}($|[ ,(])", k) for m in muster):
+            return code
+    return None
+
+
+def importiere_magische(en: Path, de: Path, karte: dict) -> list[Paar]:
+    erg: list[Paar] = []
+    for en_rel, de_rel in paare_aus_karte(karte, "/Magic_Items_Each/"):
+        if not (en / en_rel).exists() or not (de / de_rel).exists():
+            continue
+        en_titel = lies_eintrag(en / en_rel)[0]
+        mid = f"srd521:magic/{slug(en_titel)}"
+        paar: Paar = {}
+        for sprache, repo, rel in (("en", en, en_rel), ("de", de, de_rel)):
+            titel, body = lies_eintrag(repo / rel)
+            body = bereinige_quelle(body, sprache, Path(rel))
+            teile = absaetze_zusammenfuegen(body)
+            kopf_index = next((i for i, a in enumerate(teile[:3])
+                               if re.match(r"^\*[^*].*\*$", a) and "," in a or re.match(r"^\*(Potion|Trank|Ring|Wand|Zauberstab|Rod|Stab|Staff|Scroll|Schriftrolle)[^*]*\*$", a)), None)
+            if kopf_index:
+                print(f"Hinweis: {rel}: {kopf_index} fremde(r) Absatz/Absätze vor der Kopfzeile entfernt", file=sys.stderr)
+            kopf = teile[kopf_index].strip("*").strip() if kopf_index is not None else ""
+            rest = "\n\n".join(teile[kopf_index + 1:] if kopf_index is not None else teile)
+            einstimmung = bool(re.search(r"attunement|einstimmung", kopf, re.I))
+            em = re.search(r"\(([^()]*(?:Attunement|Einstimmung)[^()]*)\)", kopf, re.I)
+            art = re.split(r",", kopf)[0].strip() if kopf else ""
+            code = seltenheit_code(kopf)
+            seltenheit = ""
+            if code:
+                for m in SELTENHEIT[code]:
+                    mm = re.search(re.escape(m), kopf, re.I)
+                    if mm:
+                        seltenheit = kopf[mm.start():mm.end()]
+                        break
+            punkte = kurzfassung(rest)[:4]
+            if einstimmung:
+                punkte.append(kuerzen(em.group(1) if em else ("Einstimmung erforderlich" if sprache == "de" else "Requires Attunement")))
+            daten: dict = {"art": art, "seltenheit": seltenheit, "einstimmung": einstimmung}
+            if code:
+                daten["seltenheitCode"] = code
+            if em:
+                daten["einstimmungText"] = em.group(1)
+            unter = ", ".join(x for x in (art.split(" (")[0], seltenheit) if x)
+            paar[sprache] = {
+                "id": mid, "titel": titel, "kategorie": "magisch", "unterkategorie": unter or ("Magic Item" if sprache == "en" else "Magischer Gegenstand"),
+                "kurzfassung": punkte or ["(siehe Volltext)"], "details": rest, "daten": daten,
+                "quelle": quelle(sprache, {"de": "Magische Gegenstände", "en": "Magic Items"}),
+            }
+        # Fehlt einer Sprache die Kopfzeile, Seltenheit aus der anderen übernehmen
+        for s1, s2 in (("en", "de"), ("de", "en")):
+            if "seltenheitCode" not in paar[s1]["daten"] and "seltenheitCode" in paar[s2]["daten"]:
+                code = paar[s2]["daten"]["seltenheitCode"]
+                paar[s1]["daten"]["seltenheitCode"] = code
+                paar[s1]["daten"]["seltenheit"] = SELTENHEIT[code][0 if s1 == "en" else 1]
+                paar[s1]["unterkategorie"] = paar[s1]["daten"]["seltenheit"].capitalize() if s1 == "en" else paar[s1]["daten"]["seltenheit"]
+        erg.append(paar)
+    return erg
+
+
+# ---------------------------------------------------------------- Monster und Tiere
+
+KREATUR_FELDER = {
+    "en": {"rk": "AC", "tp": "HP", "bew": "Speed", "ini": "Initiative", "hg": "CR", "sinne": "Senses",
+           "sprachen": "Languages", "fert": "Skills", "res": "Resistances", "imm": "Immunities",
+           "anf": "Vulnerabilities", "ausr": "Gear"},
+    "de": {"rk": "RK", "tp": "TP", "bew": "Bewegungsrate", "ini": "Initiative", "hg": "HG", "sinne": "Sinne",
+           "sprachen": "Sprachen", "fert": "Fertigkeiten", "res": "Resistenzen", "imm": "Immunitäten",
+           "anf": "Anfälligkeiten", "ausr": "Ausrüstung"},
+}
+KREATUR_TEXTE = {
+    "de": {"attribute": "Attribute", "abschnitte": {"Merkmale": "Merkmale", "Aktionen": "Aktionen",
+           "Bonusaktionen": "Bonusaktionen", "Reaktionen": "Reaktionen", "Legendäre Aktionen": "Legendäre Aktionen"}},
+    "en": {"attribute": "Abilities", "abschnitte": {"Traits": "Traits", "Actions": "Actions",
+           "Bonus Actions": "Bonus Actions", "Reactions": "Reactions", "Legendary Actions": "Legendary Actions"}},
+}
+
+
+def hg_wert(hg: str) -> float | None:
+    m = re.match(r"^\s*(\d+)(?:/(\d+))?", hg)
+    if not m:
+        return None
+    return int(m.group(1)) / int(m.group(2)) if m.group(2) else float(m.group(1))
+
+
+def parse_kreatur(pfad: Path, sprache: str) -> dict:
+    titel, body = lies_eintrag(pfad)
+    body = bereinige_quelle(body, sprache, pfad)
+    kopf_text, _, rest = body.partition("\n## ")
+    rest = "## " + rest if rest else ""
+    zeilen = kopf_text.splitlines()
+    typ = next((z.strip("* ").strip() for z in zeilen if z.startswith("*") and not z.startswith("**")), "")
+    # Felder: „**Label** Wert“ – Tabellenzeilen ausgenommen, Zeilen zusammenführen
+    flach = " ".join(z for z in zeilen if not z.startswith("|") and not (z.startswith("*") and not z.startswith("**")))
+    felder: dict[str, str] = {}
+    for m in re.finditer(r"\*\*([^*]+?)\*\*\s*([^*]*)", flach):
+        label, wert = m.group(1).strip(), m.group(2).strip().rstrip(";")
+        if label and wert:
+            felder[label] = wert
+    attribute: dict[str, int] = {}
+    attr_text: list[str] = []
+    for z in zeilen:
+        if z.startswith("|"):
+            for zm in re.finditer(r"\*\*([A-Za-zÄÖÜäöü]{3})\s+(\d+)\*\*\s*\|\s*([^|]+?)\s*\|", z):
+                attribute[zm.group(1)] = int(zm.group(2))
+                attr_text.append(f"{zm.group(1).upper()} {zm.group(2)} ({zm.group(3).strip()})")
+    abschnitte_namen: dict[str, list[str]] = {}
+    for am in re.finditer(r"^## (.+?)\n(.*?)(?=^## |\Z)", rest, re.S | re.M):
+        namen = [n.strip().rstrip(".") for n in re.findall(r"^\*\*\*(.+?)\*\*\*", am.group(2), re.M)
+                 if not n.strip().endswith(":")]
+        abschnitte_namen[am.group(1).strip()] = namen
+    return {"titel": titel, "typ": typ, "felder": felder, "attribute": attribute, "attr_text": attr_text,
+            "abschnitte": abschnitte_namen, "details": body}
+
+
+def kreatur_eintrag(k: dict, sprache: str, kid: str, herkunft: str) -> dict:
+    f, tx = KREATUR_FELDER[sprache], KREATUR_TEXTE[sprache]
+    g = lambda schluessel: k["felder"].get(f[schluessel], "")  # noqa: E731
+    punkte = [" · ".join(x for x in (f"{f['rk']} {g('rk')}", f"{f['tp']} {g('tp')}", f"{f['bew']} {g('bew')}") if x.split(" ", 1)[1:] and x.split(" ", 1)[1])]
+    punkte.append(f"{f['hg']} {g('hg')} · {f['ini']} {g('ini')}")
+    if k["typ"]:
+        punkte.append(k["typ"])
+    for schluessel in ("imm", "res", "anf"):
+        if g(schluessel):
+            punkte.append(kuerzen(f"{f[schluessel]}: {g(schluessel)}"))
+    for abschnitt, namen in k["abschnitte"].items():
+        if namen and abschnitt in tx["abschnitte"]:
+            punkte.append(kuerzen(f"{abschnitt}: {', '.join(namen)}"))
+    mechanik = [{"betrifft": f[s], "effekt": g(s)} for s in ("rk", "tp", "bew", "ini") if g(s)]
+    if k["attr_text"]:
+        mechanik.append({"betrifft": tx["attribute"], "effekt": " · ".join(k["attr_text"])})
+    mechanik += [{"betrifft": f[s], "effekt": g(s)} for s in ("fert", "res", "imm", "anf", "ausr", "sinne", "sprachen", "hg") if g(s)]
+    daten: dict = {"typ": k["typ"], "ruestungsklasse": g("rk"), "trefferpunkte": g("tp"), "bewegungsrate": g("bew"),
+                   "initiative": g("ini"), "hg": g("hg").split(" ")[0], "attribute": k["attribute"], "quelle": herkunft}
+    wert = hg_wert(g("hg"))
+    if wert is not None:
+        daten["hgWert"] = wert
+    return {
+        "id": kid, "titel": k["titel"], "kategorie": "kreatur", "unterkategorie": k["typ"].split(",")[0],
+        "kurzfassung": [p for p in punkte if p][:8], "mechanik": mechanik, "details": k["details"], "daten": daten,
+        "quelle": quelle(sprache, {"de": "Monster" if herkunft == "monster" else "Tiere",
+                                   "en": "Monsters" if herkunft == "monster" else "Animals"}),
+    }
+
+
+def importiere_kreaturen(en: Path, de: Path, karte: dict) -> tuple[list[Paar], list[str]]:
+    erg: list[Paar] = []
+    fehlend: list[str] = []
+    for teil, typ, herkunft in (("/Monsters_Each/", "monster", "monster"), ("/Animals_Each/", "animal", "tier")):
+        for en_rel, de_rel in paare_aus_karte(karte, teil):
+            if not (en / en_rel).exists() or not (de / de_rel).exists():
+                fehlend.append(f"{en_rel} ↔ {de_rel}")
+                continue
+            k_en, k_de = parse_kreatur(en / en_rel, "en"), parse_kreatur(de / de_rel, "de")
+            if not k_en["felder"].get("AC") or not k_de["felder"].get("RK"):
+                fehlend.append(f"{en_rel} (kein Wertekasten)")
+                continue
+            kid = f"srd521:{typ}/{slug(k_en['titel'])}"
+            erg.append({"en": kreatur_eintrag(k_en, "en", kid, herkunft), "de": kreatur_eintrag(k_de, "de", kid, herkunft)})
+    return erg, fehlend
+
+
 # ---------------------------------------------------------------- Ausgabe
+
+
+UNVOLLSTAENDIG = {
+    "de": "⚠ Quelltext unvollständig – siehe englische Fassung (Alt+L)",
+    "en": "⚠ Source text incomplete – see German version (Alt+L)",
+}
+
+
+def markiere_unvollstaendige(paare: list[Paar]) -> list[str]:
+    """Ist eine Sprachfassung deutlich kürzer als die andere (< 35 %), Hinweis in die Kurzfassung."""
+    gemeldet = []
+    for paar in paare:
+        for s1, s2 in (("de", "en"), ("en", "de")):
+            a, b = len(paar[s1].get("details", "")), len(paar[s2].get("details", ""))
+            if b > 200 and a < 0.35 * b:
+                k = paar[s1]["kurzfassung"]
+                paar[s1]["kurzfassung"] = (k[:7] if len(k) >= 8 else k) + [UNVOLLSTAENDIG[s1]]
+                gemeldet.append(f"{paar[s1]['id']} ({s1}: {a} von {b} Zeichen)")
+    return gemeldet
 
 
 def kuratiere(paare: list[Paar], kuratiert: dict[str, dict]) -> dict[str, list[dict]]:
@@ -717,8 +958,12 @@ def main() -> int:
             paar[sprache]["verweise"] = list(paar[sprache]["daten"]["waffen"])
     ruestungen = importiere_ruestungen(args.en, args.de)
     gegenstaende = importiere_gegenstaende(args.en, args.de, karte)
+    magische = importiere_magische(args.en, args.de, karte)
+    kreaturen, fehlende_kreaturen = importiere_kreaturen(args.en, args.de, karte)
 
-    alle = glossar + zauber + waffen + eigenschaften + meisterschaften + ruestungen + gegenstaende
+    alle = glossar + zauber + waffen + eigenschaften + meisterschaften + ruestungen + gegenstaende + magische + kreaturen
+    for hinweis in markiere_unvollstaendige(alle):
+        print(f"Unvollständig markiert: {hinweis}", file=sys.stderr)
     ids = [p["de"]["id"] for p in alle]
     doppelt = {i for i in ids if ids.count(i) > 1}
     if doppelt:
@@ -731,7 +976,9 @@ def main() -> int:
     schreibe("zauber", kuratiere(zauber, kuratiert))
     schreibe("ausruestung", kuratiere(waffen + eigenschaften + ruestungen + gegenstaende, kuratiert))
     schreibe("waffenmeisterschaften", kuratiere(meisterschaften, kuratiert))
-    for f in fehlende_zauber:
+    schreibe("magische_gegenstaende", kuratiere(magische, kuratiert))
+    schreibe("kreaturen", kuratiere(kreaturen, kuratiert))
+    for f in fehlende_zauber + fehlende_kreaturen:
         print(f"Übersprungen (Datei fehlt in einer Sprache): {f}", file=sys.stderr)
     print(f"Quellen: EN {git_stand(args.en)[:12]} · DE {git_stand(args.de)[:12]}")
     return 0

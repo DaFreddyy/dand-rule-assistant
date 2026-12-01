@@ -10,7 +10,9 @@ const PRAEFIXE: Record<Sprache, Record<string, Kategorie | "haus">> = {
     m: "mechanik",
     zb: "zauber",
     r: "ausruestung",
+    mg: "magisch",
     w: "waffenmeisterschaft",
+    k: "kreatur",
     h: "haus",
   },
   en: {
@@ -19,13 +21,23 @@ const PRAEFIXE: Record<Sprache, Record<string, Kategorie | "haus">> = {
     m: "mechanik",
     s: "zauber",
     e: "ausruestung",
+    mi: "magisch",
     w: "waffenmeisterschaft",
+    cr: "kreatur",
     h: "haus",
   },
 };
 
 export type Filter = Kategorie | "haus" | null;
 
+/** Nur hier wird der komplette Fließtext indiziert; sonst Titel, Kurzfassung und Werte (spart ~⅔ Aufbauzeit). */
+const VOLLTEXT_KATEGORIEN = new Set<string>([
+  "zustand",
+  "aktion",
+  "mechanik",
+  "waffenmeisterschaft",
+  "sonstiges",
+]);
 const KOPF_FELDER = ["titel", "aliase", "fremdtitel", "tags", "titelTeile"];
 const TEXT_FELDER = ["kurzfassung", "details"];
 
@@ -114,7 +126,10 @@ export class RegelSuche {
           fremdtitel: this.fremdtitel.get(r.id) ?? "",
           tags: (r.tags ?? []).join(" "),
           kurzfassung: r.kurzfassung.join(" "),
-          details: r.details ?? "",
+          // Werteblöcke von Kreaturen (Zahlenkolonnen) würden jede Suche verwässern
+          details: VOLLTEXT_KATEGORIEN.has(r.kategorie)
+            ? (r.details ?? "")
+            : (r.mechanik ?? []).map((m) => m.effekt).join(" "),
           titelTeile: titelSuffixe(r.titel).join(" "),
           kategorie: r.kategorie,
           unterkategorie: r.unterkategorie,

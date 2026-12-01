@@ -41,10 +41,10 @@
   "taste.esc": "Suche leeren / Volltext schließen",
   "taste.sprache": "Sprache DE ↔ EN",
   "taste.andere": "Andere Sprachfassung einblenden",
-  "taste.filter": "Kategorie-Filter 1–8",
+  "taste.filter": "Kategorie-Filter 1–10",
   "taste.zoom": "Schrift größer/kleiner/normal",
   "taste.global": "App aus dem Hintergrund holen (überall)",
-  "taste.praefix": "Filter per Eingabe: z: a: m: zb: r: w: h:",
+  "taste.praefix": "Filter per Eingabe: z: a: m: zb: r: mg: w: k: h:",
   "lizenz": "Enthält Material aus dem SRD 5.2.1 von Wizards of the Coast LLC · CC-BY-4.0",
   "pins.label": "Aktive Szene",
   "pins.leer": "Strg+P heftet die offene Regel hier an (max. 6)",
@@ -104,5 +104,9 @@
   "taste.bearbeiten": "Hausregel bearbeiten / zu SRD-Regel anlegen",
   "zauber.konzentration": "Konzentration",
   "zauber.ritual": "Ritual",
-  "zauber.k": "K"
+  "zauber.k": "K",
+  "kategorie.magisch": "Magischer Gegenstand",
+  "filterchip.magisch": "Magisch",
+  "filterchip.kreatur": "Kreaturen",
+  "magie.einstimmung": "Einstimmung"
 }

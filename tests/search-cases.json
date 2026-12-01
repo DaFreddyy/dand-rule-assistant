@@ -38,7 +38,14 @@
     ["krahenf", "srd521:item/caltrops"],
     ["diebeswerk", "srd521:tool/thieves-tools"],
     ["zb: feuerb", "srd521:spell/fireball"],
-    ["w: plag", "srd521:mastery/vex"]
+    ["w: plag", "srd521:mastery/vex"],
+    ["goblink", "srd521:monster/goblin-warrior"],
+    ["goblin warrior", "srd521:monster/goblin-warrior"],
+    ["nimmervoll", "srd521:magic/bag-of-holding"],
+    ["drachen herbei", "srd521:spell/summon-dragon"],
+    ["k: wolf", "srd521:animal/wolf"],
+    ["mg: henkers", "srd521:magic/vorpal-sword"],
+    ["ausgewachsener roter", "srd521:monster/adult-red-dragon"]
   ],
   "en": [
     ["pois", "srd521:condition/poisoned"],
@@ -68,6 +75,12 @@
     ["caltrops", "srd521:item/caltrops"],
     ["thieves", "srd521:tool/thieves-tools"],
     ["s: fireb", "srd521:spell/fireball"],
-    ["w: vex", "srd521:mastery/vex"]
+    ["w: vex", "srd521:mastery/vex"],
+    ["goblin war", "srd521:monster/goblin-warrior"],
+    ["bag of hold", "srd521:magic/bag-of-holding"],
+    ["summon dragon", "srd521:spell/summon-dragon"],
+    ["cr: wolf", "srd521:animal/wolf"],
+    ["mi: vorpal", "srd521:magic/vorpal-sword"],
+    ["adult red", "srd521:monster/adult-red-dragon"]
   ]
 }

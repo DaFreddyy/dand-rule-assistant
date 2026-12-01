@@ -47,7 +47,9 @@
     "mechanik",
     "zauber",
     "ausruestung",
+    "magisch",
     "waffenmeisterschaft",
+    "kreatur",
     "haus",
   ];
 
@@ -440,10 +442,10 @@
     } else if (strg && e.key === "0") {
       e.preventDefault();
       zoom = 100;
-    } else if (e.altKey && e.shiftKey && /^Digit[1-8]$/.test(e.code)) {
+    } else if (e.altKey && e.shiftKey && /^Digit[0-9]$/.test(e.code)) {
       e.preventDefault();
-      const n = Number(e.code.slice(5));
-      setzeFilter(n === 1 ? null : FILTER[n - 2]);
+      const n = Number(e.code.slice(5)) || 10; // Alt+Shift+0 = 10. Filter
+      setzeFilter(n === 1 ? null : (FILTER[n - 2] ?? filter));
     } else if (
       e.key === "ArrowDown" ||
       e.key === "ArrowUp" ||
@@ -772,7 +774,7 @@
         <dd>{t(sprache, "taste.sprache")}</dd>
         <dt><kbd>Alt</kbd>+<kbd>L</kbd></dt>
         <dd>{t(sprache, "taste.andere")}</dd>
-        <dt><kbd>Alt</kbd>+<kbd>⇧</kbd>+<kbd>1–8</kbd></dt>
+        <dt><kbd>Alt</kbd>+<kbd>⇧</kbd>+<kbd>1–0</kbd></dt>
         <dd>{t(sprache, "taste.filter")}</dd>
         <dt><kbd>Strg</kbd>+<kbd>+</kbd> <kbd>-</kbd> <kbd>0</kbd></dt>
         <dd>{t(sprache, "taste.zoom")}</dd>
@@ -813,6 +815,8 @@
     --k-zauber: #d3a6ff;
     --k-ausruestung: #f5c27a;
     --k-waffenmeisterschaft: #ffb3d9;
+    --k-magisch: #7fe0d0;
+    --k-kreatur: #ffa66e;
     font-family: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
     line-height: 1.5;
     color: var(--text);
@@ -833,6 +837,8 @@
     --k-zauber: #6b2fb3;
     --k-ausruestung: #8a4b00;
     --k-waffenmeisterschaft: #a1145f;
+    --k-magisch: #00695c;
+    --k-kreatur: #a33d00;
     color-scheme: light;
   }
   :global(body) {
@@ -856,6 +862,12 @@
   }
   :global(.kat-waffenmeisterschaft) {
     color: var(--k-waffenmeisterschaft);
+  }
+  :global(.kat-magisch) {
+    color: var(--k-magisch);
+  }
+  :global(.kat-kreatur) {
+    color: var(--k-kreatur);
   }
   :global(kbd) {
     padding: 0 0.3em;

@@ -6,6 +6,7 @@ export type Kategorie =
   | "mechanik"
   | "zauber"
   | "ausruestung"
+  | "magisch"
   | "waffenmeisterschaft"
   | "kreatur"
   | "sonstiges";

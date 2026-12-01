@@ -1135,7 +1135,7 @@
         "A creature gains the Mask effect below, and an object gains the False Aura effect below.",
         "The effect lasts for the duration.",
         "Mask (Creature): Choose a creature type other than the target's actual type.",
-        "False Aura (Object): You change the way the target appears to spells and magical effects that detect magical auras, such as Detect Magic ."
+        "False Aura (Object): You change the way the target appears to spells and magical effects that detect magical auras, such as Detect Magic."
       ],
       "mechanik": [
         {
@@ -4163,7 +4163,7 @@
       "unterkategorie": "Level 6 · Abjuration",
       "kurzfassung": [
         "yourself worth 1,500+ GP) Choose a spell of level 5 or lower that you can cast, that has a casting time of an action, and that can target you.",
-        "You cast that spell--called the contingent spell--as part of casting Contingency , expending spell slots for both, but the contingent spell doesn't come into…",
+        "You cast that spell--called the contingent spell--as part of casting Contingency, expending spell slots for both, but the contingent spell doesn't come into…",
         "Instead, it takes effect when a certain trigger occurs."
       ],
       "mechanik": [
@@ -4558,7 +4558,7 @@
         "for each corpse) You can cast this spell only at night.",
         "Choose up to three corpses of Medium or Small Humanoids within range.",
         "Each one becomes a under your control (see \"Monsters\" for its stat block).",
-        "Using a Higher-Level Spell Slot: If you use a level 7 spell slot, you can animate or reassert control over four Ghouls ."
+        "Using a Higher-Level Spell Slot: If you use a level 7 spell slot, you can animate or reassert control over four Ghouls."
       ],
       "mechanik": [
         {
@@ -10263,7 +10263,7 @@
       "unterkategorie": "Level 5 · Abjuration",
       "kurzfassung": [
         "You touch a point and infuse an area around it with holy or unholy power.",
-        "The area can have a radius up to 60 feet, and the spell fails if the radius includes an area already under the effect of Hallow .",
+        "The area can have a radius up to 60 feet, and the spell fails if the radius includes an area already under the effect of Hallow.",
         "The affected area has the following effects.",
         "Hallowed Ward: Choose any of these creature types: Aberration, Celestial, Elemental, Fey, Fiend, or Undead.",
         "Extra Effect: You bind an extra effect to the area from the list below:"
@@ -19718,10 +19718,7 @@
       "kurzfassung": [
         "You suggest a course of activity--described in no more than 25 words--to one creature you can see within range that can hear and understand you.",
         "The suggestion must sound achievable and not involve anything that would obviously deal damage to the target or its allies.",
-        "For example, you could say, \"Fetch the key to the cult's treasure vault, and give the key to me.\" Or you could say, \"Stop fighting, leave this library…",
-        "Shared Resistances: When you summon the spirit, choose one of its Resistances.",
-        "Multiattack: The spirit makes a number of Rend attacks equal to half the spell's level (round down), and it uses Breath Weapon.",
-        "Rend: Melee Attack Roll: Bonus equals your spell attack modifier, reach 10 feet."
+        "For example, you could say, \"Fetch the key to the cult's treasure vault, and give the key to me.\" Or you could say, \"Stop fighting, leave this library…"
       ],
       "mechanik": [
         {
@@ -19749,7 +19746,7 @@
           "effekt": "Bard, Sorcerer, Warlock, Wizard"
         }
       ],
-      "details": "You suggest a course of activity--described in no more than 25 words--to one creature you can see within range that can hear and understand you. The suggestion must sound achievable and not involve anything that would obviously deal damage to the target or its allies. For example, you could say, \"Fetch the key to the cult's treasure vault, and give the key to me.\" Or you could say, \"Stop fighting, leave this library peacefully, and don't return.\"\n\nThe target must succeed on a Wisdom saving throw or have the Charmed condition for the duration or until you or your allies deal damage to the target. The Charmed target pursues the suggestion to the best of its ability. The suggested activity can continue for the entire duration, but if the suggested activity can be completed in a shorter time, the spell ends for the target upon completing it.\n\n> # Summon Dragon\n>\n> *Level 5 Conjuration (Wizard)*\n>\n> **Casting Time:** Action\n>\n>\n\n**Range:** 60 feet\n>\n>\n\n**Components:** V, S, M (an object with the image of a\n>\n> dragon engraved on it worth 500+ GP)\n>\n>\n\n**Duration:** Concentration, up to 1 hour\n>\n> You call forth a Dragon spirit. It manifests in an unoccupied space that you can see within range and uses the **Draconic Spirit** stat block. The creature disappears when it drops to 0 Hit Points or when the spell ends.\n>\n> The creature is an ally to you and your allies. In combat, the creature shares your Initiative count, but it takes its turn immediately after yours. It obeys your verbal commands (no action required by you). If you don't issue any, it takes the Dodge action and uses its movement to avoid danger.\n>\n> ***Using a Higher-Level Spell Slot.*** Use the spell slot's level for the spell's level in the stat block.\n>\n> ## Draconic Spirit\n>\n> *Large Dragon, Neutral*\n>\n> **AC** 14 + the spell's level\n>\n> **HP** 50 + 10 for each spell level above 5\n>\n> **Speed** 30 ft., Fly 60 ft., Swim 30 ft.\n>\n> |            | MOD  | SAVE |            | MOD  | SAVE |            | MOD  | SAVE |\n> | :--------- | :--- | :--- | :--------- | :--- | :--- | :--------- | :--- | :--- |\n> | **Str 19** | +4   | +4   | **Dex 14** | +2   | +2   | **Con 17** | +3   | +3   |\n> | **Int 10** | +0   | +0   | **Wis 14** | +2   | +2   | **Cha 14** | +2   | +2   |\n>\n> **Resistances** Acid, Cold, Fire, Lightning, Poison **Immunities** Charmed, Frightened, Poisoned **Senses**Blindsight 30 ft., Darkvision 60 ft.;\n>\n> Passive Perception 12\n>\n> **Languages** Draconic, understands the languages you know\n>\n> **CR** None (XP 0; PB equals your Proficiency Bonus)\n\n### Traits\n\n***Shared Resistances.*** When you summon the spirit, choose one of its Resistances. You have Resistance to the chosen damage type until the spell ends.\n\n### Actions\n\n***Multiattack.*** The spirit makes a number of Rend attacks equal to half the spell's level (round down), and it uses Breath Weapon.\n\n***Rend.*** *Melee Attack Roll:* Bonus equals your spell attack modifier, reach 10 feet. *Hit:* 1d6 + 4 + the spell's level Piercing damage.\n\n***Breath Weapon.*** *Dexterity Saving Throw:* DC equals your spell save DC, each creature in a 30-foot Cone. *Failure:* 2d6 damage of a type this spirit has Resistance to (your choice when you cast the spell). *Success:*\n\nHalf damage.",
+      "details": "You suggest a course of activity--described in no more than 25 words--to one creature you can see within range that can hear and understand you. The suggestion must sound achievable and not involve anything that would obviously deal damage to the target or its allies. For example, you could say, \"Fetch the key to the cult's treasure vault, and give the key to me.\" Or you could say, \"Stop fighting, leave this library peacefully, and don't return.\"\n\nThe target must succeed on a Wisdom saving throw or have the Charmed condition for the duration or until you or your allies deal damage to the target. The Charmed target pursues the suggestion to the best of its ability. The suggested activity can continue for the entire duration, but if the suggested activity can be completed in a shorter time, the spell ends for the target upon completing it.",
       "daten": {
         "grad": 2,
         "schule": "Enchantment",
@@ -19770,6 +19767,74 @@
           "Wizard"
         ],
         "material": "a drop of honey"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "System Reference Document 5.2.1 (EN)",
+        "abschnitt": "Spells",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:spell/summon-dragon",
+      "titel": "Summon Dragon",
+      "kategorie": "zauber",
+      "unterkategorie": "Level 5 · Conjuration",
+      "tags": [
+        "concentration"
+      ],
+      "kurzfassung": [
+        "You call forth a Dragon spirit.",
+        "It manifests in an unoccupied space that you can see within range and uses the Draconic Spirit stat block.",
+        "The creature disappears when it drops to 0 Hit Points or when the spell ends.",
+        "Using a Higher-Level Spell Slot: Use the spell slot's level for the spell's level in the stat block."
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Level",
+          "effekt": "Level 5 · Conjuration"
+        },
+        {
+          "betrifft": "Casting Time",
+          "effekt": "Action"
+        },
+        {
+          "betrifft": "Range",
+          "effekt": "60 feet"
+        },
+        {
+          "betrifft": "Components",
+          "effekt": "V, S, M (an object with the image of a dragon engraved on it worth 500+ GP)"
+        },
+        {
+          "betrifft": "Duration",
+          "effekt": "Concentration, up to 1 hour"
+        },
+        {
+          "betrifft": "Classes",
+          "effekt": "Wizard"
+        }
+      ],
+      "details": "You call forth a Dragon spirit. It manifests in an unoccupied space that you can see within range and uses the **Draconic Spirit** stat block. The creature disappears when it drops to 0 Hit Points or when the spell ends.\n\nThe creature is an ally to you and your allies. In combat, the creature shares your Initiative count, but it takes its turn immediately after yours. It obeys your verbal commands (no action required by you). If you don't issue any, it takes the Dodge action and uses its movement to avoid danger.\n\n***Using a Higher-Level Spell Slot.*** Use the spell slot's level for the spell's level in the stat block.\n\n## Draconic Spirit\n\n*Large Dragon, Neutral*\n\n**AC** 14 + the spell's level\n\n**HP** 50 + 10 for each spell level above 5\n\n**Speed** 30 ft., Fly 60 ft., Swim 30 ft.\n\n|            | MOD  | SAVE |            | MOD  | SAVE |            | MOD  | SAVE |\n| :--------- | :--- | :--- | :--------- | :--- | :--- | :--------- | :--- | :--- |\n| **Str 19** | +4   | +4   | **Dex 14** | +2   | +2   | **Con 17** | +3   | +3   |\n| **Int 10** | +0   | +0   | **Wis 14** | +2   | +2   | **Cha 14** | +2   | +2   |\n\n**Resistances** Acid, Cold, Fire, Lightning, Poison **Immunities** Charmed, Frightened, Poisoned **Senses**Blindsight 30 ft., Darkvision 60 ft.;\n\nPassive Perception 12\n\n**Languages** Draconic, understands the languages you know\n\n**CR** None (XP 0; PB equals your Proficiency Bonus)\n\n### Traits\n\n***Shared Resistances.*** When you summon the spirit, choose one of its Resistances. You have Resistance to the chosen damage type until the spell ends.\n\n### Actions\n\n***Multiattack.*** The spirit makes a number of Rend attacks equal to half the spell's level (round down), and it uses Breath Weapon.\n\n***Rend.*** *Melee Attack Roll:* Bonus equals your spell attack modifier, reach 10 feet. *Hit:* 1d6 + 4 + the spell's level Piercing damage.\n\n***Breath Weapon.*** *Dexterity Saving Throw:* DC equals your spell save DC, each creature in a 30-foot Cone. *Failure:* 2d6 damage of a type this spirit has Resistance to (your choice when you cast the spell). *Success:*\n\nHalf damage.",
+      "daten": {
+        "grad": 5,
+        "schule": "Conjuration",
+        "schuleCode": "conjuration",
+        "zeitaufwand": "Action",
+        "reichweite": "60 feet",
+        "komponenten": [
+          "V",
+          "S",
+          "M"
+        ],
+        "wirkungsdauer": "Concentration, up to 1 hour",
+        "konzentration": true,
+        "ritual": false,
+        "klassen": [
+          "Wizard"
+        ],
+        "material": "an object with the image of a dragon engraved on it worth 500+ GP"
       },
       "quelle": {
         "typ": "srd",
@@ -20130,10 +20195,7 @@
       "kurzfassung": [
         "This spell instantly transports you and up to eight willing creatures that you can see within range, or a single object that you can see within range, to a…",
         "If you target an object, it must be Large or smaller, and it can't be held or carried by an unwilling creature.",
-        "The destination you choose must be known to you, and it must be on the same plane of existence as you.",
-        "Familiarity: Here are the meanings of the terms in the table's Familiarity column:",
-        "Mishap: The spell's unpredictable magic results in a difficult journey.",
-        "Similar Area: You and your group (or the target object) appear in a different area that's visually or thematically similar to the target area."
+        "The destination you choose must be known to you, and it must be on the same plane of existence as you."
       ],
       "mechanik": [
         {

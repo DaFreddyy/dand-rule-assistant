@@ -42,6 +42,7 @@
         "mechanik",
         "zauber",
         "ausruestung",
+        "magisch",
         "waffenmeisterschaft",
         "kreatur",
         "sonstiges"
@@ -201,6 +202,38 @@
             "properties": {
               "daten": {
                 "$ref": "#/$defs/waffenmeisterschaftDaten"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kategorie": {
+                "const": "kreatur"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "daten": {
+                "$ref": "#/$defs/kreaturDaten"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kategorie": {
+                "const": "magisch"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "daten": {
+                "$ref": "#/$defs/magieDaten"
               }
             }
           }
@@ -386,6 +419,76 @@
             "$ref": "#/$defs/id"
           },
           "description": "Waffen mit dieser Meisterschaftseigenschaft."
+        }
+      }
+    },
+    "kreaturDaten": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "typ": {
+          "type": "string",
+          "description": "Größe, Kreaturentyp, Gesinnung"
+        },
+        "ruestungsklasse": {
+          "type": "string"
+        },
+        "trefferpunkte": {
+          "type": "string"
+        },
+        "bewegungsrate": {
+          "type": "string"
+        },
+        "initiative": {
+          "type": "string"
+        },
+        "hg": {
+          "type": "string",
+          "description": "Herausforderungsgrad, z. B. '1/4'"
+        },
+        "hgWert": {
+          "type": "number",
+          "description": "HG als Zahl zum Sortieren/Filtern (1/4 → 0.25)"
+        },
+        "attribute": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer"
+          }
+        },
+        "quelle": {
+          "type": "string",
+          "enum": ["monster", "tier"]
+        }
+      }
+    },
+    "magieDaten": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "art": {
+          "type": "string"
+        },
+        "seltenheit": {
+          "type": "string"
+        },
+        "seltenheitCode": {
+          "type": "string",
+          "enum": [
+            "common",
+            "uncommon",
+            "rare",
+            "very-rare",
+            "legendary",
+            "artifact",
+            "varies"
+          ]
+        },
+        "einstimmung": {
+          "type": "boolean"
+        },
+        "einstimmungText": {
+          "type": "string"
         }
       }
     }
