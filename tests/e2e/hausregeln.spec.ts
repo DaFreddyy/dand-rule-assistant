@@ -16,7 +16,7 @@ async function legePatzerAn(page: Page) {
     .fill("Natürliche 1: Waffe fällt zu Boden\nGilt nur im Nahkampf");
   await page.getByPlaceholder("SRD-Regel suchen …").fill("kritisch");
   await page
-    .locator(".vorschlaege button", { hasText: "Kritischer Treffer" })
+    .locator(".vorschlaege button", { hasText: /^\s*Kritischer Treffer\s/ })
     .click();
   await page.getByLabel(/Andere Namen/).fill("Fumble");
   await page.keyboard.press("Control+s");
