@@ -1,5 +1,10 @@
 # Integration mit dem Kampagnen-Studio (DM-Assistent)
 
+> **Stand Dezember 2026:** Der DM-Assistent bettet die Regeldaten selbst ein (Weg 3, JSON-Dateien) und
+> braucht die laufende Regel-App nicht mehr. Synchronisiert wird mit `pnpm sync:rules` im DM-Assistenten;
+> gemeinsam bleiben die IDs, das Schema und die Suchfälle (`tests/search-cases.json`).
+> Deep Links und REST-API unten gelten weiter für die eigenständige App (v0.7.0).
+
 Der Regel-Assistent bietet drei Wege, auf Regeln zu verweisen. Alle nutzen dieselben **stabilen,
 sprachneutralen IDs** (`srd521:condition/poisoned`, `srd521:spell/fireball`, `custom:rule/patzer` …).
 
