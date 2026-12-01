@@ -14,8 +14,8 @@ jobs:
   windows:
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
           cache: npm
@@ -48,7 +48,7 @@ jobs:
           Copy-Item "src-tauri/target/release/Regel-Assistent.exe" "release/Regel-Assistent_${v}_x64_portable.exe"
           Get-ChildItem release | Format-Table Name, Length
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v5
         with:
           name: Regel-Assistent-${{ steps.version.outputs.version }}-windows
           path: release/*.exe
