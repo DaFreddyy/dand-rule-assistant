@@ -1,0 +1,380 @@
+{
+  "schemaVersion": "1.2.0",
+  "quelle": "srd-5.2.1",
+  "sprache": "de",
+  "eintraege": [
+    {
+      "id": "srd521:feat/ability-score-improvement",
+      "titel": "Attributswerterhöhung",
+      "kategorie": "talent",
+      "unterkategorie": "Allgemeines Talent",
+      "kurzfassung": [
+        "Voraussetzung: min. 4. Stufe",
+        "Erhöhe einen Attributswert deiner Wahl um 2 Punkte oder zwei Attributswerte deiner Wahl um je 1 Punkt.",
+        "Kann wiederholt werden: Du kannst dieses Talent mehr als einmal verwenden."
+      ],
+      "details": "Erhöhe einen Attributswert deiner Wahl um 2 Punkte oder zwei Attributswerte deiner Wahl um je 1 Punkt. Kein Attribut kann dadurch einen Wert von 20 überschreiten.\n\n***Kann wiederholt werden.*** Du kannst dieses Talent mehr als einmal verwenden.",
+      "daten": {
+        "art": "Allgemeines Talent"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Talente",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:feat/alert",
+      "titel": "Wachsam",
+      "kategorie": "talent",
+      "unterkategorie": "Herkunftstalent",
+      "kurzfassung": [
+        "Initiative-Übung: Wenn du die Initiative auswürfelst, kannst du dem Ergebnis deinen Übungsbonus hinzufügen.",
+        "Initiativetausch: Sofort nach dem Auswürfeln der Initiative kannst du deine Initiative mit der eines bereitwilligen Verbündeten im selben Kampf tauschen."
+      ],
+      "details": "Du erhältst folgende Vorzüge:\n\n***Initiative-Übung.*** Wenn du die Initiative auswürfelst, kannst du dem Ergebnis deinen Übungsbonus hinzufügen.\n\n***Initiativetausch.*** Sofort nach dem Auswürfeln der Initiative kannst du deine Initiative mit der eines bereitwilligen Verbündeten im selben Kampf tauschen. Der Tausch ist nicht möglich, wenn mindestens einer von euch beiden kampfunfähig ist.",
+      "daten": {
+        "art": "Herkunftstalent"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Talente",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:feat/archery",
+      "titel": "Bogenschießen",
+      "kategorie": "talent",
+      "unterkategorie": "Kampfstil-Talent",
+      "kurzfassung": [
+        "Voraussetzung: Kampfstil-Merkmal",
+        "Du erhältst einen Bonus von +2 auf alle Angriffswürfe mit Fernkampfwaffen."
+      ],
+      "details": "Du erhältst einen Bonus von +2 auf alle Angriffswürfe mit Fernkampfwaffen.",
+      "daten": {
+        "art": "Kampfstil-Talent"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Talente",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:feat/boon-of-combat-prowess",
+      "titel": "Gabe der Kampffertigkeit",
+      "kategorie": "talent",
+      "unterkategorie": "Epische-Gabe-Talent",
+      "kurzfassung": [
+        "Voraussetzung: min. 19. Stufe",
+        "Attributswerterhöhung: Ein Attributswert deiner Wahl wird um 1 Punkt erhöht (auf höchstens 30).",
+        "Unübertroffenes Zielen: Wenn du bei einem Angriffswurf nicht triffst, kannst du den Wurf in einen Treffer verwandeln."
+      ],
+      "details": "Du erhältst folgende Vorzüge:\n\n***Attributswerterhöhung.*** Ein Attributswert deiner Wahl wird um 1 Punkt erhöht (auf höchstens 30).\n\n***Unübertroffenes Zielen.*** Wenn du bei einem Angriffswurf nicht triffst, kannst du den Wurf in einen Treffer verwandeln. Wenn du diesen Vorzug angewendet hast, ist dies erst nach Beginn deines nächsten Zugs erneut möglich.",
+      "daten": {
+        "art": "Epische-Gabe-Talent"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Talente",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:feat/boon-of-dimensional-travel",
+      "titel": "Gabe des Dimensionsreisens",
+      "kategorie": "talent",
+      "unterkategorie": "Epische-Gabe-Talent",
+      "kurzfassung": [
+        "Voraussetzung: min. 19. Stufe",
+        "Attributswerterhöhung: Ein Attributswert deiner Wahl wird um 1 Punkt erhöht (auf höchstens 30).",
+        "Flimmerschritte: Sofort, nachdem du die Angriffsaktion oder die magische Aktion ausgeführt hast, kannst du dich bis zu neun Meter weit in einen freien Bereich…"
+      ],
+      "details": "Du erhältst folgende Vorzüge:\n\n***Attributswerterhöhung.*** Ein Attributswert deiner Wahl wird um 1 Punkt erhöht (auf höchstens 30).\n\n***Flimmerschritte.*** Sofort, nachdem du die Angriffsaktion oder die magische Aktion ausgeführt hast, kannst du dich bis zu neun Meter weit in einen freien Bereich teleportieren, den du sehen kannst.",
+      "daten": {
+        "art": "Epische-Gabe-Talent"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Talente",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:feat/boon-of-fate",
+      "titel": "Gabe des Schicksals",
+      "kategorie": "talent",
+      "unterkategorie": "Epische-Gabe-Talent",
+      "kurzfassung": [
+        "Voraussetzung: min. 19. Stufe",
+        "Attributswerterhöhung: Ein Attributswert deiner Wahl wird um 1 Punkt erhöht (auf höchstens 30).",
+        "Schicksal verbessern: Wenn du oder eine andere Kreatur im Abstand von bis zu 18 Metern von dir eine W20-Prüfung ausführt, kannst du mit 2W4 würfeln und der…"
+      ],
+      "details": "Du erhältst folgende Vorzüge:\n\n***Attributswerterhöhung.*** Ein Attributswert deiner Wahl wird um 1 Punkt erhöht (auf höchstens 30).\n\n***Schicksal verbessern.*** Wenn du oder eine andere Kreatur im Abstand von bis zu 18 Metern von dir eine W20-Prüfung ausführt, kannst du mit 2W4 würfeln und der W20-Prüfung das Gesamtergebnis als Bonus oder Malus hinzufügen. Du kannst diesen Vorzug erst nach einem Initiativewurf oder einer kurzen oder langen Rast erneut verwenden.",
+      "daten": {
+        "art": "Epische-Gabe-Talent"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Talente",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:feat/boon-of-irresistible-offense",
+      "titel": "Gabe des Unwiderstehlichen Angriffs",
+      "kategorie": "talent",
+      "unterkategorie": "Epische-Gabe-Talent",
+      "kurzfassung": [
+        "Voraussetzung: min. 19. Stufe",
+        "Attributswerterhöhung: Dein Stärke- oder dein Geschicklichkeitswert wird um 1 Punkt erhöht (auf höchstens 30).",
+        "Verteidigung überwinden: Jeder Hieb-, Stich- und Wuchtschaden, den du bewirkst, ignoriert entsprechende Resistenzen.",
+        "Überwältigender Schlag: Wenn du bei einem Angriffswurf mit dem W20 eine 20 würfelst, kannst du dem Ziel zusätzlichen Schaden in Höhe des durch dieses Talent…"
+      ],
+      "details": "Du erhältst folgende Vorzüge:\n\n***Attributswerterhöhung.*** Dein Stärke- oder dein Geschicklichkeitswert wird um 1 Punkt erhöht (auf höchstens 30).\n\n***Verteidigung überwinden.*** Jeder Hieb-, Stich- und Wuchtschaden, den du bewirkst, ignoriert entsprechende Resistenzen.\n\n***Überwältigender Schlag.*** Wenn du bei einem Angriffswurf mit dem W20 eine 20 würfelst, kannst du dem Ziel zusätzlichen Schaden in Höhe des durch dieses Talent erhöhten Attributswerts zufügen. Der zusätzliche Schaden ist von der gleichen Art wie der Schaden des Angriffs.",
+      "daten": {
+        "art": "Epische-Gabe-Talent"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Talente",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:feat/boon-of-spell-recall",
+      "titel": "Gabe der Zaubererinnerung",
+      "kategorie": "talent",
+      "unterkategorie": "Epische-Gabe-Talent",
+      "kurzfassung": [
+        "Voraussetzung: min. 19. Stufe, Merkmal Zauberwirken",
+        "Attributswerterhöhung: Dein Intelligenz-, dein Weisheits- oder dein Charismawert wird um 1 Punkt erhöht (auf maximal 30).",
+        "Freies Zauberwirken: Wann immer du einen Zauber mit einem Zauberplatz des 1. bis 4. Grades wirkst, würfle mit 1W4. Wenn das Würfelergebnis dem Grad des…"
+      ],
+      "details": "Du erhältst folgende Vorzüge:\n\n***Attributswerterhöhung.*** Dein Intelligenz-, dein Weisheits- oder dein Charismawert wird um 1 Punkt erhöht (auf maximal 30).\n\n***Freies Zauberwirken.*** Wann immer du einen Zauber mit einem Zauberplatz des 1. bis 4. Grades wirkst, würfle mit 1W4. Wenn das Würfelergebnis dem Grad des Zauberplatzes entspricht, so wird dieser nicht verbraucht.",
+      "daten": {
+        "art": "Epische-Gabe-Talent"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Talente",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:feat/boon-of-truesight",
+      "titel": "Gabe des Wahren Blicks",
+      "kategorie": "talent",
+      "unterkategorie": "Epische-Gabe-Talent",
+      "kurzfassung": [
+        "Voraussetzung: min. 19. Stufe",
+        "Attributswerterhöhung: Ein Attributswert deiner Wahl wird um 1 Punkt erhöht (auf höchstens 30).",
+        "Wahrer Blick: Du hast Wahrer Blick mit einer Reichweite von 18 Metern."
+      ],
+      "details": "Du erhältst folgende Vorzüge:\n\n***Attributswerterhöhung.*** Ein Attributswert deiner Wahl wird um 1 Punkt erhöht (auf höchstens 30).\n\n***Wahrer Blick.*** Du hast Wahrer Blick mit einer Reichweite von 18 Metern.",
+      "daten": {
+        "art": "Epische-Gabe-Talent"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Talente",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:feat/boon-of-the-night-spirit",
+      "titel": "Gabe des Nachtgeists",
+      "kategorie": "talent",
+      "unterkategorie": "Epische-Gabe-Talent",
+      "kurzfassung": [
+        "Voraussetzung: min. 19. Stufe",
+        "Attributswerterhöhung: Ein Attributswert deiner Wahl wird um 1 Punkt erhöht (auf höchstens 30).",
+        "Schattentarnung: In dämmrigem Licht oder Dunkelheit kannst du dich als Bonusaktion unsichtbar machen.",
+        "Schattige Gestalt: In dämmrigem Licht oder Dunkelheit bist du gegen alle Schadensarten außer Gleißend und Psychisch resistent."
+      ],
+      "details": "Du erhältst folgende Vorzüge:\n\n***Attributswerterhöhung.*** Ein Attributswert deiner Wahl wird um 1 Punkt erhöht (auf höchstens 30).\n\n***Schattentarnung.*** In dämmrigem Licht oder Dunkelheit kannst du dich als Bonusaktion unsichtbar machen. Der Zustand endet sofort, nachdem du eine Aktion, eine Bonusaktion oder eine Reaktion ausgeführt hast.\n\n***Schattige Gestalt.*** In dämmrigem Licht oder Dunkelheit bist du gegen alle Schadensarten außer Gleißend und Psychisch resistent.",
+      "daten": {
+        "art": "Epische-Gabe-Talent"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Talente",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:feat/defense",
+      "titel": "Verteidigung",
+      "kategorie": "talent",
+      "unterkategorie": "Kampfstil-Talent",
+      "kurzfassung": [
+        "Voraussetzung: Kampfstil-Merkmal",
+        "Wenn du leichte, mittelschwere oder schwere Rüstung trägst, erhältst du einen Bonus von +1 auf die Rüstungsklasse."
+      ],
+      "details": "Wenn du leichte, mittelschwere oder schwere Rüstung trägst, erhältst du einen Bonus von +1 auf die Rüstungsklasse.",
+      "daten": {
+        "art": "Kampfstil-Talent"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Talente",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:feat/grappler",
+      "titel": "Ringer",
+      "kategorie": "talent",
+      "unterkategorie": "Allgemeines Talent",
+      "kurzfassung": [
+        "Voraussetzung: min. 4. Stufe, min. Stärke oder Geschicklichkeit 13",
+        "Attributswerterhöhung: Dein Stärke- oder dein Geschicklichkeitswert wird um 1 Punkt erhöht (auf höchstens 20).",
+        "Zuschlagen und packen: Wenn du eine Kreatur als Teil der Angriffsaktion in deinem Zug mit einem waffenlosen Angriff triffst, kannst du sowohl den Schaden…",
+        "Angriffsvorteil: Du bist bei Angriffswürfen gegen eine Kreatur, die du gepackt hältst, im Vorteil.",
+        "Flinker Ringer: Du musst keine zusätzliche Bewegung verbrauchen, wenn du eine Kreatur bewegst, die du gepackt hältst, sofern die Kreatur höchstens so groß ist…"
+      ],
+      "details": "Du erhältst folgende Vorzüge:\n\n***Attributswerterhöhung.*** Dein Stärke- oder dein Geschicklichkeitswert wird um 1 Punkt erhöht (auf höchstens 20).\n\n***Zuschlagen und packen.*** Wenn du eine Kreatur als Teil der Angriffsaktion in deinem Zug mit einem waffenlosen Angriff triffst, kannst du sowohl den Schaden bewirken als auch die Packen-Option verwenden. Du kannst diesen Vorzug nur einmal pro Zug anwenden.\n\n***Angriffsvorteil.*** Du bist bei Angriffswürfen gegen eine Kreatur, die du gepackt hältst, im Vorteil.\n\n***Flinker Ringer.*** Du musst keine zusätzliche Bewegung verbrauchen, wenn du eine Kreatur bewegst, die du gepackt hältst, sofern die Kreatur höchstens so groß ist wie du.",
+      "daten": {
+        "art": "Allgemeines Talent"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Talente",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:feat/great-weapon-fighting",
+      "titel": "Kampf mit großen Waffen",
+      "kategorie": "talent",
+      "unterkategorie": "Kampfstil-Talent",
+      "kurzfassung": [
+        "Voraussetzung: Kampfstil-Merkmal",
+        "Wenn du den Schaden eines Angriffs mit einer Nahkampfwaffe auswürfelst, die du mit beiden Händen hältst, kannst du alle Ergebnisse des Schadenswürfels von 1…",
+        "Die Waffe muss die Eigenschaft Zweihändig oder Vielseitig besitzen, damit du diesen Vorzug erhältst."
+      ],
+      "details": "Wenn du den Schaden eines Angriffs mit einer Nahkampfwaffe auswürfelst, die du mit beiden Händen hältst, kannst du alle Ergebnisse des Schadenswürfels von 1 oder 2 als 3 werten. Die Waffe muss die Eigenschaft Zweihändig oder Vielseitig besitzen, damit du diesen Vorzug erhältst.",
+      "daten": {
+        "art": "Kampfstil-Talent"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Talente",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:feat/magic-initiate",
+      "titel": "Eingeweihter der Magie",
+      "kategorie": "talent",
+      "unterkategorie": "Herkunftstalent",
+      "kurzfassung": [
+        "Zwei Zaubertricks: Du beherrschst zwei Zaubertricks deiner Wahl aus der Zauberliste des Druiden, des Klerikers oder des Magiers.",
+        "Zauber des 1. Grades: Wähle einen Zauber des 1. Grades aus derselben Zauberliste, die du für die Zaubertricks dieses Talents gewählt hast.",
+        "Zauberwechsel: Wann immer du eine neue Stufe erreichst, kannst du einen der für dieses Talent gewählten Zauber gegen einen anderen Zauber gleichen Grades aus…",
+        "Kann wiederholt werden: Du kannst dieses Talent mehr als einmal verwenden, musst aber jedes Mal eine andere Zauberliste auswählen."
+      ],
+      "details": "Du erhältst folgende Vorzüge:\n\n***Zwei Zaubertricks.*** Du beherrschst zwei Zaubertricks deiner Wahl aus der Zauberliste des Druiden, des Klerikers oder des Magiers. Dein Attribut zum Wirken der Zauber dieses Talents ist Intelligenz, Weisheit oder Charisma (wähle aus, wenn du dieses Talent auswählst).\n\n***Zauber des 1. Grades.*** Wähle einen Zauber des 1. Grades aus derselben Zauberliste, die du für die Zaubertricks dieses Talents gewählt hast. Du hast diesen Zauber stets vorbereitet. Du kannst ihn einmal wirken, ohne einen Zauberplatz zu verbrauchen, und erhältst diese Fähigkeit nach einer langen Rast zurück. Du kannst den Zauber außerdem mit jedem Zauberplatz wirken, über den du verfügst.\n\n***Zauberwechsel.*** Wann immer du eine neue Stufe erreichst, kannst du einen der für dieses Talent gewählten Zauber gegen einen anderen Zauber gleichen Grades aus der gewählten Zauberliste austauschen.\n\n***Kann wiederholt werden.*** Du kannst dieses Talent mehr als einmal verwenden, musst aber jedes Mal eine andere Zauberliste auswählen.",
+      "daten": {
+        "art": "Herkunftstalent"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Talente",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:feat/savage-attacker",
+      "titel": "Wilder Angreifer",
+      "kategorie": "talent",
+      "unterkategorie": "Herkunftstalent",
+      "kurzfassung": [
+        "Du bist darin ausgebildet, besonders schadensintensive Schläge auszuführen.",
+        "Einmal pro Zug kannst du, wenn du ein Ziel mit einer Waffe triffst, zweimal mit den Schadenswürfeln der Waffe würfeln und dir eins der Ergebnisse aussuchen."
+      ],
+      "details": "Du bist darin ausgebildet, besonders schadensintensive Schläge auszuführen. Einmal pro Zug kannst du, wenn du ein Ziel mit einer Waffe triffst, zweimal mit den Schadenswürfeln der Waffe würfeln und dir eins der Ergebnisse aussuchen.",
+      "daten": {
+        "art": "Herkunftstalent"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Talente",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:feat/skilled",
+      "titel": "Begabt",
+      "kategorie": "talent",
+      "unterkategorie": "Herkunftstalent",
+      "kurzfassung": [
+        "Du bist in drei Fertigkeiten oder Werkzeugen deiner Wahl in beliebiger Kombination geübt.",
+        "Kann wiederholt werden: Du kannst dieses Talent mehr als einmal verwenden."
+      ],
+      "details": "Du bist in drei Fertigkeiten oder Werkzeugen deiner Wahl in beliebiger Kombination geübt.\n\n***Kann wiederholt werden.*** Du kannst dieses Talent mehr als einmal verwenden.",
+      "daten": {
+        "art": "Herkunftstalent"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Talente",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:feat/two-weapon-fighting",
+      "titel": "Zwei-Waffen-Kampf",
+      "kategorie": "talent",
+      "unterkategorie": "Kampfstil-Talent",
+      "kurzfassung": [
+        "Voraussetzung: Kampfstil-Merkmal",
+        "Wenn du als Ergebnis der Eigenschaft Leicht einer Waffe einen zusätzlichen Angriff ausführst, kannst du dem Angriffsschaden deinen Attributsmodifikator…"
+      ],
+      "details": "Wenn du als Ergebnis der Eigenschaft Leicht einer Waffe einen zusätzlichen Angriff ausführst, kannst du dem Angriffsschaden deinen Attributsmodifikator hinzufügen, sofern du dies nicht ohnehin schon tust.",
+      "daten": {
+        "art": "Kampfstil-Talent"
+      },
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Talente",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    }
+  ]
+}

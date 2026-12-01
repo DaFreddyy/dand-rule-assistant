@@ -3,8 +3,14 @@
     "aliase": ["Gift", "Vergiftung"],
     "tags": ["kampf", "nachteil"],
     "mechanik": [
-      { "betrifft": "Angriffswürfe", "effekt": "Nachteil" },
-      { "betrifft": "Attributswürfe", "effekt": "Nachteil" }
+      {
+        "betrifft": "Angriffswürfe",
+        "effekt": "Nachteil"
+      },
+      {
+        "betrifft": "Attributswürfe",
+        "effekt": "Nachteil"
+      }
     ],
     "beispiele": [
       "Nach einem Spinnenbiss greift die Kämpferin mit Nachteil an, bis der Zustand endet."
@@ -36,7 +42,10 @@
         "effekt": "Nachteil",
         "bedingung": "Angreifer sichtbar"
       },
-      { "betrifft": "GES-Rettungswürfe", "effekt": "Vorteil" }
+      {
+        "betrifft": "GES-Rettungswürfe",
+        "effekt": "Vorteil"
+      }
     ]
   },
   "srd521:action/help": {
@@ -59,8 +68,14 @@
       "Endet bei Geräusch lauter als Flüstern, Entdeckung, Angriffswurf oder Zauber mit Verbalkomponente"
     ],
     "mechanik": [
-      { "betrifft": "Wurf", "effekt": "GES (Heimlichkeit) SG 15" },
-      { "betrifft": "Ergebnis", "effekt": "Zustand Unsichtbar" }
+      {
+        "betrifft": "Wurf",
+        "effekt": "GES (Heimlichkeit) SG 15"
+      },
+      {
+        "betrifft": "Ergebnis",
+        "effekt": "Zustand Unsichtbar"
+      }
     ]
   },
   "srd521:action/ready": {
@@ -121,7 +136,10 @@
       "Kein Auslöser bei Rückzug-Aktion"
     ],
     "mechanik": [
-      { "betrifft": "Kosten", "effekt": "Reaktion" },
+      {
+        "betrifft": "Kosten",
+        "effekt": "Reaktion"
+      },
       {
         "betrifft": "Auslöser",
         "effekt": "Ziel verlässt Reichweite",
@@ -144,7 +162,10 @@
         "effekt": "Konstitution",
         "bedingung": "bei jedem erlittenen Schaden"
       },
-      { "betrifft": "SG", "effekt": "max(10, ½ Schaden), höchstens 30" }
+      {
+        "betrifft": "SG",
+        "effekt": "max(10, ½ Schaden), höchstens 30"
+      }
     ],
     "beispiele": [
       "Der Magier erleidet 26 Schaden: SG 13. Bei Misserfolg endet sein Zauber."
@@ -203,10 +224,22 @@
       "Stabilisieren: Helfen-Aktion + SG-10-Weisheitswurf (Heilkunde); stabil ohne Heilung: nach 1W4 Stunden 1 TP"
     ],
     "mechanik": [
-      { "betrifft": "Erfolg", "effekt": "W20 ≥ 10" },
-      { "betrifft": "W20 = 1", "effekt": "2 Misserfolge" },
-      { "betrifft": "W20 = 20", "effekt": "1 TP zurück" },
-      { "betrifft": "Schaden bei 0 TP", "effekt": "1 Misserfolg (krit.: 2)" }
+      {
+        "betrifft": "Erfolg",
+        "effekt": "W20 ≥ 10"
+      },
+      {
+        "betrifft": "W20 = 1",
+        "effekt": "2 Misserfolge"
+      },
+      {
+        "betrifft": "W20 = 20",
+        "effekt": "1 TP zurück"
+      },
+      {
+        "betrifft": "Schaden bei 0 TP",
+        "effekt": "1 Misserfolg (krit.: 2)"
+      }
     ]
   },
   "srd521:rule/grappling": {
@@ -256,8 +289,14 @@
       "Sturz ins Wasser: Reaktion + SG-15-Wurf (GES/Akrobatik oder STÄ/Athletik) halbiert den Schaden"
     ],
     "mechanik": [
-      { "betrifft": "Schaden", "effekt": "1W6 je 3 m, max. 20W6" },
-      { "betrifft": "Zustand", "effekt": "Liegend" }
+      {
+        "betrifft": "Schaden",
+        "effekt": "1W6 je 3 m, max. 20W6"
+      },
+      {
+        "betrifft": "Zustand",
+        "effekt": "Liegend"
+      }
     ]
   },
   "srd521:rule/short-rest": {
@@ -294,5 +333,17 @@
   "srd521:rule/darkness": {
     "aliase": ["dunkel", "kein Licht"],
     "tags": ["sicht", "licht"]
+  },
+  "srd521:spell/light": {
+    "titel": "Licht"
+  },
+  "srd521:spell/fly": {
+    "aliase": ["Fliegen"]
+  },
+  "srd521:spell/jump": {
+    "aliase": ["Springen"]
+  },
+  "srd521:spell/hex": {
+    "aliase": ["Verwünschen"]
   }
 }

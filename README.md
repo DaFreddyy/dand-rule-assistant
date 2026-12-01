@@ -9,7 +9,7 @@ Jede Regel in unter 3 Sekunden finden, nur über die Tastatur, ohne Internet.
 - [docs/UMSETZUNGSPLAN.md](docs/UMSETZUNGSPLAN.md): Phasen, MVP zuerst
 - [docs/INTEGRATION.md](docs/INTEGRATION.md): Anbindung des Kampagnen-Studios (Deep Links, REST-API, Client-Code)
 - [schema/rule.schema.json](schema/rule.schema.json): JSON-Schema für Regeleinträge (gemeinsam mit dem Kampagnen-Studio genutzt)
-- [data/srd/](data/srd/): SRD 5.2.1 DE + EN (1252 Einträge je Sprache), Herkunft in [QUELLEN.md](data/srd/QUELLEN.md)
+- [data/srd/](data/srd/): SRD 5.2.1 DE + EN (1584 Einträge je Sprache, seit Dezember 2026 inkl. Klassen, Spezies, Hintergründe, Talente), Herkunft in [QUELLEN.md](data/srd/QUELLEN.md)
 
 > **Rolle seit Dezember 2026:** Das Regel-Nachschlagen ist in den [DM-Assistenten](https://github.com/DaFreddyy/dand-dm-assistant) integriert (Modul „Regeln“, `Alt+R`, `#`-Verweise, Hausregeln pro Kampagne).
 > Dieses Repo bleibt die **Datenquelle**: Import, Bereinigung, Kuratierung und Tests der Regeldaten (`tools/srd-import`, `data/srd`, `schema/`, Suchfälle).

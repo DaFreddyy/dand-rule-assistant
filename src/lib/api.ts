@@ -11,7 +11,7 @@ import { MAX_PINS, VORLAGEN, type Szene } from "./szenen";
 import type { Filter } from "./search/suche";
 import type { Kategorie, Regel, Sprache } from "./types";
 
-export const SCHEMA_VERSION = "1.1.0";
+export const SCHEMA_VERSION = "1.2.0";
 export const DEEPLINK_SCHEMA = "dndregel";
 
 export interface ApiAnfrage {
@@ -47,6 +47,9 @@ const KATEGORIEN = new Set<string>([
   "magisch",
   "waffenmeisterschaft",
   "kreatur",
+  "klasse",
+  "herkunft",
+  "talent",
   "sonstiges",
   "haus",
 ]);

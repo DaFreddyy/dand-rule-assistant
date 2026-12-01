@@ -15,12 +15,17 @@ Waffen werden über (Gruppe, Schaden, Schadensart, Meisterschaft, Kosten) zugeor
 ihre Tabellenposition (mit RK-Gegenprüfung), Waffeneigenschaften und Meisterschaften über eine feste
 Namensliste im Importer.
 
-| Datei                        | Inhalt                                                                                 | Einträge je Sprache |
-| ---------------------------- | -------------------------------------------------------------------------------------- | ------------------- |
-| `regelglossar.json`          | Zustände, Aktionen, Grundmechaniken                                                    | 154                 |
-| `zauber.json`                | alle Zauber mit Grad, Schule, Komponenten, Konzentration, Ritual, Klassen              | 338                 |
-| `ausruestung.json`           | 38 Waffen, 10 Waffeneigenschaften, 13 Rüstungen, 81 Abenteurerausrüstung, 25 Werkzeuge | 167                 |
-| `waffenmeisterschaften.json` | 8 Meisterschaften inkl. Waffenliste                                                    | 8                   |
+| Datei                        | Inhalt                                                                                                        | Einträge je Sprache |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------------- | ------------------- |
+| `regelglossar.json`          | Zustände, Aktionen, Grundmechaniken                                                                           | 154                 |
+| `zauber.json`                | alle Zauber mit Grad, Schule, Komponenten, Konzentration, Ritual, Klassen                                     | 338                 |
+| `ausruestung.json`           | 38 Waffen, 10 Waffeneigenschaften, 13 Rüstungen, 81 Abenteurerausrüstung, 25 Werkzeuge                        | 167                 |
+| `waffenmeisterschaften.json` | 8 Meisterschaften inkl. Waffenliste                                                                           | 8                   |
+| `magische_gegenstaende.json` | magische Gegenstände mit Art, Seltenheit, Einstimmung                                                         | 257                 |
+| `kreaturen.json`             | Monster und Tiere mit Werten und Aktionen                                                                     | 327                 |
+| `klassen.json`               | 12 Klassen, Klassen- und Unterklassenmerkmale, Unterklassen, Zauberlisten, Metamagie, Schauerliche Anrufungen | 302                 |
+| `herkunft.json`              | 9 Spezies, 4 Hintergründe                                                                                     | 13                  |
+| `talente.json`               | Herkunfts-, allgemeine, Kampfstil-Talente und Epische Gaben                                                   | 17                  |
 
 ## Neu importieren
 
@@ -53,3 +58,15 @@ jeweils gegengeprüft mit der anderen Sprachfassung. Außerdem: englische Silben
 - **Gepackt halten (DE)**: Der Markdown-Fassung fehlen die Unterabschnitte „Zustand Gepackt“,
   „Ein Griff pro Hand“ und „Befreien“, die im englischen Original stehen. Die kuratierte
   Kurzfassung deckt die Regeln ab; der Volltext ist unvollständig.
+
+### Charakteroptionen (Klassen, Herkunft, Talente)
+
+- Klassen werden an ihrer Gliederung (##/###) zwischen DE und EN zugeordnet. Optionen (Metamagie,
+  Schauerliche Anrufungen) und Merkmale derselben Stufe stehen je Sprache alphabetisch – sie werden
+  über gemeinsame Fachbegriffe (Zauber, Glossar), Zahlen und Textlänge gepaart; zwei Metamagie-Optionen
+  sind fest zugeordnet (`FESTE_PAARE`).
+- Zauberlisten nennen einzelne Zauber anders als die Zauberkarten der DE-Fassung („Fliegen“/„Flug“,
+  „Springen“/„Sprung“, „Verwünschen“/„Verwünschung“) – die Listennamen sind als Aliase kuratiert.
+  Die DE-Zauberkarte „Leicht“ heißt korrekt „Licht“ (so in allen Zauberlisten).
+- Die EN-Zauberlisten enthalten einige Zauber, die nicht im SRD stehen (z. B. _Friends_, _Feign Death_);
+  sie bleiben als Text ohne Verweis.

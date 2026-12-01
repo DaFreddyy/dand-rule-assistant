@@ -77,6 +77,9 @@
     "magisch",
     "waffenmeisterschaft",
     "kreatur",
+    "klasse",
+    "herkunft",
+    "talent",
     "haus",
   ];
 
@@ -934,6 +937,9 @@
     --k-waffenmeisterschaft: #ffb3d9;
     --k-magisch: #7fe0d0;
     --k-kreatur: #ffa66e;
+    --k-klasse: #f0b8ff;
+    --k-herkunft: #9fe0a0;
+    --k-talent: #ffd479;
     font-family: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
     line-height: 1.5;
     color: var(--text);
@@ -956,6 +962,9 @@
     --k-waffenmeisterschaft: #a1145f;
     --k-magisch: #00695c;
     --k-kreatur: #a33d00;
+    --k-klasse: #8a2aa8;
+    --k-herkunft: #2f7a33;
+    --k-talent: #8a5d00;
     color-scheme: light;
   }
   :global(body) {
@@ -982,6 +991,15 @@
   }
   :global(.kat-magisch) {
     color: var(--k-magisch);
+  }
+  :global(.kat-klasse) {
+    color: var(--k-klasse);
+  }
+  :global(.kat-herkunft) {
+    color: var(--k-herkunft);
+  }
+  :global(.kat-talent) {
+    color: var(--k-talent);
   }
   :global(.kat-kreatur) {
     color: var(--k-kreatur);

@@ -1,0 +1,528 @@
+{
+  "schemaVersion": "1.2.0",
+  "quelle": "srd-5.2.1",
+  "sprache": "de",
+  "eintraege": [
+    {
+      "id": "srd521:species/dragonborn",
+      "titel": "Drachenblütiger",
+      "kategorie": "herkunft",
+      "unterkategorie": "Spezies",
+      "kurzfassung": [
+        "Kreaturentyp: Humanoide",
+        "Größe: Mittelgroß (150–210 cm)",
+        "Bewegungsrate: 9 m",
+        "Drakonische Ahnen: | Drache | Schadensart | | Drache | Schadensart |",
+        "Merkmale: Drakonische Abstammung, Odemwaffe, Schadensresistenz, Dunkelsicht, Drakonischer Flug"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Kreaturentyp",
+          "effekt": "Humanoide"
+        },
+        {
+          "betrifft": "Größe",
+          "effekt": "Mittelgroß (150–210 cm)"
+        },
+        {
+          "betrifft": "Bewegungsrate",
+          "effekt": "9 m"
+        },
+        {
+          "betrifft": "Drakonische Ahnen",
+          "effekt": "| Drache | Schadensart | | Drache | Schadensart |"
+        }
+      ],
+      "details": "**Kreaturentyp:** Humanoide\n\n**Größe:** Mittelgroß (150–210 cm)\n\n**Bewegungsrate:** 9 m\n\nAls Drachenblütiger hast du diese besonderen Merkmale:\n\n***Drakonische Abstammung.*** Deine Abstammungslinie geht auf einen Drachenvorfahren zurück. Wähle die Art des Drachen aus der Tabelle „Drakonische Ahnen“ aus. Diese Entscheidung bestimmt deine Odemwaffe, deine Schadensresistenz sowie dein Erscheinungsbild.\n\n**Drakonische Ahnen**\n\n| Drache | Schadensart | | Drache | Schadensart |\n| :----- | :---------- | :-- | :----- | :---------- |\n| Blau | Blitz | | Messing | Feuer |\n| Bronze | Blitz | | Rot | Feuer |\n| Gold | Feuer | | Schwarz | Säure |\n| Grün | Gift | | Silber | Kälte |\n| Kupfer | Säure | | Weiß | Kälte |\n\n***Odemwaffe.*** Wenn du in deinem Zug die Angriffsaktion ausführst, kannst du einen der Angriffe durch ein Ausatmen magischer Energie ersetzen, die sich entweder in einem Kegel von 4,5 Metern oder in einer neun Meter langen, 1,5 Meter breiten Linie ausbreitet (wähle die Form bei jedem Einsatz aus). Jede Kreatur in diesem Bereich muss einen Geschicklichkeitsrettungswurf (SG 8 plus dein Konstitutionsmodifikator plus dein Übungsbonus) ausführen. Misslingt der Wurf, so erleidet die Kreatur 1W10 Schaden der Art, die deiner drakonischen Abstammung entspricht. Bei einem erfolgreichen Rettungswurf erleidet die Kreatur halb so viel Schaden. Dieser Schaden wird um jeweils 1W10 erhöht, wenn du die 5. (2W10), die 11. (3W10) und die 17. (4W10) Charakterstufe erreichst.\n\nDie Häufigkeit, mit der du diese Odemwaffe einsetzen kannst, entspricht deinem Übungsbonus. Du erhältst alle verbrauchten Anwendungen nach einer langen Rast zurück.\n\n***Schadensresistenz.*** Du bist gegen die Schadensart resistent, die mit deiner drakonischen Abstammung assoziiert ist.\n\n***Dunkelsicht.*** Du hast Dunkelsicht mit einer Reichweite von 18 Metern.\n\n***Drakonischer Flug.*** Wenn du die 5. Charakterstufe erreichst, kannst du drakonische Magie kanalisieren, um vorübergehend fliegen zu können. Als Bonusaktion kannst du dir geisterhafte Flügel wachsen lassen, die zehn Minuten lang erhalten bleiben, oder bis du die Flügel verwirfst (keine Aktion erforderlich) oder kampfunfähig wirst. Mit den Flügeln hast du eine Flugbewegungsrate in Höhe deiner Bewegungsrate. Das Erscheinungsbild deiner Flügel entspricht der Energie deiner Odemwaffe. Du kannst dieses Merkmal erst nach einer langen Rast erneut verwenden.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Charakterherkunft",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:species/dwarf",
+      "titel": "Zwerg",
+      "kategorie": "herkunft",
+      "unterkategorie": "Spezies",
+      "kurzfassung": [
+        "Kreaturentyp: Humanoide",
+        "Größe: Mittelgroß (120–150 cm)",
+        "Bewegungsrate: 9 m",
+        "Merkmale: Dunkelsicht, Steingespür, Zwergische Unverwüstlichkeit, Zwergische Zähigkeit"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Kreaturentyp",
+          "effekt": "Humanoide"
+        },
+        {
+          "betrifft": "Größe",
+          "effekt": "Mittelgroß (120–150 cm)"
+        },
+        {
+          "betrifft": "Bewegungsrate",
+          "effekt": "9 m"
+        }
+      ],
+      "details": "**Kreaturentyp:** Humanoide\n\n**Größe:** Mittelgroß (120–150 cm)\n\n**Bewegungsrate:** 9 m\n\nAls Zwerg hast du diese besonderen Merkmale:\n\n***Dunkelsicht.*** Du hast Dunkelsicht mit einer Reichweite von 36 Metern.\n\n***Steingespür.*** Als Bonusaktion erhältst du zehn Minuten lang Erschütterungssinn mit einer Reichweite von 18 Metern. Du musst dich auf einer steinernen Oberfläche befinden oder eine solche berühren, um den Erschütterungssinn nutzen zu können. Es kann sich um naturbelassenen oder bearbeiteten Stein handeln.\n\nDie Häufigkeit, mit der du diese Bonusaktion ausführen kannst, entspricht deinem Übungsbonus. Du erhältst alle verbrauchten Anwendungen nach einer langen Rast zurück.\n\n***Zwergische Unverwüstlichkeit.*** Du bist gegen Giftschaden resistent. Außerdem bist du bei Rettungswürfen zum Vermeiden oder Beenden des Zustands Vergiftet im Vorteil.\n\n***Zwergische Zähigkeit.*** Dein Trefferpunktemaximum wird um 1 und bei jedem Stufenaufstieg um 1 weiteren Punkt erhöht.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Charakterherkunft",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:species/elf",
+      "titel": "Elf",
+      "kategorie": "herkunft",
+      "unterkategorie": "Spezies",
+      "kurzfassung": [
+        "Kreaturentyp: Humanoide",
+        "Größe: Mittelgroß (150–180 cm)",
+        "Bewegungsrate: 9 m",
+        "Merkmale: Dunkelsicht, Elfische Abstammung, Feenblut, Scharfe Sinne, Trance"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Kreaturentyp",
+          "effekt": "Humanoide"
+        },
+        {
+          "betrifft": "Größe",
+          "effekt": "Mittelgroß (150–180 cm)"
+        },
+        {
+          "betrifft": "Bewegungsrate",
+          "effekt": "9 m"
+        }
+      ],
+      "details": "**Kreaturentyp:** Humanoide\n\n**Größe:** Mittelgroß (150–180 cm)\n\n**Bewegungsrate:** 9 m\n\nAls Elf hast du diese besonderen Merkmale:\n\n***Dunkelsicht.*** Du hast Dunkelsicht mit einer Reichweite von 18 Metern.\n\n***Elfische Abstammung.*** Du bist Teil einer Abstammungslinie, die dir übernatürliche Fähigkeiten gewährt. Wähle eine Abstammung aus der Tabelle „Elfische Abstammungen“ aus. Du erhältst durch diese Linie den Vorzug für die 1. Stufe.\n\nWenn du die 3. und 5. Charakterstufe erreichst, erlernst du einen Zauber eines höheren Grades wie in der Tabelle angegeben. Du hast diesen Zauber stets vorbereitet. Du kannst ihn einmal wirken, ohne einen Zauberplatz zu verbrauchen. Diese Fähigkeit erhältst du nach einer langen Rast zurück. Du kannst den Zauber auch mit einem beliebigen verfügbaren Zauberplatz des entsprechenden Grades wirken.\n\n## Elfische Abstammungen\n\n| Abstammung | 1. Stufe | 3. Stufe | 5. Stufe |\n| :--------- | :-------- | :------- | :------- |\n| Drow | Die Reichweite deiner Dunkelsicht ist auf 36 Meter erhöht. Außerdem kennst du den Zaubertrick Tanzende Lichter. | Feenfeuer | Dunkelheit |\n| Hochelf | Du kennst den Zaubertrick Taschenspielerei. Wann immer du eine lange Rast beendest, kannst du diesen Zaubertrick durch einen anderen Zaubertrick von der Zauberliste des Magiers ersetzen. | Magie entdecken | Nebelschritt |\n| Waldelf | Deine Bewegungsrate ist auf zehn Meter erhöht. Außerdem kennst du den Zaubertrick Druidenkunst. | Lange Schritte | Spurloses Gehen |\n\nIntelligenz, Weisheit oder Charisma ist dein Attribut zum Wirken der Zauber dieser Abstammungslinie (wähle das Attribut aus, wenn du dich für eine Linie entscheidest).\n\n***Feenblut.*** Du bist bei Rettungswürfen zum Vermeiden oder Beenden des Zustands Bezaubert im Vorteil.\n\n***Scharfe Sinne.*** Du bist in einer der Fertigkeiten Motiv erkennen, Überlebenskunst oder Wahrnehmung geübt.\n\n***Trance.*** Du musst nicht schlafen und kannst nicht magisch zum Einschlafen gebracht werden. Du kannst eine lange Rast in vier Stunden beenden, wenn du diese Stunden in tranceartiger Meditation verbringst. Dabei bleibst du bei Bewusstsein.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Charakterherkunft",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:species/gnome",
+      "titel": "Gnom",
+      "kategorie": "herkunft",
+      "unterkategorie": "Spezies",
+      "kurzfassung": [
+        "Kreaturentyp: Humanoide",
+        "Größe: Klein (90–120 cm)",
+        "Bewegungsrate: 9 m",
+        "Felsengnom.: Du kennst die Zaubertricks Ausbessern und Taschenspielerei. Außerdem kannst du zehn Minuten mit dem Zaubertrick Taschenspielerei verbringen, um…",
+        "Waldgnom.: Du kennst den Zaubertrick Einfache Illusion. Außerdem hast du den Zauber Mit Tieren sprechen stets vorbereitet. Die Anzahl der Male, die du den…",
+        "Merkmale: Dunkelsicht, Gnomische Gerissenheit, Gnomische Abstammung"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Kreaturentyp",
+          "effekt": "Humanoide"
+        },
+        {
+          "betrifft": "Größe",
+          "effekt": "Klein (90–120 cm)"
+        },
+        {
+          "betrifft": "Bewegungsrate",
+          "effekt": "9 m"
+        },
+        {
+          "betrifft": "Felsengnom.",
+          "effekt": "Du kennst die Zaubertricks Ausbessern und Taschenspielerei. Außerdem kannst du zehn Minuten mit dem Zaubertrick Taschenspielerei verbringen, um ein winziges Uhrwerkgerät (RK 5, 1 TP) zu bauen, beispielsweise ein Spielzeug, einen Anzünder oder eine Spieluhr. Bestimme die Funktion des Geräts, indem du einen Effekt von Taschenspielerei auswählst. Das Gerät erzeugt den Effekt, wann immer du – oder eine andere Kreatur – eine Bonusaktion ausführst, um es mit einer Berührung zu aktivieren. Wenn der ausgewählte Effekt Optionen aufweist, entscheidest du dich für eine dieser Optionen, wenn du das Gerät baust."
+        },
+        {
+          "betrifft": "Waldgnom.",
+          "effekt": "Du kennst den Zaubertrick Einfache Illusion. Außerdem hast du den Zauber Mit Tieren sprechen stets vorbereitet. Die Anzahl der Male, die du den Zauber ohne Zauberplatz wirken kannst, entspricht deinem Übungsbonus. Du erhältst alle verbrauchten Anwendungen nach einer langen Rast zurück. Du kannst den Zauber auch mit einem verfügbaren Zauberplatz wirken."
+        }
+      ],
+      "details": "**Kreaturentyp:** Humanoide\n\n**Größe:** Klein (90–120 cm)\n\n**Bewegungsrate:** 9 m\n\nAls Gnom hast du diese besonderen Merkmale:\n\n***Dunkelsicht.*** Du hast Dunkelsicht mit einer Reichweite von 18 Metern.\n\n***Gnomische Gerissenheit.*** Du bist bei Charisma-, Intelligenz- und Weisheitsrettungswürfen im Vorteil.\n\n***Gnomische Abstammung.*** Du bist Teil einer Abstammungslinie, die dir übernatürliche Fähigkeiten gewährt. Wähle eine der folgenden Optionen aus. Charisma, Intelligenz oder Weisheit ist dein Attribut zum Wirken der Zauber dieser Abstammungslinie (wähle das Attribut aus, wenn du dich für eine Linie entscheidest).\n\n**Felsengnom.** Du kennst die Zaubertricks Ausbessern und Taschenspielerei. Außerdem kannst du zehn Minuten mit dem Zaubertrick Taschenspielerei verbringen, um ein winziges Uhrwerkgerät (RK 5, 1 TP) zu bauen, beispielsweise ein Spielzeug, einen Anzünder oder eine Spieluhr. Bestimme die Funktion des Geräts, indem du einen Effekt von Taschenspielerei auswählst. Das Gerät erzeugt den Effekt, wann immer du – oder eine andere Kreatur – eine Bonusaktion ausführst, um es mit einer Berührung zu aktivieren. Wenn der ausgewählte Effekt Optionen aufweist, entscheidest du dich für eine dieser Optionen, wenn du das Gerät baust.\n\nBeispiel: Wenn du den Entfachen- und Löschen-Effekt des Zaubers auswählst, entscheidest du, ob das Gerät Feuer entfacht oder löscht – das Gerät tut nicht beides. Du kannst bis zu drei dieser Geräte gleichzeitig verfügbar haben. Jedes Gerät fällt entweder acht Stunden nach seiner Erschaffung oder dann auseinander, wenn du es mit einer Berührung (eine Verwenden-Aktion) zerlegst.\n\n**Waldgnom.** Du kennst den Zaubertrick Einfache Illusion. Außerdem hast du den Zauber Mit Tieren sprechen stets vorbereitet. Die Anzahl der Male, die du den Zauber ohne Zauberplatz wirken kannst, entspricht deinem Übungsbonus. Du erhältst alle verbrauchten Anwendungen nach einer langen Rast zurück. Du kannst den Zauber auch mit einem verfügbaren Zauberplatz wirken.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Charakterherkunft",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:species/goliath",
+      "titel": "Goliath",
+      "kategorie": "herkunft",
+      "unterkategorie": "Spezies",
+      "kurzfassung": [
+        "Kreaturentyp: Humanoide",
+        "Größe: Mittelgroß (210–240 cm)",
+        "Bewegungsrate: 10,5 m",
+        "Eiseskälte (Frostriese).: Wenn du ein Ziel mit einem Angriffswurf triffst und ihm Schaden zufügst, kannst du ihm zusätzlich 1W6 Kälteschaden zufügen und seine…",
+        "Felsenfestigkeit (Steinriese).: Wenn du Schaden erleidest, kannst du eine Reaktion ausführen, um mit 1W12 zu würfeln. Füge dem Ergebnis deinen…",
+        "Feuersbrunst (Feuerriese).: Wenn du ein Ziel mit einem Angriffswurf triffst und ihm Schaden zufügst, kannst du ihm zusätzlich 1W10 Feuerschaden zufügen.",
+        "Hügelsturz (Hügelriese).: Wenn du eine Kreatur von höchstens großer Größe mit einem Angriffswurf triffst und ihr Schaden zufügst, kannst du sie außerdem…",
+        "Sturmdonner (Sturmriese).: Wenn dir eine Kreatur im Abstand von bis zu 18 Metern von dir Schaden zufügt, kannst du eine Reaktion ausführen, um dieser Kreatur…"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Kreaturentyp",
+          "effekt": "Humanoide"
+        },
+        {
+          "betrifft": "Größe",
+          "effekt": "Mittelgroß (210–240 cm)"
+        },
+        {
+          "betrifft": "Bewegungsrate",
+          "effekt": "10,5 m"
+        },
+        {
+          "betrifft": "Eiseskälte (Frostriese).",
+          "effekt": "Wenn du ein Ziel mit einem Angriffswurf triffst und ihm Schaden zufügst, kannst du ihm zusätzlich 1W6 Kälteschaden zufügen und seine Bewegungsrate bis zum Beginn deines nächsten Zugs um drei Meter verringern."
+        },
+        {
+          "betrifft": "Felsenfestigkeit (Steinriese).",
+          "effekt": "Wenn du Schaden erleidest, kannst du eine Reaktion ausführen, um mit 1W12 zu würfeln. Füge dem Ergebnis deinen Konstitutionsmodifikator hinzu und ziehe die Summe vom erlittenen Schaden ab."
+        },
+        {
+          "betrifft": "Feuersbrunst (Feuerriese).",
+          "effekt": "Wenn du ein Ziel mit einem Angriffswurf triffst und ihm Schaden zufügst, kannst du ihm zusätzlich 1W10 Feuerschaden zufügen."
+        },
+        {
+          "betrifft": "Hügelsturz (Hügelriese).",
+          "effekt": "Wenn du eine Kreatur von höchstens großer Größe mit einem Angriffswurf triffst und ihr Schaden zufügst, kannst du sie außerdem umstoßen."
+        },
+        {
+          "betrifft": "Sturmdonner (Sturmriese).",
+          "effekt": "Wenn dir eine Kreatur im Abstand von bis zu 18 Metern von dir Schaden zufügt, kannst du eine Reaktion ausführen, um dieser Kreatur 1W8 Schallschaden zuzufügen."
+        },
+        {
+          "betrifft": "Wolkensprung (Wolkenriese).",
+          "effekt": "Als Bonusaktion kannst du dich auf magische Art bis zu neun Meter weit in einen freien Bereich teleportieren, den du sehen kannst."
+        }
+      ],
+      "details": "**Kreaturentyp:** Humanoide\n\n**Größe:** Mittelgroß (210–240 cm)\n\n**Bewegungsrate:** 10,5 m\n\nAls Goliath hast du diese besonderen Merkmale:\n\n***Riesische Abstammung.*** Du stammst von Riesen ab. Wähle einen der folgenden Vorzüge als übernatürliche Gabe durch deine Abstammung aus. Die Anzahl der möglichen Anwendungen dieses Vorzugs entspricht deinem Übungsbonus. Du erhältst alle verbrauchten Anwendungen nach einer langen Rast zurück.\n\n**Eiseskälte (Frostriese).** Wenn du ein Ziel mit einem Angriffswurf triffst und ihm Schaden zufügst, kannst du ihm zusätzlich 1W6 Kälteschaden zufügen und seine Bewegungsrate bis zum Beginn deines nächsten Zugs um drei Meter verringern.\n\n**Felsenfestigkeit (Steinriese).** Wenn du Schaden erleidest, kannst du eine Reaktion ausführen, um mit 1W12 zu würfeln. Füge dem Ergebnis deinen Konstitutionsmodifikator hinzu und ziehe die Summe vom erlittenen Schaden ab.\n\n**Feuersbrunst (Feuerriese).** Wenn du ein Ziel mit einem Angriffswurf triffst und ihm Schaden zufügst, kannst du ihm zusätzlich 1W10 Feuerschaden zufügen.\n\n**Hügelsturz (Hügelriese).** Wenn du eine Kreatur von höchstens großer Größe mit einem Angriffswurf triffst und ihr Schaden zufügst, kannst du sie außerdem umstoßen.\n\n**Sturmdonner (Sturmriese).** Wenn dir eine Kreatur im Abstand von bis zu 18 Metern von dir Schaden zufügt, kannst du eine Reaktion ausführen, um dieser Kreatur 1W8 Schallschaden zuzufügen.\n\n**Wolkensprung (Wolkenriese).** Als Bonusaktion kannst du dich auf magische Art bis zu neun Meter weit in einen freien Bereich teleportieren, den du sehen kannst.\n\n***Große Gestalt.*** Ab der 5. Charakterstufe kannst du deine Größe als Bonusaktion in die Kategorie Groß ändern, sofern du genügend Platz dazu hast. Diese Verwandlung bleibt zehn Minuten lang bestehen, oder bis du sie beendest (keine Aktion erforderlich). Während dieser Dauer bist du bei Stärkewürfen im Vorteil, und deine Bewegungsrate ist um drei Meter erhöht. Du kannst dieses Merkmal erst nach einer langen Rast erneut verwenden.\n\n***Kräftiger Körperbau.*** Du bist bei allen Attributswürfen zum Beenden des Zustands Gepackt im Vorteil. Außerdem gilt bei deiner Traglast die nächsthöhere Größenkategorie.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Charakterherkunft",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:species/halfling",
+      "titel": "Halbling",
+      "kategorie": "herkunft",
+      "unterkategorie": "Spezies",
+      "kurzfassung": [
+        "Kreaturentyp: Humanoide",
+        "Größe: Klein (60–90 cm)",
+        "Bewegungsrate: 9 m",
+        "Merkmale: Angeborene Verstohlenheit, Halblingsgewandtheit, Halblingsglück, Tapferkeit"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Kreaturentyp",
+          "effekt": "Humanoide"
+        },
+        {
+          "betrifft": "Größe",
+          "effekt": "Klein (60–90 cm)"
+        },
+        {
+          "betrifft": "Bewegungsrate",
+          "effekt": "9 m"
+        }
+      ],
+      "details": "**Kreaturentyp:** Humanoide\n\n**Größe:** Klein (60–90 cm)\n\n**Bewegungsrate:** 9 m\n\nAls Halbling hast du diese besonderen Merkmale:\n\n***Angeborene Verstohlenheit.*** Du kannst die Verstecken-Aktion auch dann ausführen, wenn du nur von einer Kreatur verdeckt wirst, die mindestens eine Kategorie größer ist als du.\n\n***Halblingsgewandtheit.*** Du kannst dich durch den Bereich jeder Kreatur bewegen, die mindestens eine Kategorie größer ist als du. Du kannst jedoch nicht in ihrem Bereich anhalten.\n\n***Halblingsglück.*** Wenn du bei einer W20-Prüfung eine 1 würfelst, kannst du erneut würfeln. In diesem Fall musst du das neue Ergebnis verwenden.\n\n***Tapferkeit.*** Du bist bei Rettungswürfen zum Vermeiden oder Beenden des Zustands Verängstigt im Vorteil.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Charakterherkunft",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:species/human",
+      "titel": "Mensch",
+      "kategorie": "herkunft",
+      "unterkategorie": "Spezies",
+      "kurzfassung": [
+        "Kreaturentyp: Humanoide",
+        "Größe: Mittelgroß (120–210 cm) oder klein (60–120 cm) – lege die Größe fest, wenn du diese Spezies auswählst",
+        "Bewegungsrate: 9 m",
+        "Merkmale: Einfallsreich, Geschickt, Vielseitig"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Kreaturentyp",
+          "effekt": "Humanoide"
+        },
+        {
+          "betrifft": "Größe",
+          "effekt": "Mittelgroß (120–210 cm) oder klein (60–120 cm) – lege die Größe fest, wenn du diese Spezies auswählst"
+        },
+        {
+          "betrifft": "Bewegungsrate",
+          "effekt": "9 m"
+        }
+      ],
+      "details": "**Kreaturentyp:** Humanoide\n\n**Größe:** Mittelgroß (120–210 cm) oder klein (60–120 cm) – lege die Größe fest, wenn du diese Spezies auswählst\n\n**Bewegungsrate:** 9 m\n\nAls Mensch hast du diese besonderen Merkmale:\n\n***Einfallsreich.*** Du erhältst Heldische Inspiration, wann immer du eine lange Rast beendest.\n\n***Geschickt.*** Du bist in einer Fertigkeit deiner Wahl geübt.\n\n***Vielseitig.*** Du erhältst ein Herkunftstalent deiner Wahl (siehe Talente). Begabt wird empfohlen.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Charakterherkunft",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:species/orc",
+      "titel": "Ork",
+      "kategorie": "herkunft",
+      "unterkategorie": "Spezies",
+      "kurzfassung": [
+        "Kreaturentyp: Humanoide",
+        "Größe: Mittelgroß (180–210 cm)",
+        "Bewegungsrate: 9 m",
+        "Merkmale: Adrenalinrausch, Dunkelsicht, Durchhaltevermögen"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Kreaturentyp",
+          "effekt": "Humanoide"
+        },
+        {
+          "betrifft": "Größe",
+          "effekt": "Mittelgroß (180–210 cm)"
+        },
+        {
+          "betrifft": "Bewegungsrate",
+          "effekt": "9 m"
+        }
+      ],
+      "details": "**Kreaturentyp:** Humanoide\n\n**Größe:** Mittelgroß (180–210 cm)\n\n**Bewegungsrate:** 9 m\n\nAls Ork hast du diese besonderen Merkmale:\n\n***Adrenalinrausch.*** Du kannst die Spurt-Aktion als Bonusaktion ausführen. In diesem Fall erhältst du eine Anzahl von temporären Trefferpunkten in Höhe deines Übungsbonus.\n\nDie Häufigkeit, mit der du dieses Merkmal einsetzen kannst, entspricht deinem Übungsbonus. Du erhältst alle verbrauchten Anwendungen nach einer kurzen oder langen Rast zurück.\n\n***Dunkelsicht.*** Du hast Dunkelsicht mit einer Reichweite von 36 Metern.\n\n***Durchhaltevermögen.*** Wenn deine Trefferpunkte auf 0 sinken, du aber nicht direkt stirbst, behältst du stattdessen 1 Trefferpunkt. Du kannst dieses Merkmal erst nach einer langen Rast erneut verwenden.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Charakterherkunft",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:species/tiefling",
+      "titel": "Tiefling",
+      "kategorie": "herkunft",
+      "unterkategorie": "Spezies",
+      "kurzfassung": [
+        "Kreaturentyp: Humanoide",
+        "Größe: Mittelgroß (120–210 cm) oder klein (90–120 cm) – lege die Größe fest, wenn du diese Spezies auswählst",
+        "Bewegungsrate: 9 m",
+        "Merkmale: Dunkelsicht, Unholdisches Erbe, Außerweltliche Präsenz"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Kreaturentyp",
+          "effekt": "Humanoide"
+        },
+        {
+          "betrifft": "Größe",
+          "effekt": "Mittelgroß (120–210 cm) oder klein (90–120 cm) – lege die Größe fest, wenn du diese Spezies auswählst"
+        },
+        {
+          "betrifft": "Bewegungsrate",
+          "effekt": "9 m"
+        }
+      ],
+      "details": "**Kreaturentyp:** Humanoide\n\n**Größe:** Mittelgroß (120–210 cm) oder klein (90–120 cm) – lege die Größe fest, wenn du diese Spezies auswählst\n\n**Bewegungsrate:** 9 m\n\nAls Tiefling hast du diese besonderen Merkmale:\n\n***Dunkelsicht.*** Du hast Dunkelsicht mit einer Reichweite von 18 Metern.\n\n***Unholdisches Erbe.*** Dein Erbe gewährt dir übernatürliche Fähigkeiten. Wähle ein Erbe in der Tabelle „Unholdisches Erbe“ aus. Du erhältst durch dieses Erbe den Vorzug für die 1. Stufe.\n\nWenn du die 3. und 5. Charakterstufe erreichst, erlernst du einen Zauber eines höheren Grades wie in der Tabelle angegeben. Du hast diesen Zauber stets vorbereitet. Du kannst ihn einmal wirken, ohne einen Zauberplatz zu verbrauchen. Diese Fähigkeit erhältst du nach einer langen Rast zurück. Du kannst den Zauber auch mit einem beliebigen verfügbaren Zauberplatz des entsprechenden Grades wirken.\n\nWähle eine der folgenden Optionen aus. Charisma, Intelligenz oder Weisheit ist dein Attribut zum Wirken der Zauber dieser Abstammungslinie (wähle das Attribut aus, wenn du dich für ein Erbe entscheidest).\n\n## Unholdisches Erbe\n\n| Erbe | 1. Stufe | 3. Stufe | 5. Stufe |\n| :--- | :-------- | :------- | :------- |\n| Abyssisch | Du bist gegen Giftschaden resistent. Außerdem kennst du den Zaubertrick Gift versprühen. | Strahl der Übelkeit | Person festhalten |\n| Chthonisch | Du bist gegen nekrotischen Schaden resistent. Außerdem kennst du den Zaubertrick Kalte Hand. | Falsches Leben | Schwächestrahl |\n| Infernalisch | Du bist gegen Feuerschaden resistent. Außerdem kennst du den Zaubertrick Feuerpfeil. | Höllischer Tadel | Dunkelheit |\n\n***Außerweltliche Präsenz.*** Du kennst den Zaubertrick Thaumaturgie. Wenn du ihn mit diesem Merkmal wirkst, verwendest du das gleiche Attribut zum Zauberwirken wie bei deinem Merkmal Unholdisches Erbe.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Charakterherkunft",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:background/acolyte",
+      "titel": "Akolyth",
+      "kategorie": "herkunft",
+      "unterkategorie": "Hintergrund",
+      "kurzfassung": [
+        "Attributswerte: Intelligenz, Weisheit, Charisma",
+        "Talent: Eingeweihter der Magie (Kleriker) (siehe Talente)",
+        "Fertigkeiten, in denen du geübt bist: Motiv erkennen und Religion",
+        "Übung im Umgang mit Werkzeug: Kalligrafiewerkzeug",
+        "Ausrüstung: Wähle A oder B: (A) Kalligrafiewerkzeug, Buch (Gebete), Heiliges Symbol, Pergament (10 Blätter), Robe, 8 GM; oder (B) 50 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Attributswerte",
+          "effekt": "Intelligenz, Weisheit, Charisma"
+        },
+        {
+          "betrifft": "Talent",
+          "effekt": "Eingeweihter der Magie (Kleriker) (siehe Talente)"
+        },
+        {
+          "betrifft": "Fertigkeiten, in denen du geübt bist",
+          "effekt": "Motiv erkennen und Religion"
+        },
+        {
+          "betrifft": "Übung im Umgang mit Werkzeug",
+          "effekt": "Kalligrafiewerkzeug"
+        },
+        {
+          "betrifft": "Ausrüstung",
+          "effekt": "Wähle A oder B: (A) Kalligrafiewerkzeug, Buch (Gebete), Heiliges Symbol, Pergament (10 Blätter), Robe, 8 GM; oder (B) 50 GM"
+        }
+      ],
+      "details": "**Attributswerte:** Intelligenz, Weisheit, Charisma\n\n**Talent:** Eingeweihter der Magie (Kleriker) (siehe Talente)\n\n**Fertigkeiten, in denen du geübt bist:** Motiv erkennen und Religion\n\n**Übung im Umgang mit Werkzeug:** Kalligrafiewerkzeug\n\n**Ausrüstung:** **Wähle A oder B:** (A) Kalligrafiewerkzeug, Buch (Gebete), Heiliges Symbol, Pergament (10 Blätter), Robe, 8 GM; oder (B) 50 GM",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Charakterherkunft",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:background/criminal",
+      "titel": "Krimineller",
+      "kategorie": "herkunft",
+      "unterkategorie": "Hintergrund",
+      "kurzfassung": [
+        "Attributswerte: Geschicklichkeit, Konstitution, Intelligenz",
+        "Talent: Wachsam (siehe Talente)",
+        "Fertigkeiten, in denen du geübt bist: Fingerfertigkeit und Heimlichkeit",
+        "Übung im Umgang mit Werkzeug: Diebeswerkzeug",
+        "Ausrüstung: Wähle A oder B: (A) 2 Dolche, Diebeswerkzeug, Brechstange, 2 Beutel, Reisekleidung, 16 GM; oder (B) 50 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Attributswerte",
+          "effekt": "Geschicklichkeit, Konstitution, Intelligenz"
+        },
+        {
+          "betrifft": "Talent",
+          "effekt": "Wachsam (siehe Talente)"
+        },
+        {
+          "betrifft": "Fertigkeiten, in denen du geübt bist",
+          "effekt": "Fingerfertigkeit und Heimlichkeit"
+        },
+        {
+          "betrifft": "Übung im Umgang mit Werkzeug",
+          "effekt": "Diebeswerkzeug"
+        },
+        {
+          "betrifft": "Ausrüstung",
+          "effekt": "Wähle A oder B: (A) 2 Dolche, Diebeswerkzeug, Brechstange, 2 Beutel, Reisekleidung, 16 GM; oder (B) 50 GM"
+        }
+      ],
+      "details": "**Attributswerte:** Geschicklichkeit, Konstitution, Intelligenz\n\n**Talent:** Wachsam (siehe Talente)\n\n**Fertigkeiten, in denen du geübt bist:** Fingerfertigkeit und Heimlichkeit\n\n**Übung im Umgang mit Werkzeug:** Diebeswerkzeug\n\n**Ausrüstung:** **Wähle A oder B:** (A) 2 Dolche, Diebeswerkzeug, Brechstange, 2 Beutel, Reisekleidung, 16 GM; oder (B) 50 GM",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Charakterherkunft",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:background/sage",
+      "titel": "Weiser",
+      "kategorie": "herkunft",
+      "unterkategorie": "Hintergrund",
+      "kurzfassung": [
+        "Attributswerte: Konstitution, Intelligenz, Weisheit",
+        "Talent: Eingeweihter der Magie (Magier) (siehe Talente)",
+        "Fertigkeiten, in denen du geübt bist: Arkane Kunde und Geschichte",
+        "Übung im Umgang mit Werkzeug: Kalligrafiewerkzeug",
+        "Ausrüstung: Wähle A oder B: (A) Kampfstab, Kalligrafiewerkzeug, Buch (Geschichte), Pergament (8 Blätter), Robe, 8 GM; oder (B) 50 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Attributswerte",
+          "effekt": "Konstitution, Intelligenz, Weisheit"
+        },
+        {
+          "betrifft": "Talent",
+          "effekt": "Eingeweihter der Magie (Magier) (siehe Talente)"
+        },
+        {
+          "betrifft": "Fertigkeiten, in denen du geübt bist",
+          "effekt": "Arkane Kunde und Geschichte"
+        },
+        {
+          "betrifft": "Übung im Umgang mit Werkzeug",
+          "effekt": "Kalligrafiewerkzeug"
+        },
+        {
+          "betrifft": "Ausrüstung",
+          "effekt": "Wähle A oder B: (A) Kampfstab, Kalligrafiewerkzeug, Buch (Geschichte), Pergament (8 Blätter), Robe, 8 GM; oder (B) 50 GM"
+        }
+      ],
+      "details": "**Attributswerte:** Konstitution, Intelligenz, Weisheit\n\n**Talent:** Eingeweihter der Magie (Magier) (siehe Talente)\n\n**Fertigkeiten, in denen du geübt bist:** Arkane Kunde und Geschichte\n\n**Übung im Umgang mit Werkzeug:** Kalligrafiewerkzeug\n\n**Ausrüstung:** **Wähle A oder B:** (A) Kampfstab, Kalligrafiewerkzeug, Buch (Geschichte), Pergament (8 Blätter), Robe, 8 GM; oder (B) 50 GM",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Charakterherkunft",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:background/soldier",
+      "titel": "Soldat",
+      "kategorie": "herkunft",
+      "unterkategorie": "Hintergrund",
+      "kurzfassung": [
+        "Attributswerte: Stärke, Geschicklichkeit, Konstitution",
+        "Talent: Wilder Angreifer (siehe Talente)",
+        "Fertigkeiten, in denen du geübt bist: Athletik und Einschüchtern",
+        "Übung im Umgang mit Werkzeug: Wähle eine Art von Spielset (siehe Ausrüstung)",
+        "Ausrüstung: Wähle A oder B: (A) Speer, Kurzbogen, 20 Pfeile, Spielset (wie oben), Heilerausrüstung, Köcher, Reisekleidung, 14 GM; oder (B) 50 GM"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Attributswerte",
+          "effekt": "Stärke, Geschicklichkeit, Konstitution"
+        },
+        {
+          "betrifft": "Talent",
+          "effekt": "Wilder Angreifer (siehe Talente)"
+        },
+        {
+          "betrifft": "Fertigkeiten, in denen du geübt bist",
+          "effekt": "Athletik und Einschüchtern"
+        },
+        {
+          "betrifft": "Übung im Umgang mit Werkzeug",
+          "effekt": "Wähle eine Art von Spielset (siehe Ausrüstung)"
+        },
+        {
+          "betrifft": "Ausrüstung",
+          "effekt": "Wähle A oder B: (A) Speer, Kurzbogen, 20 Pfeile, Spielset (wie oben), Heilerausrüstung, Köcher, Reisekleidung, 14 GM; oder (B) 50 GM"
+        }
+      ],
+      "details": "**Attributswerte:** Stärke, Geschicklichkeit, Konstitution\n\n**Talent:** Wilder Angreifer (siehe Talente)\n\n**Fertigkeiten, in denen du geübt bist:** Athletik und Einschüchtern\n\n**Übung im Umgang mit Werkzeug:** **Wähle eine Art von Spielset** (siehe Ausrüstung)\n\n**Ausrüstung:** **Wähle A oder B:** (A) Speer, Kurzbogen, 20 Pfeile, Spielset (wie oben), Heilerausrüstung, Köcher, Reisekleidung, 14 GM; oder (B) 50 GM",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Charakterherkunft",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    }
+  ]
+}

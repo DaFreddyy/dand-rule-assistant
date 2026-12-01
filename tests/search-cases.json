@@ -45,7 +45,16 @@
     ["drachen herbei", "srd521:spell/summon-dragon"],
     ["k: wolf", "srd521:animal/wolf"],
     ["mg: henkers", "srd521:magic/vorpal-sword"],
-    ["ausgewachsener roter", "srd521:monster/adult-red-dragon"]
+    ["ausgewachsener roter", "srd521:monster/adult-red-dragon"],
+    ["kampfrausch", "srd521:class-feature/barbarian-rage"],
+    ["wachsam", "srd521:feat/alert"],
+    ["akolyth", "srd521:background/acolyte"],
+    ["hinterhältiger angriff", "srd521:class-feature/rogue-sneak-attack"],
+    ["qualvoller strahl", "srd521:invocation/agonizing-blast"],
+    ["zauberliste magier", "srd521:spell-list/wizard"],
+    ["pfad des berserkers", "srd521:subclass/path-of-the-berserker"],
+    ["elf", "srd521:species/elf"],
+    ["barbar", "srd521:class/barbarian"]
   ],
   "en": [
     ["pois", "srd521:condition/poisoned"],
@@ -81,6 +90,15 @@
     ["summon dragon", "srd521:spell/summon-dragon"],
     ["cr: wolf", "srd521:animal/wolf"],
     ["mi: vorpal", "srd521:magic/vorpal-sword"],
-    ["adult red", "srd521:monster/adult-red-dragon"]
+    ["adult red", "srd521:monster/adult-red-dragon"],
+    ["rage", "srd521:class-feature/barbarian-rage"],
+    ["alert", "srd521:feat/alert"],
+    ["acolyte", "srd521:background/acolyte"],
+    ["sneak attack", "srd521:class-feature/rogue-sneak-attack"],
+    ["agonizing blast", "srd521:invocation/agonizing-blast"],
+    ["wizard spell list", "srd521:spell-list/wizard"],
+    ["path of the berserker", "srd521:subclass/path-of-the-berserker"],
+    ["elf", "srd521:species/elf"],
+    ["barbarian", "srd521:class/barbarian"]
   ]
 }

@@ -44,7 +44,7 @@
   "taste.filter": "Category filter 1–10",
   "taste.zoom": "Text larger/smaller/reset",
   "taste.global": "Bring app to front (anywhere)",
-  "taste.praefix": "Filter by typing: c: a: m: s: e: mi: w: cr: h:",
+  "taste.praefix": "Filter by typing: c: a: m: s: e: mi: w: cr: cl: o: f: h:",
   "pins.label": "Active scene",
   "pins.leer": "Ctrl+P pins the open rule here (max. 6)",
   "pins.anheften": "Pin",
@@ -121,5 +121,11 @@
   "update.neuer": "Version {v} is available.",
   "update.oeffnen": "Open download page",
   "update.keine": "No version has been published yet.",
-  "update.fehler": "Update check failed: {m}"
+  "update.fehler": "Update check failed: {m}",
+  "kategorie.klasse": "Class",
+  "kategorie.herkunft": "Origin",
+  "kategorie.talent": "Feat",
+  "filterchip.klasse": "Classes",
+  "filterchip.herkunft": "Origins",
+  "filterchip.talent": "Feats"
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "quelle": "srd-5.2.1",
   "sprache": "de",
   "eintraege": [
@@ -8682,6 +8682,9 @@
       "titel": "Flug",
       "kategorie": "zauber",
       "unterkategorie": "Grad 3 · Verwandlungsmagie",
+      "aliase": [
+        "Fliegen"
+      ],
       "tags": [
         "konzentration"
       ],
@@ -10932,6 +10935,9 @@
       "titel": "Verwünschung",
       "kategorie": "zauber",
       "unterkategorie": "Grad 1 · Verzauberungsmagie",
+      "aliase": [
+        "Verwünschen"
+      ],
       "tags": [
         "konzentration"
       ],
@@ -12152,6 +12158,9 @@
       "titel": "Sprung",
       "kategorie": "zauber",
       "unterkategorie": "Grad 1 · Verwandlungsmagie",
+      "aliase": [
+        "Springen"
+      ],
       "kurzfassung": [
         "Du berührst eine bereitwillige Kreatur.",
         "Für die Wirkungsdauer kann diese Kreatur in jedem ihrer Züge bis zu neun Meter weit springen, indem sie drei Meter ihrer Bewegungsrate verbraucht.",
@@ -12477,7 +12486,7 @@
     },
     {
       "id": "srd521:spell/light",
-      "titel": "Leicht",
+      "titel": "Licht",
       "kategorie": "zauber",
       "unterkategorie": "Zaubertrick · Hervorrufungsmagie",
       "kurzfassung": [

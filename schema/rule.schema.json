@@ -45,6 +45,9 @@
         "magisch",
         "waffenmeisterschaft",
         "kreatur",
+        "klasse",
+        "herkunft",
+        "talent",
         "sonstiges"
       ]
     },

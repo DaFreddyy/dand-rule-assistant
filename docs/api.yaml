@@ -27,7 +27,7 @@ paths:
               example:
                 app: dand-rule-assistant
                 version: 0.6.0
-                schemaVersion: 1.1.0
+                schemaVersion: 1.2.0
                 sprachen: [de, en]
                 uiSprache: de
                 eintraege: { de: 1253, en: 1252 }
@@ -222,6 +222,9 @@ components:
           magisch,
           waffenmeisterschaft,
           kreatur,
+          klasse,
+          herkunft,
+          talent,
           sonstiges,
           haus,
         ]
