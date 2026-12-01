@@ -1,0 +1,3168 @@
+{
+  "schemaVersion": "1.1.0",
+  "quelle": "srd-5.2.1",
+  "sprache": "de",
+  "eintraege": [
+    {
+      "id": "srd521:rule/ability-check",
+      "titel": "Attributswurf",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Ein Attributswurf ist eine W20-Prüfung, die den Einsatz von einem der sechs Attribute (oder einer bestimmten Fertigkeit, die mit einem Attribut assoziiert…"
+      ],
+      "details": "Ein Attributswurf ist eine W20-Prüfung, die den Einsatz von einem der sechs Attribute (oder einer bestimmten Fertigkeit, die mit einem Attribut assoziiert ist) repräsentiert, um eine Herausforderung zu überwinden. Siehe auch Die Spielregeln (W20-Prüfungen und Übung).",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/ability-score-and-modifier",
+      "titel": "Attributswert und -modifikator",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Eine Kreatur hat sechs Attributswerte mit entsprechenden Modifikatoren: Stärke, Geschicklichkeit, Konstitution, Intelligenz, Weisheit und Charisma.",
+        "Füge den Modifikator hinzu, wenn du eine W20-Prüfung mit dem jeweiligen Attribut ausführst oder von einer Regel aufgefordert wirst, ihn hinzuzufügen."
+      ],
+      "details": "Eine Kreatur hat sechs Attributswerte mit entsprechenden Modifikatoren: Stärke, Geschicklichkeit, Konstitution, Intelligenz, Weisheit und Charisma. Füge den Modifikator hinzu, wenn du eine W20-Prüfung mit dem jeweiligen Attribut ausführst oder von einer Regel aufgefordert wirst, ihn hinzuzufügen. Siehe auch Die Spielregeln (Die sechs Attribute).",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/action",
+      "titel": "Aktion",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "In deinem Zug kannst du eine Aktion ausführen.",
+        "Wähle aus, ob du eine der Aktionen unten oder eine der besonderen Aktionen ausführst, die deine Merkmale dir gewähren."
+      ],
+      "details": "In deinem Zug kannst du eine Aktion ausführen. Wähle aus, ob du eine der Aktionen unten oder eine der besonderen Aktionen ausführst, die deine Merkmale dir gewähren. Siehe auch Die Spielregeln (Aktionen). Diese Aktionen sind anderswo in diesem Glossar definiert:\n\nAngriff, Ausweichen, Beeinflussen, Helfen, Magie wirken, Rückzug, Spurt, Studieren, Suchen, Verstecken, Verwenden, Vorbereiten",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/advantage",
+      "titel": "Vorteil",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Wenn du bei einer W20-Prüfung im Vorteil bist, würfle mit zwei W20 und verwende das höhere Ergebnis.",
+        "Für einen Würfelwurf kann nur jeweils ein Vorteil gelten."
+      ],
+      "details": "Wenn du bei einer W20-Prüfung im Vorteil bist, würfle mit zwei W20 und verwende das höhere Ergebnis. Für einen Würfelwurf kann nur jeweils ein Vorteil gelten. Vorteil und Nachteil, die für denselben Wurf gelten, heben einander auf. Siehe auch Die Spielregeln (W20-Prüfungen).",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/adventure",
+      "titel": "Abenteuer",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Ein Abenteuer ist eine Serie von Begegnungen.",
+        "Aus den beim Durchspielen erlebten Geschehnissen entwickelt sich eine Geschichte."
+      ],
+      "details": "Ein Abenteuer ist eine Serie von Begegnungen. Aus den beim Durchspielen erlebten Geschehnissen entwickelt sich eine Geschichte. Siehe auch Begegnung.",
+      "verweise": [
+        "srd521:rule/encounter"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/alignment",
+      "titel": "Gesinnung",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Die Gesinnung einer Kreatur beschreibt ihre grundsätzlichen ethischen Ansichten und Ideale.",
+        "Sie ist eine Kombination aus zwei Faktoren: der moralischen Haltung (gut, böse, neutral) und der Einstellung zum Gesetz (rechtschaffen, chaotisch, neutral)."
+      ],
+      "details": "Die Gesinnung einer Kreatur beschreibt ihre grundsätzlichen ethischen Ansichten und Ideale. Sie ist eine Kombination aus zwei Faktoren: der moralischen Haltung (gut, böse, neutral) und der Einstellung zum Gesetz (rechtschaffen, chaotisch, neutral). Diese Faktoren erlauben neun mögliche Kombinationen, beispielsweise rechtschaffen gut oder neutral böse. Siehe auch Charaktererstellung (Deinen Charakter erstellen).",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/ally",
+      "titel": "Verbündeter",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Eine Kreatur ist dein Verbündeter, wenn sie Mitglied deiner Abenteurergruppe oder dein Freund ist, im Kampf auf deiner Seite steht oder von den Regeln oder…"
+      ],
+      "details": "Eine Kreatur ist dein Verbündeter, wenn sie Mitglied deiner Abenteurergruppe oder dein Freund ist, im Kampf auf deiner Seite steht oder von den Regeln oder vom SL als dein Verbündeter bestimmt wurde.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/area-of-effect",
+      "titel": "Wirkungsbereich",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "In den Beschreibungen vieler Zauber und anderer Merkmale ist ein Wirkungsbereich angegeben, der üblicherweise eine von sechs Formen annimmt.",
+        "Diese Formen sind ebenfalls in diesem Glossar definiert: Ausströmung, Kegel, Kugel, Linie, Würfel, Zylinder."
+      ],
+      "details": "In den Beschreibungen vieler Zauber und anderer Merkmale ist ein Wirkungsbereich angegeben, der üblicherweise eine von sechs Formen annimmt. Diese Formen sind ebenfalls in diesem Glossar definiert: Ausströmung, Kegel, Kugel, Linie, Würfel, Zylinder.\n\nJeder Wirkungsbereich hat einen Ursprungspunkt – jenen Ort, von dem der Effekt des Zaubers ausgeht. Die Regeln der jeweiligen Form legen fest, wo sich der Ursprungspunkt befindet. Wenn alle geraden Linien vom Ursprungspunkt zu einem bestimmten Ort im Wirkungsbereich blockiert sind, ist dieser Ort nicht im Wirkungsbereich enthalten. Ein Hindernis muss vollständige Deckung bieten, um eine Linie zu blockieren. Siehe auch Deckung.\n\nPlatziert der Wirker eines Wirkungsbereichs diesen an einem Punkt, den er nicht sehen kann, und liegt zwischen ihm und diesem Punkt ein Hindernis wie eine Mauer, so wird der Ursprungspunkt des Wirkungsbereichs auf der dem Wirker zugewandten Seite des Hindernisses platziert.",
+      "verweise": [
+        "srd521:rule/cover"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/armor-class",
+      "titel": "Rüstungsklasse",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Die Rüstungsklasse (RK) ist der Zielwert eines Angriffswurfs.",
+        "Die RK repräsentiert, wie schwierig es ist, ein Ziel zu treffen."
+      ],
+      "details": "Die Rüstungsklasse (RK) ist der Zielwert eines Angriffswurfs. Die RK repräsentiert, wie schwierig es ist, ein Ziel zu treffen.\n\nDeine Basis-RK berechnet sich aus 10 plus deinem Geschicklichkeitsmodifikator. Wenn eine Regel dir eine andere Berechnung der Basis-RK gibt, wählst du aus, welche Berechnung du nutzen willst. Du kannst nicht mehr als eine verwenden. Siehe auch Angriffswurf.",
+      "verweise": [
+        "srd521:rule/attack-roll"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/armor-training",
+      "titel": "Rüstungsvertrautheit",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Rüstungsvertrautheit erlaubt dir, Rüstung einer bestimmten Kategorie zu tragen, ohne die folgenden Nachteile zu erleiden: Wenn du leichte, mittelschwere oder…",
+        "Wenn du einen Schild führst, mit dem du nicht vertraut bist, kannst du seinen Rüstungsklassenbonus nicht nutzen."
+      ],
+      "details": "Rüstungsvertrautheit erlaubt dir, Rüstung einer bestimmten Kategorie zu tragen, ohne die folgenden Nachteile zu erleiden: Wenn du leichte, mittelschwere oder schwere Rüstung trägst, mit der du nicht vertraut bist, so bist du bei jeder W20-Prüfung im Nachteil, die Stärke oder Geschicklichkeit einbezieht, und du kannst keine Zauber wirken. Wenn du einen Schild führst, mit dem du nicht vertraut bist, kannst du seinen Rüstungsklassenbonus nicht nutzen. Siehe auch Nachteil und Ausrüstung (Rüstung).",
+      "verweise": [
+        "srd521:rule/disadvantage"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/attack-roll",
+      "titel": "Angriffswurf",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Ein Angriffswurf ist eine W20-Prüfung, die einen Angriff mit einer Waffe, einen waffenlosen Angriff oder einen Zauberangriff repräsentiert."
+      ],
+      "details": "Ein Angriffswurf ist eine W20-Prüfung, die einen Angriff mit einer Waffe, einen waffenlosen Angriff oder einen Zauberangriff repräsentiert. Siehe auch Die Spielregeln (W20-Prüfungen).",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:action/attack",
+      "titel": "Angriff",
+      "kategorie": "aktion",
+      "unterkategorie": "Aktion",
+      "kurzfassung": [
+        "Wenn du die Angriffsaktion ausführst, kannst du einen Angriffswurf mit einer Waffe oder einem waffenlosen Angriff ausführen.",
+        "Waffen an- und ablegen: Wenn du einen Angriff ausführst, kannst du als Teil dieser Aktion eine Waffe an- oder ablegen.",
+        "Bewegung zwischen Angriffen: Wenn du dich in deinem Zug bewegst und ein Merkmal wie Zusätzlicher Angriff hast, das dir mehr als einen Angriff als Teil der…"
+      ],
+      "details": "Wenn du die Angriffsaktion ausführst, kannst du einen Angriffswurf mit einer Waffe oder einem waffenlosen Angriff ausführen.\n\n**Waffen an- und ablegen.** Wenn du einen Angriff ausführst, kannst du als Teil dieser Aktion eine Waffe an- oder ablegen. Tu dies entweder vor oder nach dem Angriff. Wenn du eine Waffe vor dem Angriff anlegst, musst du sie bei diesem Angriff nicht zwangsläufig verwenden. Zum Anlegen einer Waffe gehört es, sie aus einer Scheide zu ziehen oder sie aufzuheben. Zum Ablegen einer Waffe gehört es, sie in eine Scheide zu stecken, sie zu verstauen oder fallenzulassen.\n\n**Bewegung zwischen Angriffen.** Wenn du dich in deinem Zug bewegst und ein Merkmal wie Zusätzlicher Angriff hast, das dir mehr als einen Angriff als Teil der Angriffsaktion gewährt, kannst du die Bewegung teilweise oder ganz nutzen, um dich zwischen deinen Angriffen zu bewegen.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/attitude",
+      "titel": "Haltung",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Monster haben Spielercharakteren gegenüber eine anfängliche Haltung: Sie können ihnen gegenüber freundlich gesinnt, feindlich gesinnt oder gleichgültig sein."
+      ],
+      "details": "Monster haben Spielercharakteren gegenüber eine anfängliche Haltung: Sie können ihnen gegenüber freundlich gesinnt, feindlich gesinnt oder gleichgültig sein. Siehe auch [[Feindlich_gesinnt_[Haltung]|Feindlich gesinnt]], [[Freundlich_gesinnt_[Haltung]|Freundlich gesinnt]], [[Gleichgültig_[Haltung]|Gleichgültig]] und [[Beeinflussen_[Aktion]|Beeinflussen]].",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/attunement",
+      "titel": "Einstimmung",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Manche magischen Gegenstände erfordern, dass eine bestimmte Bindung an sie hergestellt wird, ehe ihre magischen Eigenschaften genutzt werden können: Dies ist…",
+        "Eine Kreatur kann auf höchstens drei magische Gegenstände zugleich eingestimmt sein."
+      ],
+      "details": "Manche magischen Gegenstände erfordern, dass eine bestimmte Bindung an sie hergestellt wird, ehe ihre magischen Eigenschaften genutzt werden können: Dies ist die sogenannte Einstimmung. Eine Kreatur kann auf höchstens drei magische Gegenstände zugleich eingestimmt sein. Siehe auch Ausrüstung (Magische Gegenstände).",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:condition/blinded",
+      "titel": "Blind",
+      "kategorie": "zustand",
+      "unterkategorie": "Zustand",
+      "kurzfassung": [
+        "Nicht sehfähig: Eine blinde Kreatur kann nicht sehen, und jeder Attributswurf, der Sicht erfordert, misslingt automatisch.",
+        "Beeinträchtigte Angriffe: Angriffswürfe gegen dich sind im Vorteil, und deine Angriffswürfe sind im Nachteil."
+      ],
+      "details": "Wenn du den Zustand Blind hast, wirken folgende Effekte auf dich:\n\n**Nicht sehfähig.** Eine blinde Kreatur kann nicht sehen, und jeder Attributswurf, der Sicht erfordert, misslingt automatisch.\n\n**Beeinträchtigte Angriffe.** Angriffswürfe gegen dich sind im Vorteil, und deine Angriffswürfe sind im Nachteil.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/blindsight",
+      "titel": "Blindsicht",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Blindsicht erlaubt dir, auf eine bestimmte Reichweite zu sehen, ohne physische Sicht zu benötigen.",
+        "Auf diese Reichweite kannst du auch bei Dunkelheit oder im Zustand Blind alles sehen, was sich nicht in vollständiger Deckung befindet."
+      ],
+      "details": "Blindsicht erlaubt dir, auf eine bestimmte Reichweite zu sehen, ohne physische Sicht zu benötigen. Auf diese Reichweite kannst du auch bei Dunkelheit oder im Zustand Blind alles sehen, was sich nicht in vollständiger Deckung befindet. Du kannst sogar Kreaturen und Gegenstände mit dem Zustand Unsichtbar sehen.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/bloodied",
+      "titel": "Blutig",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Eine Kreatur ist blutig, solange sie höchstens die Hälfte ihrer Trefferpunkte hat."
+      ],
+      "details": "Eine Kreatur ist blutig, solange sie höchstens die Hälfte ihrer Trefferpunkte hat.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/bonus-action",
+      "titel": "Bonusaktion",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Eine Bonusaktion ist eine besondere Aktion, die du im selben Zug ausführen kannst, in dem du auch eine Aktion ausführst.",
+        "Du kannst höchstens eine Bonusaktion pro Zug ausführen, und dies nur dann, wenn eine Regel es ausdrücklich besagt."
+      ],
+      "details": "Eine Bonusaktion ist eine besondere Aktion, die du im selben Zug ausführen kannst, in dem du auch eine Aktion ausführst. Du kannst höchstens eine Bonusaktion pro Zug ausführen, und dies nur dann, wenn eine Regel es ausdrücklich besagt. Siehe auch Die Spielregeln (Aktionen).",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/breaking-objects",
+      "titel": "Gegenstände zerstören",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Gegenstände können durch Angriffe und manche Zauber beschädigt werden.",
+        "Rüstungsklasse: In der Tabelle „Rüstungsklasse eines Gegenstands\" findest du RK-Vorschläge für verschiedene Materialien.",
+        "Rüstungsklasse eines Gegenstands",
+        "Trefferpunkte: Ein Gegenstand wird zerstört, wenn seine Trefferpunkte auf 0 sinken.",
+        "Trefferpunkte eines Gegenstands",
+        "Schadensarten und Gegenstände: Gegenstände sind immer gegen Gift und psychischen Schaden immun."
+      ],
+      "details": "Gegenstände können durch Angriffe und manche Zauber beschädigt werden. Dabei gelten die Regeln unten. Wenn ein Gegenstand besonders empfindlich ist, kann der SL einer Kreatur gestatten, ihn mit der Angriffs- oder Verwenden-Aktion automatisch zu zerstören.\n\n**Rüstungsklasse.** In der Tabelle „Rüstungsklasse eines Gegenstands\" findest du RK-Vorschläge für verschiedene Materialien.\n\n**Rüstungsklasse eines Gegenstands**\n\n| RK | Material |\n|---|---|\n| 11 | Papier, Seil, Stoff |\n| 13 | Eis, Glas, Kristall |\n| 15 | Holz |\n| 17 | Stein |\n| 19 | Eisen, Stahl |\n| 21 | Mithral |\n| 23 | Adamant |\n\n**Trefferpunkte.** Ein Gegenstand wird zerstört, wenn seine Trefferpunkte auf 0 sinken. In der Tabelle „Trefferpunkte eines Gegenstands\" findest du Vorschläge für die Trefferpunkte zerbrechlicher sowie stabiler Gegenstände von höchstens großer Größe. Wenn du die Trefferpunkte eines riesigen oder gigantischen Gegenstands nachverfolgen willst, unterteile den Gegenstand in Abschnitte von höchstens großer Größe und verfolge deren Trefferpunkte jeweils separat. Der SL bestimmt, ob das Zerstören eines Teils von einem Gegenstand den gesamten Gegenstand einstürzen lässt.\n\n**Trefferpunkte eines Gegenstands**\n\n| Größe | Zerbrechlich | Stabil |\n|---|---|---|\n| Winzig (Flasche, Schloss) | 2 (1W4) | 5 (2W4) |\n| Klein (Laute, Truhe) | 3 (1W6) | 10 (3W6) |\n| Mittelgroß (Fass, Kronleuchter) | 4 (1W8) | 18 (4W8) |\n| Groß (Esstisch, Karren) | 5 (1W10) | 27 (5W10) |\n\n**Schadensarten und Gegenstände.** Gegenstände sind immer gegen Gift und psychischen Schaden immun. Der SL könnte entscheiden, dass manche Schadensarten bei einem Gegenstand besonders effektiv oder ineffektiv sind. Beispielsweise eignet sich Wuchtschaden gut, um Gegenstände zu zerschmettern, jedoch schlecht, um etwas zu zerschneiden. Gegenstände aus Papier oder Stoff könnten anfällig für Feuerschaden sein.\n\n**Schadensschwellenwert.** Große Gegenstände wie Burgmauern haben oft zusätzliche Widerstandskraft, die von einem Schadensschwellenwert repräsentiert wird. Siehe auch Schadensschwellenwert.\n\n**Keine Attributswerte.** Gegenstände haben keine Attributswerte, es sei denn, eine Regel weist ihnen solche Werte zu. Ohne Attributswerte kann ein Gegenstand keine Attributswürfe ausführen, und er scheitert bei allen Rettungswürfen.",
+      "verweise": [
+        "srd521:rule/damage-threshold"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/bright-light",
+      "titel": "Helles Licht",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Eine normale Beleuchtung gilt als helles Licht."
+      ],
+      "details": "Eine normale Beleuchtung gilt als helles Licht. Siehe auch Die Spielregeln (Erkundung).",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:hazard/burning",
+      "titel": "Brand",
+      "kategorie": "mechanik",
+      "unterkategorie": "Gefahr",
+      "kurzfassung": [
+        "Brennende Kreaturen und Gegenstände erleiden zu Beginn jedes ihrer Züge 1W4 Feuerschaden.",
+        "Du kannst dich als Aktion selbst löschen, indem du dir den Zustand Liegend gibst und dich auf dem Boden rollst."
+      ],
+      "details": "Brennende Kreaturen und Gegenstände erleiden zu Beginn jedes ihrer Züge 1W4 Feuerschaden. Du kannst dich als Aktion selbst löschen, indem du dir den Zustand Liegend gibst und dich auf dem Boden rollst. Das Feuer erlischt auch, wenn es erstickt oder durch Wasser gelöscht wird.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/burrow-speed",
+      "titel": "Grabbewegungsrate",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Kreaturen mit Grabbewegungsrate können ihre Bewegung ganz oder teilweise verwenden, um sich durch Sand, Erde, Schlamm oder Eis zu bewegen.",
+        "Sie können sich nicht durch massives Gestein graben, sofern sie nicht über ein Merkmal verfügen, das ihnen dies gestattet."
+      ],
+      "details": "Kreaturen mit Grabbewegungsrate können ihre Bewegung ganz oder teilweise verwenden, um sich durch Sand, Erde, Schlamm oder Eis zu bewegen. Sie können sich nicht durch massives Gestein graben, sofern sie nicht über ein Merkmal verfügen, das ihnen dies gestattet. Siehe auch Bewegungsrate.",
+      "verweise": [
+        "srd521:rule/speed"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/campaign",
+      "titel": "Kampagne",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Eine Kampagne besteht aus einer Reihe einzelner Abenteuer."
+      ],
+      "details": "Eine Kampagne besteht aus einer Reihe einzelner Abenteuer. Siehe auch Abenteuer.",
+      "verweise": [
+        "srd521:rule/adventure"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/cantrip",
+      "titel": "Zaubertrick",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Ein Zaubertrick ist ein Zauber des 0.",
+        "Grades, der gewirkt werden kann, ohne einen Zauberplatz zu verbrauchen."
+      ],
+      "details": "Ein Zaubertrick ist ein Zauber des 0. Grades, der gewirkt werden kann, ohne einen Zauberplatz zu verbrauchen. Siehe auch Zauber.",
+      "verweise": [
+        "srd521:rule/spell"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/carrying-capacity",
+      "titel": "Traglast",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Deine Größe und dein Stärkewert bestimmen das maximale Gewicht in Kilogramm, das du tragen kannst, wie in der Tabelle „Traglast\" dargestellt.",
+        "Traglast"
+      ],
+      "details": "Deine Größe und dein Stärkewert bestimmen das maximale Gewicht in Kilogramm, das du tragen kannst, wie in der Tabelle „Traglast\" dargestellt. In der Tabelle ist außerdem aufgeführt, welches Gewicht du höchstens ziehen, anheben und schieben kannst.\n\nWenn du ein Gewicht ziehst, anhebst oder schiebst, das deine Traglast überschreitet, beträgt deine Bewegungsrate höchstens 1,5 Meter.\n\n**Traglast**\n\n| Kreaturengröße | Tragen | Anheben/Schieben/Ziehen |\n|---|---|---|\n| Winzig | Stä. × 3,75 kg | Stä. × 7,5 kg |\n| Klein/Mittelgroß | Stä. × 7,5 kg | Stä. × 15 kg |\n| Groß | Stä. × 15 kg | Stä. × 30 kg |\n| Riesig | Stä. × 30 kg | Stä. × 60 kg |\n| Gigantisch | Stä. × 60 kg | Stä. × 120 kg |",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/challenge-rating",
+      "titel": "Herausforderungsgrad",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Der Herausforderungsgrad (HG) fasst zusammen, wie gefährlich ein Monster für eine Gruppe von vier Spielercharakteren ist.",
+        "Vergleiche den HG des Monsters mit der Stufe der Charaktere."
+      ],
+      "details": "Der Herausforderungsgrad (HG) fasst zusammen, wie gefährlich ein Monster für eine Gruppe von vier Spielercharakteren ist. Vergleiche den HG des Monsters mit der Stufe der Charaktere. Ist der HG höher, so ist das Monster wahrscheinlich eine Bedrohung. Ist der HG niedriger, so ist das Monster wahrscheinlich keine große Bedrohung. Die Umstände und die Anzahl der Spielercharaktere haben erheblichen Einfluss darauf, wie gefährlich ein Monster im Spiel tatsächlich ist. Der Abschnitt „Werkzeugkasten fürs Spiel\" („Kampfbegegnungen\") enthält Ratschläge für den SL, wie der HG beim Planen möglicher Kampfbegegnungen zu verwenden ist. Siehe auch Wertekasten.",
+      "verweise": [
+        "srd521:rule/stat-block"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/character-sheet",
+      "titel": "Charakterbogen",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Ein Charakterbogen ist ein Blatt Papier oder ein digitales Dokument, mit dem du die Daten deines Charakters nachverfolgst."
+      ],
+      "details": "Ein Charakterbogen ist ein Blatt Papier oder ein digitales Dokument, mit dem du die Daten deines Charakters nachverfolgst. Siehe auch Charaktererstellung.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:condition/charmed",
+      "titel": "Bezaubert",
+      "kategorie": "zustand",
+      "unterkategorie": "Zustand",
+      "kurzfassung": [
+        "Kein Schaden am Zauberwirker: Du kannst den Zauberwirker weder angreifen noch als Ziel schädigender Fähigkeiten und magischer Effekte auswählen.",
+        "Sozialer Vorteil: Der Zauberwirker ist bei Attributswürfen, die soziale Interaktionen mit dir betreffen, im Vorteil."
+      ],
+      "details": "Wenn du den Zustand Bezaubert hast, wirken folgende Effekte auf dich:\n\n**Kein Schaden am Zauberwirker.** Du kannst den Zauberwirker weder angreifen noch als Ziel schädigender Fähigkeiten und magischer Effekte auswählen.\n\n**Sozialer Vorteil.** Der Zauberwirker ist bei Attributswürfen, die soziale Interaktionen mit dir betreffen, im Vorteil.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/climb-speed",
+      "titel": "Kletterbewegungsrate",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Du kannst eine Kletterbewegungsrate anstatt der normalen Bewegungsrate verwenden, um dich an vertikalen Oberflächen zu bewegen, ohne die zusätzliche Bewegung…"
+      ],
+      "details": "Du kannst eine Kletterbewegungsrate anstatt der normalen Bewegungsrate verwenden, um dich an vertikalen Oberflächen zu bewegen, ohne die zusätzliche Bewegung zu benötigen, die beim Klettern normalerweise anfällt. Siehe auch Bewegungsrate und Klettern.",
+      "verweise": [
+        "srd521:rule/speed",
+        "srd521:rule/climbing"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/climbing",
+      "titel": "Klettern",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Beim Klettern kostet dich jeder Meter, den du zurücklegst, einen zusätzlichen Meter Bewegungsrate (zwei zusätzliche Meter in schwierigem Gelände).",
+        "Du kannst diese zusätzlichen Kosten ignorieren, wenn du über eine Kletterbewegungsrate verfügst und sie beim Klettern verwendest."
+      ],
+      "details": "Beim Klettern kostet dich jeder Meter, den du zurücklegst, einen zusätzlichen Meter Bewegungsrate (zwei zusätzliche Meter in schwierigem Gelände). Du kannst diese zusätzlichen Kosten ignorieren, wenn du über eine Kletterbewegungsrate verfügst und sie beim Klettern verwendest.\n\nNach Ermessen des SL kann das Klettern an rutschigen Oberflächen oder solchen mit wenigen Griffmöglichkeiten einen erfolgreichen SG-15-Stärkewurf (Athletik) erfordern.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/concentration",
+      "titel": "Konzentration",
+      "kategorie": "mechanik",
+      "aliase": [
+        "Konzentrationswurf",
+        "Konzentration halten"
+      ],
+      "tags": [
+        "zauber",
+        "rettungswurf",
+        "kampf"
+      ],
+      "kurzfassung": [
+        "Nur ein Konzentrationseffekt gleichzeitig – ein neuer beendet den alten",
+        "Bei Schaden: Konstitutionsrettungswurf, SG 10 oder halber Schaden (abgerundet), höherer Wert, maximal SG 30",
+        "Endet, wenn du kampfunfähig wirst oder stirbst",
+        "Kann jederzeit ohne Aktion beendet werden"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Rettungswurf",
+          "effekt": "Konstitution",
+          "bedingung": "bei jedem erlittenen Schaden"
+        },
+        {
+          "betrifft": "SG",
+          "effekt": "max(10, ½ Schaden), höchstens 30"
+        }
+      ],
+      "beispiele": [
+        "Der Magier erleidet 26 Schaden: SG 13. Bei Misserfolg endet sein Zauber."
+      ],
+      "details": "Manche Zauber und andere Effekte erfordern Konzentration, um aktiv zu bleiben. Dies ist in ihrer Beschreibung angegeben. Wenn der Wirker des Effekts seine Konzentration verliert, endet der Effekt. Hat der Effekt eine maximale Wirkungsdauer, so ist in der Beschreibung des Effekts angegeben, wie lange der Wirker sich auf ihn konzentrieren kann: „Bis zu 1 Minute\", „1 Stunde\" oder eine andere Dauer. Der Wirker kann seine Konzentration jederzeit beenden – dazu ist keine Aktion erforderlich. Folgende Faktoren stören oder beenden die Konzentration:\n\n**Weiterer Effekt, der Konzentration erfordert.** Du verlierst die Konzentration auf einen Effekt, sobald du einen Zauber oder einen sonstigen Effekt wirkst, der ebenfalls Konzentration erfordert.\n\n**Schaden.** Wenn du Schaden erleidest, musst du einen Konstitutionsrettungswurf bestehen, um die Konzentration aufrechtzuerhalten. Der SG beträgt 10 oder die Hälfte des erlittenen Schadens (abgerundet), je nachdem, welcher Wert höher ist. Er kann höchstens 30 betragen.\n\n**Kampfunfähig oder tot.** Deine Konzentration endet, wenn du kampfunfähig wirst oder stirbst.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/condition",
+      "titel": "Zustand",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Ein Zustand ist ein vorübergehender Spielstatus.",
+        "In der Definition des Zustands ist angegeben, wie er auf die betroffene Kreatur wirkt."
+      ],
+      "details": "Ein Zustand ist ein vorübergehender Spielstatus. In der Definition des Zustands ist angegeben, wie er auf die betroffene Kreatur wirkt. Verschiedene Regeln definieren, wie ein Zustand beendet werden kann. In diesem Glossar werden folgende Zustände definiert: Betäubt, Bewusstlos, Bezaubert, Blind, Erschöpft, Festgesetzt, Gelähmt, Gepackt, Kampfunfähig, Liegend, Taub, Unsichtbar, Verängstigt, Vergiftet, Versteinert.\n\nEin Zustand kann sich nicht auf sich selbst addieren: Entweder hat eine Kreatur einen bestimmten Zustand, oder sie hat ihn nicht. Die einzige Ausnahme dieser Regel ist der Zustand Erschöpft.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:area/cone",
+      "titel": "Kegel",
+      "kategorie": "mechanik",
+      "unterkategorie": "Wirkungsbereich",
+      "kurzfassung": [
+        "Ein Kegel ist ein Wirkungsbereich, der von einem Ursprungspunkt in geraden Linien in einer Richtung nach Wahl des Wirkers ausgeht.",
+        "Die Breite eines Kegels an einem beliebigen Punkt auf seiner Länge entspricht dem Abstand dieses Punkts vom Ursprungspunkt."
+      ],
+      "details": "Ein Kegel ist ein Wirkungsbereich, der von einem Ursprungspunkt in geraden Linien in einer Richtung nach Wahl des Wirkers ausgeht. Die Breite eines Kegels an einem beliebigen Punkt auf seiner Länge entspricht dem Abstand dieses Punkts vom Ursprungspunkt. Beispiel: Ein Kegel ist an einem Punkt auf seiner Länge, der 4,5 Meter vom Ursprungspunkt entfernt liegt, 4,5 Meter breit. Der Effekt, der den Kegel erzeugt, definiert dessen maximale Länge.\n\nDer Ursprungspunkt eines Kegels ist nicht im Wirkungsbereich enthalten, es sei denn, der Wirker beschließt dies.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/cover",
+      "titel": "Deckung",
+      "kategorie": "mechanik",
+      "aliase": [
+        "Teildeckung",
+        "halbe Deckung",
+        "Dreivierteldeckung",
+        "vollständige Deckung",
+        "volle Deckung"
+      ],
+      "tags": [
+        "kampf",
+        "rk",
+        "fernkampf"
+      ],
+      "kurzfassung": [
+        "Teildeckung: +2 auf RK und Geschicklichkeitsrettungswürfe",
+        "Dreivierteldeckung: +5 auf RK und Geschicklichkeitsrettungswürfe",
+        "Vollständige Deckung: Ziel kann nicht direkt anvisiert werden",
+        "Mehrere Deckungen: nur die mit dem höchsten Schutz zählt"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "RK & GES-Rettungswürfe",
+          "effekt": "+2",
+          "bedingung": "Teildeckung"
+        },
+        {
+          "betrifft": "RK & GES-Rettungswürfe",
+          "effekt": "+5",
+          "bedingung": "Dreivierteldeckung"
+        },
+        {
+          "betrifft": "Anvisieren",
+          "effekt": "unmöglich",
+          "bedingung": "vollständige Deckung"
+        }
+      ],
+      "beispiele": [
+        "Ein Goblin hinter einer niedrigen Mauer hat Teildeckung: RK 15 wird zu 17."
+      ],
+      "details": "Deckung bietet einem Ziel dahinter ein gewisses Maß an Schutz. Es gibt drei Deckungsgrade, von denen jeder dem Ziel einen anderen Vorzug bietet: Teildeckung (Bonus von +2 auf RK und Geschicklichkeitsrettungswürfe), Dreivierteldeckung (Bonus von +5 auf RK und Geschicklichkeitsrettungswürfe) und vollständige Deckung (das Ziel kann nicht direkt anvisiert werden). Für ein Ziel hinter verschiedenen Deckungsgraden gilt nur der Grad, der den höchsten Schutz bietet. Siehe auch Die Spielregeln (Kampf).",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/crawling",
+      "titel": "Kriechen",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Wenn du kriechst, kostet dich jeder Meter, den du zurücklegst, einen zusätzlichen Meter Bewegungsrate (zwei zusätzliche Meter in schwierigem Gelände)."
+      ],
+      "details": "Wenn du kriechst, kostet dich jeder Meter, den du zurücklegst, einen zusätzlichen Meter Bewegungsrate (zwei zusätzliche Meter in schwierigem Gelände). Siehe auch Bewegungsrate.",
+      "verweise": [
+        "srd521:rule/speed"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/creature",
+      "titel": "Kreatur",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Alle Wesen im Spiel einschließlich der Spielercharaktere sind Kreaturen."
+      ],
+      "details": "Alle Wesen im Spiel einschließlich der Spielercharaktere sind Kreaturen. Siehe auch Kreaturentyp.",
+      "verweise": [
+        "srd521:rule/creature-type"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/creature-type",
+      "titel": "Kreaturentyp",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Alle Kreaturen einschließlich der Spielercharaktere weisen in den Regeln ein Schlagwort auf, das ihren Kreaturentyp bezeichnet.",
+        "Die meisten Spielercharaktere haben den Kreaturentyp Humanoide."
+      ],
+      "details": "Alle Kreaturen einschließlich der Spielercharaktere weisen in den Regeln ein Schlagwort auf, das ihren Kreaturentyp bezeichnet. Die meisten Spielercharaktere haben den Kreaturentyp Humanoide. Es gibt folgende Kreaturentypen im Spiel: Aberration, Celestisch, Drache, Elementar, Feenwesen, Humanoide, Konstrukt, Monstrosität, Pflanze, Riese, Schlick, Tier, Unhold, Untoter.\n\nDie Typen haben keine eigenen Regeln, doch manche Regeln im Spiel wirken bei unterschiedlichen Kreaturentypen verschieden.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/critical-hit",
+      "titel": "Kritischer Treffer",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Wenn du beim W20-Angriffswurf eine 20 würfelst, erzielst du einen kritischen Treffer, und der Angriff trifft unabhängig von etwaigen Modifikatoren und der RK…",
+        "Bei einem kritischen Treffer kannst du mit zusätzlichen Würfeln würfeln, um den Schaden zu bestimmen, den das Ziel durch den Angriff erleidet."
+      ],
+      "details": "Wenn du beim W20-Angriffswurf eine 20 würfelst, erzielst du einen kritischen Treffer, und der Angriff trifft unabhängig von etwaigen Modifikatoren und der RK des Ziels. Bei einem kritischen Treffer kannst du mit zusätzlichen Würfeln würfeln, um den Schaden zu bestimmen, den das Ziel durch den Angriff erleidet. Würfle zweimal mit allen Schadenswürfeln des Angriffs und addiere die Ergebnisse. Wende dann die relevanten Modifikatoren an. Siehe auch Die Spielregeln (Schaden und Heilung).",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:area/cube",
+      "titel": "Würfel",
+      "kategorie": "mechanik",
+      "unterkategorie": "Wirkungsbereich",
+      "kurzfassung": [
+        "Ein Würfel ist ein Wirkungsbereich, der in geraden Linien von einem Ursprungspunkt an einer beliebigen Stelle auf einer der Würfelseiten ausgeht.",
+        "Der Effekt, der den Würfel erzeugt, definiert dessen Größe in Form seiner Kantenlänge."
+      ],
+      "details": "Ein Würfel ist ein Wirkungsbereich, der in geraden Linien von einem Ursprungspunkt an einer beliebigen Stelle auf einer der Würfelseiten ausgeht. Der Effekt, der den Würfel erzeugt, definiert dessen Größe in Form seiner Kantenlänge.\n\nDer Ursprungspunkt eines Würfels ist nicht im Wirkungsbereich enthalten, es sei denn, der Wirker beschließt dies.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/curses",
+      "titel": "Flüche",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Durch manche Effekte im Spiel wird eine Kreatur oder ein Gegenstand verflucht.",
+        "Der Effekt, der den Fluch bewirkt, definiert dessen Auswirkungen."
+      ],
+      "details": "Durch manche Effekte im Spiel wird eine Kreatur oder ein Gegenstand verflucht. Der Effekt, der den Fluch bewirkt, definiert dessen Auswirkungen. Flüche können durch die Zauber Fluch brechen und Vollständige Genesung sowie andere magische Effekte entfernt werden, die ausdrücklich Flüche beenden.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:area/cylinder",
+      "titel": "Zylinder",
+      "kategorie": "mechanik",
+      "unterkategorie": "Wirkungsbereich",
+      "kurzfassung": [
+        "Ein Zylinder ist ein Wirkungsbereich, der in geraden Linien von einem Ursprungspunkt in der Mitte einer der kreisförmigen Stirnseiten des Zylinders ausgeht.",
+        "Der Effekt, der den Zylinder erzeugt, definiert den Radius der Zylinderbasis sowie die Höhe des Zylinders."
+      ],
+      "details": "Ein Zylinder ist ein Wirkungsbereich, der in geraden Linien von einem Ursprungspunkt in der Mitte einer der kreisförmigen Stirnseiten des Zylinders ausgeht. Der Effekt, der den Zylinder erzeugt, definiert den Radius der Zylinderbasis sowie die Höhe des Zylinders.\n\nDer Ursprungspunkt des Zylinders ist im Wirkungsbereich des Zaubers enthalten.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/d20-test",
+      "titel": "W20-Prüfung",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "W20-Prüfungen umfassen die drei wichtigsten W20-Würfe des Spiels: Attributswürfe, Angriffswürfe und Rettungswürfe.",
+        "Wenn etwas im Spiel W20-Prüfungen beeinflusst, so gilt dies für alle drei Arten."
+      ],
+      "details": "W20-Prüfungen umfassen die drei wichtigsten W20-Würfe des Spiels: Attributswürfe, Angriffswürfe und Rettungswürfe. Wenn etwas im Spiel W20-Prüfungen beeinflusst, so gilt dies für alle drei Arten. Der SL bestimmt, ob eine W20-Prüfung unter den gegebenen Umständen angebracht ist. Siehe auch Die Spielregeln (W20-Prüfungen).",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/damage",
+      "titel": "Schaden",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Schaden repräsentiert Wirkungen, die eine Kreatur oder einen Gegenstand Trefferpunkte verlieren lassen."
+      ],
+      "details": "Schaden repräsentiert Wirkungen, die eine Kreatur oder einen Gegenstand Trefferpunkte verlieren lassen.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/damage-roll",
+      "titel": "Schadenswurf",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Ein Schadenswurf ist ein Würfelwurf, der von relevanten Modifikatoren beeinflusst wird und einem Ziel Schaden zufügt."
+      ],
+      "details": "Ein Schadenswurf ist ein Würfelwurf, der von relevanten Modifikatoren beeinflusst wird und einem Ziel Schaden zufügt. Siehe auch Die Spielregeln (Schaden und Heilung).",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/damage-threshold",
+      "titel": "Schadensschwellenwert",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Kreaturen und Gegenstände mit Schadensschwellenwert sind gegen alle Schadensarten immun, es sei denn, sie erleiden durch einen einzigen Angriff oder Effekt so…",
+        "In diesem Fall erleiden sie den gesamten entsprechenden Schaden."
+      ],
+      "details": "Kreaturen und Gegenstände mit Schadensschwellenwert sind gegen alle Schadensarten immun, es sei denn, sie erleiden durch einen einzigen Angriff oder Effekt so viel Schaden, dass der Schadensschwellenwert erreicht oder überschritten wird. In diesem Fall erleiden sie den gesamten entsprechenden Schaden. Jeglicher Schaden, der den Schadensschwellenwert unterschreitet, gilt als oberflächlich und verringert keine Trefferpunkte. Beispiel: Wenn ein Gegenstand einen Schadensschwellenwert von 10 hat, erleidet er keinen Schaden, wenn ihm 9 Schaden zugefügt wird, da dieser Schaden den Schwellenwert nicht erreicht. Erleidet dieser Gegenstand 11 Schaden, so erleidet er diesen gesamten Schaden.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/damage-types",
+      "titel": "Schadensarten",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Angriffe und andere schädliche Effekte bewirken unterschiedliche Schadensarten.",
+        "Schadensarten"
+      ],
+      "details": "Angriffe und andere schädliche Effekte bewirken unterschiedliche Schadensarten. Die Schadensarten weisen zwar keine eigenen Regeln auf, doch es gibt andere Regeln wie die für Resistenzen, die auf Schadensarten basieren. Die Tabelle „Schadensarten\" bietet Beispiele, um dem SL zu helfen, neuen Effekten passende Schadensarten zuzuweisen.\n\n**Schadensarten**\n\n| Typ | Beispiele |\n|---|---|\n| Blitz | Elektrizität |\n| Energie | Reine magische Energie |\n| Feuer | Flammen, unerträgliche Hitze |\n| Gift | Gifte, toxische Gase |\n| Gleißend | Heilige Energie, sengende Strahlung |\n| Hieb | Klauen, schneidende Gegenstände |\n| Kälte | Eisexplosionen, gefrierendes Wasser |\n| Nekrotisch | Lebenszehrende Energie |\n| Psychisch | Bewusstseinsschädigende Energie |\n| Säure | Ätzende Flüssigkeiten, Verdauungssäfte |\n| Schall | Erschütternde Geräusche |\n| Stich | Reißzähne, Stichwaffen |\n| Wucht | Stumpfe Gegenstände, Stürze, Umschlingung |",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/darkness",
+      "titel": "Dunkelheit",
+      "kategorie": "mechanik",
+      "aliase": [
+        "dunkel",
+        "kein Licht"
+      ],
+      "tags": [
+        "sicht",
+        "licht"
+      ],
+      "kurzfassung": [
+        "Dunkle Bereiche sind komplett verschleiert."
+      ],
+      "details": "Dunkle Bereiche sind komplett verschleiert. Siehe auch Komplett verschleiert und Die Spielregeln (Erkundung).",
+      "verweise": [
+        "srd521:rule/heavily-obscured"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/darkvision",
+      "titel": "Dunkelsicht",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Wenn du Dunkelsicht hast, kannst du auf die angegebene Reichweite bei dämmrigem Licht sehen wie bei hellem Licht und bei Dunkelheit wie bei dämmrigem Licht.",
+        "Farben nimmst du bei Dunkelheit nur als Graustufen wahr."
+      ],
+      "details": "Wenn du Dunkelsicht hast, kannst du auf die angegebene Reichweite bei dämmrigem Licht sehen wie bei hellem Licht und bei Dunkelheit wie bei dämmrigem Licht. Farben nimmst du bei Dunkelheit nur als Graustufen wahr. Siehe auch Die Spielregeln (Erkundung).",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:action/dash",
+      "titel": "Spurt",
+      "kategorie": "aktion",
+      "unterkategorie": "Aktion",
+      "kurzfassung": [
+        "Wenn du die Spurt-Aktion ausführst, erhältst du für diesen Zug zusätzliche Bewegung.",
+        "Dieser Zuwachs entspricht der Höhe deiner Bewegungsrate einschließlich relevanter Modifikatoren."
+      ],
+      "details": "Wenn du die Spurt-Aktion ausführst, erhältst du für diesen Zug zusätzliche Bewegung. Dieser Zuwachs entspricht der Höhe deiner Bewegungsrate einschließlich relevanter Modifikatoren. Beispiel: Bei einer Bewegungsrate von neun Metern kannst du dich mit einem Spurt insgesamt bis zu 18 Meter weit bewegen. Wird deine Bewegungsrate von neun Metern auf 4,5 Meter verringert, so kannst du dich mit einem Spurt bis zu neun Meter weit bewegen.\n\nWenn du eine besondere Bewegungsrate wie eine Flugbewegungsrate oder eine Schwimmbewegungsrate hast, kannst du diese statt deiner normalen Bewegungsrate bei der Spurt-Aktion verwenden. Du wählst bei jeder Spurt-Aktion aus, welche Bewegungsrate du verwendest. Siehe auch Bewegungsrate.",
+      "verweise": [
+        "srd521:rule/speed"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/dead",
+      "titel": "Tot",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Eine tote Kreatur hat keine Trefferpunkte und kann auch keine zurückerhalten, sofern sie nicht zunächst durch Magie wie die Zauber Tote erwecken oder…",
+        "Wenn ein solcher Zauber gewirkt wird, weiß der Geist, wer ihn wirkt, und kann sich weigern."
+      ],
+      "details": "Eine tote Kreatur hat keine Trefferpunkte und kann auch keine zurückerhalten, sofern sie nicht zunächst durch Magie wie die Zauber Tote erwecken oder Wiederbeleben wiederbelebt wird. Wenn ein solcher Zauber gewirkt wird, weiß der Geist, wer ihn wirkt, und kann sich weigern. Der Geist einer toten Kreatur hat den Körper verlassen und sich auf die Äußeren Ebenen begeben. Um die Kreatur wiederzubeleben, muss der Geist zurückgerufen werden.\n\nWenn die Kreatur ins Leben zurückkehrt, werden ihre aktuellen Trefferpunkte durch den wiederbelebenden Effekt bestimmt. Sofern nicht anders angegeben, wirken alle Zustände, magischen Krankheiten und Flüche auf die wiederbelebte Kreatur, die auch zum Zeitpunkt ihres Todes auf sie gewirkt haben, sofern die jeweiligen Wirkungsdauern noch nicht abgelaufen sind. Wenn die Kreatur mit Erschöpfungsstufen gestorben ist, kehrt sie mit einer Erschöpfungsstufe weniger ins Leben zurück. War die Kreatur auf mindestens einen magischen Gegenstand eingestimmt, so ist sie dies jetzt nicht mehr.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:condition/deafened",
+      "titel": "Taub",
+      "kategorie": "zustand",
+      "unterkategorie": "Zustand",
+      "kurzfassung": [
+        "Nicht hörfähig: Du kannst nicht hören, und jeder Attributswurf, der Hörvermögen erfordert, misslingt automatisch."
+      ],
+      "details": "Wenn du den Zustand Taub hast, wirkt folgender Effekt auf dich:\n\n**Nicht hörfähig.** Du kannst nicht hören, und jeder Attributswurf, der Hörvermögen erfordert, misslingt automatisch.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/death-saving-throw",
+      "titel": "Todesrettungswurf",
+      "kategorie": "mechanik",
+      "aliase": [
+        "Todesrettungswürfe",
+        "Todeswurf",
+        "0 Trefferpunkte",
+        "Stabilisieren",
+        "Death Save"
+      ],
+      "tags": [
+        "tod",
+        "trefferpunkte",
+        "rettungswurf"
+      ],
+      "kurzfassung": [
+        "Zu Beginn jedes Zugs mit 0 TP: 1W20, ab 10 Erfolg, sonst Misserfolg (kein Attributsmodifikator)",
+        "3 Erfolge: stabil · 3 Misserfolge: tot (müssen nicht aufeinanderfolgen)",
+        "Natürliche 1: zwei Misserfolge · natürliche 20: 1 TP zurück",
+        "Schaden bei 0 TP: ein Misserfolg (kritischer Treffer: zwei); Schaden ≥ TP-Maximum: sofort tot",
+        "Stabilisieren: Helfen-Aktion + SG-10-Weisheitswurf (Heilkunde); stabil ohne Heilung: nach 1W4 Stunden 1 TP"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Erfolg",
+          "effekt": "W20 ≥ 10"
+        },
+        {
+          "betrifft": "W20 = 1",
+          "effekt": "2 Misserfolge"
+        },
+        {
+          "betrifft": "W20 = 20",
+          "effekt": "1 TP zurück"
+        },
+        {
+          "betrifft": "Schaden bei 0 TP",
+          "effekt": "1 Misserfolg (krit.: 2)"
+        }
+      ],
+      "details": "Wenn ein Spielercharakter seinen Zug mit 0 Trefferpunkten beginnt, muss er einen Todesrettungswurf ausführen. Siehe auch Die Spielregeln (Schaden und Heilung).",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:hazard/dehydration",
+      "titel": "Dehydrierung",
+      "kategorie": "mechanik",
+      "unterkategorie": "Gefahr",
+      "kurzfassung": [
+        "Kreaturen benötigen täglich eine gewisse Menge von Wasser je nach ihrer Größe, wie in der Tabelle „Täglicher Wasserbedarf\" dargestellt.",
+        "Täglicher Wasserbedarf"
+      ],
+      "details": "Kreaturen benötigen täglich eine gewisse Menge von Wasser je nach ihrer Größe, wie in der Tabelle „Täglicher Wasserbedarf\" dargestellt. Eine Kreatur, die weniger als die Hälfte der täglich erforderlichen Wassermenge trinkt, erhält am Ende des Tages eine Erschöpfungsstufe. Erschöpfung durch Dehydrierung kann nicht entfernt werden, ehe die Kreatur nicht die vollständige Tagesmenge an Wasser trinkt. Siehe auch [[Erschöpfung_[Zustand]|Erschöpfung]].\n\n**Täglicher Wasserbedarf**\n\n| Größe | Wassermenge |\n|---|---|\n| Winzig | 1 Liter |\n| Klein | 4 Liter |\n| Mittel | 4 Liter |\n| Groß | 16 Liter |\n| Riesig | 64 Liter |\n| Gigantisch | 256 Liter |",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/difficult-terrain",
+      "titel": "Schwieriges Gelände",
+      "kategorie": "mechanik",
+      "aliase": [
+        "Gelände"
+      ],
+      "tags": [
+        "bewegung"
+      ],
+      "kurzfassung": [
+        "Jeder Meter Bewegung kostet einen zusätzlichen Meter (nicht kumulativ)",
+        "Z. B. Dickicht, Eis, Schutt, tiefer Schnee, Gefälle ab 20°, knöchel- bis hüfthohe Flüssigkeit",
+        "Auch: Kreaturen, die nicht winzig und nicht verbündet sind; Möbel; enge Öffnungen"
+      ],
+      "details": "Wenn ein Bereich schwieriges Gelände ist, kostet jeder Meter Bewegung in diesem Bereich einen zusätzlichen Meter Bewegungsrate. Beispiel: Eine Bewegung von 1,5 Metern in schwierigem Gelände kostet drei Meter Bewegungsrate.\n\nSchwieriges Gelände ist nicht kumulativ. Entweder ist ein Bereich schwieriges Gelände, oder er ist es nicht.\n\nEin Bereich ist schwieriges Gelände, wenn er einen der folgenden Faktoren oder etwas Ähnliches enthält:\n\n- Dickicht, Eis, Schutt oder viel Schnee\n- Flüssigkeit, die zwischen knöchel- und hüfthoch steht\n- Ein Gefälle von mindestens 20 Grad\n- Eine Kreatur, die weder von winziger Größe noch dein Verbündeter ist\n- Möbel für Kreaturen von mindestens deiner Größenkategorie\n- Eine schmale Öffnung, durch die Kreaturen passen, die eine Größenkategorie kleiner als du sind",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/difficulty-class",
+      "titel": "Schwierigkeitsgrad",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Der Schwierigkeitsgrad (SG) ist der Zielwert für einen Attributswurf oder einen Rettungswurf."
+      ],
+      "details": "Der Schwierigkeitsgrad (SG) ist der Zielwert für einen Attributswurf oder einen Rettungswurf. Siehe auch Die Spielregeln (W20-Prüfungen).",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/dim-light",
+      "titel": "Dämmriges Licht",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Ein Bereich mit dämmrigem Licht ist leicht verschleiert."
+      ],
+      "details": "Ein Bereich mit dämmrigem Licht ist leicht verschleiert. Siehe auch Leicht verschleiert und Die Spielregeln (Erkundung).",
+      "verweise": [
+        "srd521:rule/lightly-obscured"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/disadvantage",
+      "titel": "Nachteil",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Wenn du bei einer W20-Prüfung im Nachteil bist, würfle mit zwei W20 und verwende das niedrigere Ergebnis.",
+        "Für einen Würfelwurf kann nur jeweils ein Nachteil gelten."
+      ],
+      "details": "Wenn du bei einer W20-Prüfung im Nachteil bist, würfle mit zwei W20 und verwende das niedrigere Ergebnis. Für einen Würfelwurf kann nur jeweils ein Nachteil gelten. Vorteil und Nachteil, die für denselben Wurf gelten, heben einander auf. Siehe auch Die Spielregeln (W20-Prüfungen).",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:action/disengage",
+      "titel": "Rückzug",
+      "kategorie": "aktion",
+      "unterkategorie": "Aktion",
+      "kurzfassung": [
+        "Wenn du die Rückzug-Aktion ausführst, provoziert deine Bewegung in diesem Zug keine Gelegenheitsangriffe."
+      ],
+      "details": "Wenn du die Rückzug-Aktion ausführst, provoziert deine Bewegung in diesem Zug keine Gelegenheitsangriffe.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:action/dodge",
+      "titel": "Ausweichen",
+      "kategorie": "aktion",
+      "unterkategorie": "Aktion",
+      "aliase": [
+        "Ausweichaktion",
+        "Dodge"
+      ],
+      "tags": [
+        "kampf",
+        "verteidigung"
+      ],
+      "kurzfassung": [
+        "Bis zum Beginn deines nächsten Zugs: Angriffswürfe gegen dich mit Nachteil, sofern du den Angreifer sehen kannst",
+        "Vorteil auf Geschicklichkeitsrettungswürfe",
+        "Endet sofort, wenn du kampfunfähig bist oder deine Bewegungsrate 0 beträgt"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Angriffswürfe gegen dich",
+          "effekt": "Nachteil",
+          "bedingung": "Angreifer sichtbar"
+        },
+        {
+          "betrifft": "GES-Rettungswürfe",
+          "effekt": "Vorteil"
+        }
+      ],
+      "details": "Die Ausweichaktion bietet dir die folgenden Vorzüge: Bis zum Beginn deines nächsten Zugs ist jeder Angriffswurf gegen dich im Nachteil, sofern du den Angreifer sehen kannst, und du bist bei Geschicklichkeitsrettungswürfen im Vorteil.\n\nDu verlierst diese Vorzüge, wenn du kampfunfähig bist oder deine Bewegungsrate 0 beträgt.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:area/emanation",
+      "titel": "Ausströmung",
+      "kategorie": "mechanik",
+      "unterkategorie": "Wirkungsbereich",
+      "kurzfassung": [
+        "Eine Ausströmung ist ein Wirkungsbereich, der von einer Kreatur oder einem Gegenstand in geraden Linien in alle Richtungen ausgeht.",
+        "Der Effekt, der die Ausströmung erzeugt, definiert deren Wirkungsdistanz."
+      ],
+      "details": "Eine Ausströmung ist ein Wirkungsbereich, der von einer Kreatur oder einem Gegenstand in geraden Linien in alle Richtungen ausgeht. Der Effekt, der die Ausströmung erzeugt, definiert deren Wirkungsdistanz.\n\nEine Ausströmung bewegt sich mit ihrem Ursprung (Kreatur oder Gegenstand), sofern sie kein unmittelbarer oder ortsfester Effekt ist.\n\nDer Ursprung ist nicht im Wirkungsbereich enthalten, es sei denn, der Wirker beschließt dies.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/encounter",
+      "titel": "Begegnung",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Eine Begegnung ist eine Szene in einem Abenteuer, die Teil von mindestens einer der drei Säulen des Spiels ist: soziale Interaktion, Erkundung oder Kampf."
+      ],
+      "details": "Eine Begegnung ist eine Szene in einem Abenteuer, die Teil von mindestens einer der drei Säulen des Spiels ist: soziale Interaktion, Erkundung oder Kampf. Siehe auch Die Spielregeln (Soziale Interaktion, Erkundung und Kampf).",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/enemy",
+      "titel": "Gegner",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Eine Kreatur ist dein Gegner, wenn sie im Kampf gegen dich kämpft, dir aktiv schaden will oder von den Regeln oder vom SL als dein Gegner bestimmt wurde."
+      ],
+      "details": "Eine Kreatur ist dein Gegner, wenn sie im Kampf gegen dich kämpft, dir aktiv schaden will oder von den Regeln oder vom SL als dein Gegner bestimmt wurde.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:condition/exhaustion",
+      "titel": "Erschöpfung",
+      "kategorie": "zustand",
+      "unterkategorie": "Zustand",
+      "aliase": [
+        "Erschöpfungsstufe"
+      ],
+      "tags": [
+        "rast",
+        "w20"
+      ],
+      "kurzfassung": [
+        "Erschöpfungsstufen: Dieser Zustand ist kumulativ.",
+        "Beeinträchtigte W20-Prüfungen: Wenn du eine W20-Prüfung ausführst, ist das Ergebnis um einen Betrag in doppelter Höhe deiner Erschöpfungsstufen verringert.",
+        "Verringerte Bewegungsrate: Deine Bewegungsrate ist um eine Anzahl von Metern in Höhe des 1,5-Fachen deiner Erschöpfungsstufe verringert.",
+        "Erschöpfungsstufen entfernen: Wenn du eine lange Rast abschließt, wird eine deiner Erschöpfungsstufen entfernt."
+      ],
+      "details": "Wenn du den Zustand Erschöpft hast, wirken folgende Effekte auf dich:\n\n**Erschöpfungsstufen.** Dieser Zustand ist kumulativ. Wann immer er auf dich wirkt, erhältst du 1 Erschöpfungsstufe hinzu. Wenn du sechs Erschöpfungsstufen hast, stirbst du.\n\n**Beeinträchtigte W20-Prüfungen.** Wenn du eine W20-Prüfung ausführst, ist das Ergebnis um einen Betrag in doppelter Höhe deiner Erschöpfungsstufen verringert.\n\n**Verringerte Bewegungsrate.** Deine Bewegungsrate ist um eine Anzahl von Metern in Höhe des 1,5-Fachen deiner Erschöpfungsstufe verringert.\n\n**Erschöpfungsstufen entfernen.** Wenn du eine lange Rast abschließt, wird eine deiner Erschöpfungsstufen entfernt. Sobald du keine Erschöpfungsstufen mehr hast, endet der Zustand.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/experience-points",
+      "titel": "Erfahrungspunkte",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Charaktere verdienen Erfahrungspunkte (EP), wenn sie Herausforderungen meistern und Abenteuer abschließen.",
+        "Die EP werden vom Spielleiter verliehen."
+      ],
+      "details": "Charaktere verdienen Erfahrungspunkte (EP), wenn sie Herausforderungen meistern und Abenteuer abschließen. Die EP werden vom Spielleiter verliehen. Wenn die EP eines Charakters bestimmte Schwellenwerte erreichen, wird die Stufe des Charakters erhöht. Siehe auch Stufenaufstiege.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/expertise",
+      "titel": "Expertise",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Expertise ist ein Merkmal, das deine Anwendung von Fertigkeiten verbessert, in denen du Übung hast.",
+        "Wenn du einen Attributswurf mit einer Fertigkeit ausführst, in der du Übung und Expertise hast, ist dein Übungsbonus bei diesem Wurf verdoppelt, sofern der…"
+      ],
+      "details": "Expertise ist ein Merkmal, das deine Anwendung von Fertigkeiten verbessert, in denen du Übung hast. Wenn du einen Attributswurf mit einer Fertigkeit ausführst, in der du Übung und Expertise hast, ist dein Übungsbonus bei diesem Wurf verdoppelt, sofern der Bonus nicht schon durch ein anderes Merkmal verdoppelt wird.\n\nWenn du Expertise erhältst, dann in einer Fertigkeit, in der du Übung hast. Du kannst nur einmal Expertise in einer Fertigkeit haben, in der du Übung hast.\n\nSiehe auch Die Spielregeln (Übung).",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:hazard/falling",
+      "titel": "Sturz",
+      "kategorie": "mechanik",
+      "unterkategorie": "Gefahr",
+      "aliase": [
+        "Fallschaden",
+        "Fallen"
+      ],
+      "tags": [
+        "gefahr",
+        "schaden"
+      ],
+      "kurzfassung": [
+        "1W6 Wuchtschaden pro 3 m Sturz, höchstens 20W6",
+        "Danach Liegend, sofern der Schaden nicht vermieden wurde",
+        "Sturz ins Wasser: Reaktion + SG-15-Wurf (GES/Akrobatik oder STÄ/Athletik) halbiert den Schaden"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Schaden",
+          "effekt": "1W6 je 3 m, max. 20W6"
+        },
+        {
+          "betrifft": "Zustand",
+          "effekt": "Liegend"
+        }
+      ],
+      "details": "Am Ende eines Sturzes erleidet eine Kreatur 1W6 Wuchtschaden pro drei Meter, die sie gestürzt ist (höchstens 20W6). Nach dem Sturz hat sie den Zustand Liegend, sofern sie den Schaden durch den Sturz nicht vermeiden konnte.\n\nWenn eine Kreatur in Wasser oder eine andere Flüssigkeit stürzt, kann sie ihre Reaktion verwenden und einen SG-15-Geschicklichkeitswurf (Akrobatik) oder -Stärkewurf (Athletik) ausführen, um mit dem Kopf oder den Füßen voran aufzukommen. Bei einem Erfolg wird der Fallschaden halbiert.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/fly-speed",
+      "titel": "Flugbewegungsrate",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Eine Flugbewegungsrate kann verwendet werden, um sich durch die Luft zu bewegen.",
+        "Mit einer Flugbewegungsrate kannst du in der Luft bleiben, bis du landest, abstürzt oder stirbst."
+      ],
+      "details": "Eine Flugbewegungsrate kann verwendet werden, um sich durch die Luft zu bewegen. Mit einer Flugbewegungsrate kannst du in der Luft bleiben, bis du landest, abstürzt oder stirbst. Siehe auch Bewegungsrate und Fliegen.",
+      "verweise": [
+        "srd521:rule/speed",
+        "srd521:rule/flying"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/flying",
+      "titel": "Fliegen",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Verschiedene Effekte können eine Kreatur flugfähig machen.",
+        "Wenn du im Flug einen der Zustände Kampfunfähig oder Liegend erhältst oder deine Flugbewegungsrate auf 0 sinkt, stürzt du ab."
+      ],
+      "details": "Verschiedene Effekte können eine Kreatur flugfähig machen. Wenn du im Flug einen der Zustände Kampfunfähig oder Liegend erhältst oder deine Flugbewegungsrate auf 0 sinkt, stürzt du ab. Du kannst unter diesen Umständen in der Luft bleiben, sofern du schweben kannst. Siehe auch Flugbewegungsrate und [[Sturz_[Gefahr]|Stürzen]].",
+      "verweise": [
+        "srd521:rule/fly-speed"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:attitude/friendly",
+      "titel": "Freundlich gesinnt",
+      "kategorie": "mechanik",
+      "unterkategorie": "Haltung",
+      "kurzfassung": [
+        "Eine freundlich gesinnte Kreatur steht dir positiv gegenüber.",
+        "Du bist bei Attributswürfen zum Beeinflussen von Kreaturen, die dir freundlich gesinnt sind, im Vorteil."
+      ],
+      "details": "Eine freundlich gesinnte Kreatur steht dir positiv gegenüber. Du bist bei Attributswürfen zum Beeinflussen von Kreaturen, die dir freundlich gesinnt sind, im Vorteil. Siehe auch [[Beeinflussen_[Aktion]|Beeinflussen]].",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:condition/frightened",
+      "titel": "Verängstigt",
+      "kategorie": "zustand",
+      "unterkategorie": "Zustand",
+      "kurzfassung": [
+        "Beeinträchtigte Attributs- und Angriffswürfe: Du bist bei Attributs- und Angriffswürfen im Nachteil, solange du dich in der Sichtlinie der Quelle deiner…",
+        "Keine Annäherung möglich: Du kannst dich nicht willentlich auf die Quelle deiner Furcht zubewegen."
+      ],
+      "details": "Wenn du den Zustand Verängstigt hast, wirken folgende Effekte auf dich:\n\n**Beeinträchtigte Attributs- und Angriffswürfe.** Du bist bei Attributs- und Angriffswürfen im Nachteil, solange du dich in der Sichtlinie der Quelle deiner Furcht befindest.\n\n**Keine Annäherung möglich.** Du kannst dich nicht willentlich auf die Quelle deiner Furcht zubewegen.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:condition/grappled",
+      "titel": "Gepackt",
+      "kategorie": "zustand",
+      "unterkategorie": "Zustand",
+      "kurzfassung": [
+        "Keine Bewegungsrate: Deine Bewegungsrate beträgt 0 und kann nicht erhöht werden.",
+        "Beeinträchtigte Angriffe: Du bist bei Angriffswürfen gegen alle Ziele außer der Kreatur, die dich gepackt hält, im Nachteil.",
+        "Beweglich: Die Kreatur, die dich gepackt hält, kann dich ziehen oder tragen, wenn sie sich bewegt."
+      ],
+      "details": "Wenn du den Zustand Gepackt hast, wirken folgende Effekte auf dich:\n\n**Keine Bewegungsrate.** Deine Bewegungsrate beträgt 0 und kann nicht erhöht werden.\n\n**Beeinträchtigte Angriffe.** Du bist bei Angriffswürfen gegen alle Ziele außer der Kreatur, die dich gepackt hält, im Nachteil.\n\n**Beweglich.** Die Kreatur, die dich gepackt hält, kann dich ziehen oder tragen, wenn sie sich bewegt. Allerdings kostet sie dies doppelt so viel Bewegung, sofern du nicht winzig oder um mindestens zwei Kategorien kleiner als sie bist.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/grappling",
+      "titel": "Gepackt halten",
+      "kategorie": "mechanik",
+      "aliase": [
+        "Packen",
+        "Ringen",
+        "Grapple",
+        "Befreien"
+      ],
+      "tags": [
+        "kampf",
+        "waffenloser-angriff"
+      ],
+      "kurzfassung": [
+        "Packen per waffenlosem Angriff: Ziel macht STÄ- oder GES-Rettungswurf (seine Wahl) gegen SG 8 + STÄ-Mod + Übungsbonus",
+        "Nur gegen Ziele höchstens eine Größenkategorie größer, eine Hand muss frei sein",
+        "Ziel erhält den Zustand Gepackt; pro Hand (oder Körperteil) nur eine gepackte Kreatur",
+        "Befreien: Aktion, Stärkewurf (Athletik) oder Geschicklichkeitswurf (Akrobatik) gegen denselben SG",
+        "Endet auch, wenn der Packende kampfunfähig ist oder die Distanz die Reichweite des Griffs übersteigt"
+      ],
+      "details": "Eine Kreatur kann eine andere Kreatur packen und festhalten. Charaktere tun dies üblicherweise im Rahmen eines waffenlosen Angriffs. Viele Monster haben besondere Angriffe, die ihnen gestatten, ihre Beute rasch zu packen. Wird eine Kreatur gepackt, so gelten die nachstehenden Regeln. Siehe auch [[Gepackt_[Zustand]|Gepackt]] und Waffenloser Angriff.",
+      "verweise": [
+        "srd521:rule/unarmed-strike"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/hazard",
+      "titel": "Gefahr",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Gefahren resultieren aus der Umgebung."
+      ],
+      "details": "Gefahren resultieren aus der Umgebung. Siehe auch [[Brand_[Gefahr]|Brand]], [[Dehydrierung_[Gefahr]|Dehydrierung]], [[Erstickung_[Gefahr]|Erstickung]], [[Sturz_[Gefahr]|Sturz]] und [[Unterernährung_[Gefahr]|Unterernährung]].",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/healing",
+      "titel": "Heilung",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Heilung besteht darin, dass du Trefferpunkte zurückerhältst."
+      ],
+      "details": "Heilung besteht darin, dass du Trefferpunkte zurückerhältst. Siehe auch Die Spielregeln (Schaden und Heilung).",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/heavily-obscured",
+      "titel": "Komplett verschleiert",
+      "kategorie": "mechanik",
+      "aliase": [
+        "komplett verdeckt",
+        "Nebel",
+        "Finsternis"
+      ],
+      "tags": [
+        "sicht",
+        "erkundung"
+      ],
+      "kurzfassung": [
+        "In komplett verschleierten Bereichen hast du den Zustand Blind."
+      ],
+      "details": "In komplett verschleierten Bereichen hast du den Zustand Blind. Siehe auch [[Blind_[Zustand]|Blind]], Dunkelheit und Die Spielregeln (Erkundung).",
+      "verweise": [
+        "srd521:rule/darkness"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:action/help",
+      "titel": "Helfen",
+      "kategorie": "aktion",
+      "unterkategorie": "Aktion",
+      "aliase": [
+        "Hilfe",
+        "Unterstützen",
+        "Help"
+      ],
+      "tags": [
+        "kampf",
+        "vorteil",
+        "verbündete"
+      ],
+      "kurzfassung": [
+        "Attributswurf unterstützen: Verbündeter hat Vorteil beim nächsten Wurf mit einer deiner Fertigkeits- oder Werkzeugübungen",
+        "Angriffswurf unterstützen: Gegner im Abstand von bis zu 1,5 m ablenken – nächster Angriff eines Verbündeten gegen ihn mit Vorteil",
+        "Vorteil verfällt, wenn er nicht vor Beginn deines nächsten Zugs genutzt wird",
+        "Auch zum Stabilisieren: SG-10-Weisheitswurf (Heilkunde) bei einer Kreatur mit 0 TP"
+      ],
+      "details": "Wenn du die Helfen-Aktion ausführst, vollziehst du eine der folgenden Handlungen:\n\n**Einen Attributswurf unterstützen.** Wähle eine deiner Übungen in einer Fertigkeit oder im Umgang mit Werkzeug sowie einen Verbündeten aus, der dir nahe genug ist, dass du ihn verbal oder physisch unterstützen kannst, wenn er einen Attributswurf ausführt. Der Verbündete ist bei seinem nächsten Attributswurf mit der ausgewählten Fertigkeit oder dem ausgewählten Werkzeug im Vorteil. Dieser Vorzug gilt nur, wenn der Verbündete ihn vor Beginn deines nächsten Zugs einsetzt. Der SL entscheidet, ob deine Hilfe möglich ist.\n\n**Einen Angriffswurf unterstützen.** Du lenkst einen Gegner im Abstand von bis zu 1,5 Metern von dir vorübergehend ab, sodass der nächste Angriffswurf eines deiner Verbündeten gegen ihn im Vorteil ist. Dieser Vorzug gilt nur, wenn der Verbündete ihn vor Beginn deines nächsten Zugs einsetzt.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/heroic-inspiration",
+      "titel": "Heldische Inspiration",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Wenn du als Spielercharakter Heldische Inspiration hast, kannst du sie verbrauchen, um mit einem Würfel sofort nach dem Wurf erneut zu würfeln.",
+        "In diesem Fall musst du das neue Ergebnis verwenden."
+      ],
+      "details": "Wenn du als Spielercharakter Heldische Inspiration hast, kannst du sie verbrauchen, um mit einem Würfel sofort nach dem Wurf erneut zu würfeln. In diesem Fall musst du das neue Ergebnis verwenden.\n\nVerfügst du über Heldische Inspiration und erhältst dann noch weitere, so geht diese verloren, sofern du sie nicht an einen Spielercharakter weitergibst, der keine hat.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:action/hide",
+      "titel": "Verstecken",
+      "kategorie": "aktion",
+      "unterkategorie": "Aktion",
+      "aliase": [
+        "versteckt",
+        "Heimlichkeit",
+        "Hide"
+      ],
+      "tags": [
+        "kampf",
+        "sicht",
+        "heimlichkeit"
+      ],
+      "kurzfassung": [
+        "SG-15-Geschicklichkeitswurf (Heimlichkeit)",
+        "Voraussetzung: komplett verschleiert oder hinter Dreiviertel-/vollständiger Deckung und außerhalb der Sichtlinie von Gegnern",
+        "Erfolg: Zustand Unsichtbar, solange du versteckt bist; dein Wurfergebnis ist der SG zum Aufspüren (Weisheit/Wahrnehmung)",
+        "Endet bei Geräusch lauter als Flüstern, Entdeckung, Angriffswurf oder Zauber mit Verbalkomponente"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Wurf",
+          "effekt": "GES (Heimlichkeit) SG 15"
+        },
+        {
+          "betrifft": "Ergebnis",
+          "effekt": "Zustand Unsichtbar"
+        }
+      ],
+      "details": "Mit der Verstecken-Aktion versuchst du dich zu verbergen. Dazu musst du einen SG-15-Geschicklichkeitswurf (Heimlichkeit) bestehen, während du entweder komplett verschleiert bist oder dich hinter Dreivierteldeckung oder vollständiger Deckung befindest. Außerdem darfst du dich nicht in der Sichtlinie von Gegnern befinden: Kannst du eine Kreatur sehen, so kannst du beurteilen, ob sie dich ebenfalls sehen kann.\n\nBei einem Erfolg hast du den Zustand Unsichtbar, solange du versteckt bist. Notiere das Gesamtergebnis deines Wurfs – es dient als SG für Kreaturen, die versuchen, dich mit einem Weisheitswurf (Wahrnehmung) aufzuspüren.\n\nDu hörst sofort auf, versteckt zu sein, wenn eines der folgenden Ereignisse eintritt: Du machst ein Geräusch, das lauter als ein Flüstern ist, ein Gegner spürt dich auf, du führst einen Angriffswurf aus, oder du wirkst einen Zauber mit Verbalkomponente.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/high-jump",
+      "titel": "Hochsprung",
+      "kategorie": "mechanik",
+      "tags": [
+        "bewegung"
+      ],
+      "kurzfassung": [
+        "Sprunghöhe in Metern: ⅓ von (Stärkemodifikator + 3) mit mindestens 3 m Anlauf, aus dem Stand halb so hoch",
+        "Jeder gesprungene Meter kostet einen Meter Bewegungsrate",
+        "Greifhöhe: Sprunghöhe + das 1,5-Fache deiner Körpergröße"
+      ],
+      "details": "Bei einem Hochsprung springst du eine Anzahl von Metern empor. Sie entspricht einem Drittel der Summe aus deinem Stärkemodifikator + 3, sofern du unmittelbar vor dem Sprung mindestens drei Meter zurückgelegt hast. Bei einem Hochsprung aus dem Stand kannst du nur halb so hoch springen. In beiden Fällen kostet dich jeder gesprungene Meter einen Meter deiner Bewegungsrate.\n\nDu kannst deine Arme während eines Sprungs um die Hälfte deiner Größe nach oben strecken. So kannst du mit den Händen eine Höhe erreichen, die deiner Sprunghöhe plus deiner 1,5-fachen Körpergröße entspricht.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/hit-point-dice",
+      "titel": "Trefferpunktewürfel",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Trefferpunktewürfel oder kurz Trefferwürfel helfen, das Trefferpunktemaximum eines Spielercharakters zu ermitteln, wie unter „Charaktererstellung\" erläutert.",
+        "Auch die meisten Monster haben Trefferwürfel."
+      ],
+      "details": "Trefferpunktewürfel oder kurz Trefferwürfel helfen, das Trefferpunktemaximum eines Spielercharakters zu ermitteln, wie unter „Charaktererstellung\" erläutert. Auch die meisten Monster haben Trefferwürfel. Kreaturen können während einer kurzen Rast Trefferwürfel verbrauchen, um Trefferpunkte zurückzuerhalten. Siehe auch Kurze Rast.",
+      "verweise": [
+        "srd521:rule/short-rest"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/hit-points",
+      "titel": "Trefferpunkte",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Trefferpunkte (TP) sind ein Maß dafür, wie schwierig es ist, eine Kreatur zu töten oder einen Gegenstand zu zerstören.",
+        "Schaden verringert Trefferpunkte, Heilung stellt Trefferpunkte wieder her."
+      ],
+      "details": "Trefferpunkte (TP) sind ein Maß dafür, wie schwierig es ist, eine Kreatur zu töten oder einen Gegenstand zu zerstören. Schaden verringert Trefferpunkte, Heilung stellt Trefferpunkte wieder her. Deine Trefferpunkte können dein Trefferpunktemaximum nicht überschreiten, und du kannst nicht weniger als 0 Trefferpunkte haben. Siehe auch Gegenstände zerstören und Die Spielregeln (Schaden und Heilung).",
+      "verweise": [
+        "srd521:rule/breaking-objects"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:attitude/hostile",
+      "titel": "Feindlich gesinnt",
+      "kategorie": "mechanik",
+      "unterkategorie": "Haltung",
+      "kurzfassung": [
+        "Eine feindlich gesinnte Kreatur steht dir negativ gegenüber.",
+        "Du bist bei Attributswürfen zum Beeinflussen von Kreaturen, die dir feindlich gesinnt sind, im Nachteil."
+      ],
+      "details": "Eine feindlich gesinnte Kreatur steht dir negativ gegenüber. Du bist bei Attributswürfen zum Beeinflussen von Kreaturen, die dir feindlich gesinnt sind, im Nachteil. Siehe auch [[Beeinflussen_[Aktion]|Beeinflussen]].",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/hover",
+      "titel": "Schweben",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Manche Kreaturen können schweben, wie in ihren Wertekästen vermerkt, und manche Zauber und andere Effekte gewähren die Fähigkeit zu schweben.",
+        "Während des Flugs zu schweben verhindert, dass du unter bestimmten Umständen abstürzt."
+      ],
+      "details": "Manche Kreaturen können schweben, wie in ihren Wertekästen vermerkt, und manche Zauber und andere Effekte gewähren die Fähigkeit zu schweben. Während des Flugs zu schweben verhindert, dass du unter bestimmten Umständen abstürzt. Siehe auch Fliegen.",
+      "verweise": [
+        "srd521:rule/flying"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/illusions",
+      "titel": "Illusionen",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Manche Zauber und anderen Effekte erzeugen magische Illusionen.",
+        "Ein solcher Effekt definiert, was die Illusion tut und welche Sinne oder mentalen Bereiche sie täuscht."
+      ],
+      "details": "Manche Zauber und anderen Effekte erzeugen magische Illusionen. Ein solcher Effekt definiert, was die Illusion tut und welche Sinne oder mentalen Bereiche sie täuscht.\n\nWenn eine Illusion sich im Raum manifestiert, ist sie körperlos und hat kein Gewicht, doch sie wirkt von der Umgebung betroffen, als wäre sie real, sofern der hervorrufende Effekt nichts anderes angibt. Beispiel: Die visuelle Illusion einer Kreatur wirft Schatten und verursacht Reflexionen, und Wind scheint sie zu beeinflussen. Entsprechend erzeugt eine akustische Illusion bei passenden räumlichen Gegebenheiten Echos.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/immunity",
+      "titel": "Immunität",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Wenn du gegen eine Schadensart oder einen Zustand immun bist, kannst du davon in keiner Weise beeinflusst werden."
+      ],
+      "details": "Wenn du gegen eine Schadensart oder einen Zustand immun bist, kannst du davon in keiner Weise beeinflusst werden.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/improvised-weapons",
+      "titel": "Improvisierte Waffen",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Eine improvisierte Waffe ist ein Gegenstand, der behelfsmäßig als Waffe geführt wird, beispielsweise eine zerbrochene Flasche, ein Tischbein oder eine…",
+        "Übung: Du fügst Angriffswürfen mit einer improvisierten Waffe nicht deinen Übungsbonus hinzu.",
+        "Schaden: Bei einem Treffer bewirkt die Waffe 1W4 Schaden einer Art, die dem SL beim jeweiligen Gegenstand passend erscheint.",
+        "Reichweite: Wird die Waffe geworfen, so liegt die Grundreichweite bei sechs Metern und die Maximalreichweite bei 18 Metern.",
+        "Waffenäquivalente: Wenn eine improvisierte Waffe an eine einfache Waffe oder eine Kriegswaffe erinnert, kann der SL bestimmen, dass sie wie diese Waffe…"
+      ],
+      "details": "Eine improvisierte Waffe ist ein Gegenstand, der behelfsmäßig als Waffe geführt wird, beispielsweise eine zerbrochene Flasche, ein Tischbein oder eine Bratpfanne. Auch einfache Waffen und Kriegswaffen gelten als improvisierte Waffen, wenn sie anders als vorgesehen verwendet werden. Wenn beispielsweise mit einer Fernkampfwaffe ein Nahkampfangriff ausgeführt oder eine Nahkampfwaffe ohne Wurfwaffe-Eigenschaft geworfen wird, so zählt sie bei diesem Angriff als improvisierte Waffe. Für improvisierte Waffen gelten die nachstehenden Regeln.\n\n**Übung.** Du fügst Angriffswürfen mit einer improvisierten Waffe nicht deinen Übungsbonus hinzu.\n\n**Schaden.** Bei einem Treffer bewirkt die Waffe 1W4 Schaden einer Art, die dem SL beim jeweiligen Gegenstand passend erscheint.\n\n**Reichweite.** Wird die Waffe geworfen, so liegt die Grundreichweite bei sechs Metern und die Maximalreichweite bei 18 Metern.\n\n**Waffenäquivalente.** Wenn eine improvisierte Waffe an eine einfache Waffe oder eine Kriegswaffe erinnert, kann der SL bestimmen, dass sie wie diese Waffe funktioniert. In dem Fall gelten die Regeln dieser Waffe. Beispielsweise könnte der SL ein Tischbein als Knüppel behandeln.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:condition/incapacitated",
+      "titel": "Kampfunfähig",
+      "kategorie": "zustand",
+      "unterkategorie": "Zustand",
+      "kurzfassung": [
+        "Inaktiv: Du kannst keine Aktionen, Bonusaktionen oder Reaktionen ausführen.",
+        "Keine Konzentration: Deine Konzentration ist unterbrochen.",
+        "Stumm: Du kannst nicht sprechen.",
+        "Überrascht: Wenn du beim Auswürfeln der Initiative kampfunfähig bist, so bist du bei diesem Wurf im Nachteil."
+      ],
+      "details": "Wenn du den Zustand Kampfunfähig hast, wirken folgende Effekte auf dich:\n\n**Inaktiv.** Du kannst keine Aktionen, Bonusaktionen oder Reaktionen ausführen.\n\n**Keine Konzentration.** Deine Konzentration ist unterbrochen.\n\n**Stumm.** Du kannst nicht sprechen.\n\n**Überrascht.** Wenn du beim Auswürfeln der Initiative kampfunfähig bist, so bist du bei diesem Wurf im Nachteil.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:attitude/indifferent",
+      "titel": "Gleichgültig",
+      "kategorie": "mechanik",
+      "unterkategorie": "Haltung",
+      "kurzfassung": [
+        "Wenn eine Kreatur dir gegenüber gleichgültig ist, hat sie kein Interesse daran, dir zu helfen oder dich zu beeinträchtigen.",
+        "Gleichgültig ist die Standardhaltung von Monstern."
+      ],
+      "details": "Wenn eine Kreatur dir gegenüber gleichgültig ist, hat sie kein Interesse daran, dir zu helfen oder dich zu beeinträchtigen. Gleichgültig ist die Standardhaltung von Monstern. Siehe auch [[Beeinflussen_[Aktion]|Beeinflussen]].",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:action/influence",
+      "titel": "Beeinflussen",
+      "kategorie": "aktion",
+      "unterkategorie": "Aktion",
+      "aliase": [
+        "Überreden",
+        "Einschüchtern",
+        "Täuschen"
+      ],
+      "tags": [
+        "soziales",
+        "haltung"
+      ],
+      "kurzfassung": [
+        "SL bestimmt: Monster ist bereitwillig, nicht bereitwillig oder zögerlich",
+        "Bereitwillig: kein Wurf, Monster folgt auf seine Art · Nicht bereitwillig: kein Wurf, Monster weigert sich",
+        "Zögerlich: Attributswurf gegen SG 15 oder Intelligenzwert des Monsters (höherer Wert), beeinflusst durch seine Haltung",
+        "Würfe: Charisma (Auftreten, Einschüchtern, Täuschen, Überzeugen) oder Weisheit (Mit Tieren umgehen)",
+        "Misserfolg: 24 Stunden warten, bevor du es erneut auf diese Art versuchst"
+      ],
+      "details": "Mit der Beeinflussen-Aktion kannst du ein Monster zu etwas drängen. Beschreibe oder stelle rollenspielerisch dar, wie du mit dem Monster kommunizierst. Versuchst du, es zu täuschen, einzuschüchtern, zu amüsieren oder zu überreden? Der SL bestimmt dann, ob das Monster bereitwillig, nicht bereitwillig oder zögerlich auf deine Interaktion reagiert. Daraus ergibt sich, ob ein Attributswurf erforderlich ist, wie unten erläutert.\n\n**Bereitwillig.** Wenn deine Beeinflussung mit den Interessen des Monsters übereinstimmt, ist kein Attributswurf erforderlich: Das Monster kommt deinen Wünschen auf seine Art nach.\n\n**Nicht bereitwillig.** Wenn deine Beeinflussung mit den Interessen oder der Gesinnung des Monsters in Konflikt steht, ist kein Attributswurf erforderlich: Das Monster kommt deinen Wünschen nicht nach.\n\n**Zögerlich.** Wenn du das Monster zu etwas bewegen willst, was es nicht unbedingt tun will, musst du einen Attributswurf ausführen, der von der Haltung des Monsters betroffen ist: Gleichgültig, freundlich gesinnt oder feindlich gesinnt, wie jeweils in diesem Glossar definiert. In der Tabelle „Attributswürfe zum Beeinflussen\" findest du Vorschläge, welcher Attributswurf je nach deiner Interaktion mit dem Monster auszuführen ist. Der SL wählt den Attributswurf aus. Dieser hat einen Standard-SG in Höhe von 15 oder dem Intelligenzwert des Monsters, je nachdem, welcher Wert höher ist. Bei einem Erfolg tut das Monster, was du willst. Misslingt der Wurf, so musst du 24 Stunden (oder eine Dauer nach Vorgabe des SL) abwarten, ehe du erneut versuchen kannst, es auf diese Art zu beeinflussen.\n\n**Attributswürfe zum Beeinflussen**\n\n| Attributswurf | Interaktion |\n|---|---|\n| Charismawurf (Auftreten) | Ein Monster amüsieren |\n| Charismawurf (Einschüchtern) | Ein Monster einschüchtern |\n| Charismawurf (Täuschen) | Ein Monster täuschen, das dich versteht |\n| Charismawurf (Überzeugen) | Ein Monster überzeugen, das dich versteht |\n| Weisheitswurf (Mit Tieren umgehen) | Ein Tier oder eine Monstrosität sanft überreden |",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/initiative",
+      "titel": "Initiative",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Die Initiative bestimmt die Reihenfolge der Züge während eines Kampfs.",
+        "In den Kampfregeln unter „Die Spielregeln\" wird erläutert, wie die Initiative ausgewürfelt wird."
+      ],
+      "details": "Die Initiative bestimmt die Reihenfolge der Züge während eines Kampfs. In den Kampfregeln unter „Die Spielregeln\" wird erläutert, wie die Initiative ausgewürfelt wird.\n\nManchmal könnte der SL bestimmen, dass die Kampfteilnehmer ihre Initiativewerte verwenden, anstatt die Initiative auszuwürfeln. Dein Initiativewert entspricht 10 plus deinem Geschicklichkeitsmodifikator. Wenn du bei Initiativewürfen im Vorteil bist, erhöhe deinen Initiativewert um 5. Wenn du bei Initiativewürfen im Nachteil bist, verringere deinen Initiativewert um 5. Siehe auch Die Spielregeln (Kampf).",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:condition/invisible",
+      "titel": "Unsichtbar",
+      "kategorie": "zustand",
+      "unterkategorie": "Zustand",
+      "aliase": [
+        "unsichtbar sein"
+      ],
+      "tags": [
+        "kampf",
+        "sicht",
+        "verstecken"
+      ],
+      "kurzfassung": [
+        "Überraschung: Wenn du beim Auswürfeln der Initiative unsichtbar bist, so bist du bei diesem Wurf im Vorteil.",
+        "Verborgen: Du bist nicht von Effekten betroffen, die erfordern, dass du gesehen wirst, sofern der Effektwirker keine Möglichkeiten hat, dich trotz deiner…",
+        "Beeinträchtigte Angriffe: Angriffswürfe gegen dich sind im Nachteil, und du bist bei deinen Angriffswürfen im Vorteil."
+      ],
+      "details": "Wenn du den Zustand Unsichtbar hast, wirken folgende Effekte auf dich:\n\n**Überraschung.** Wenn du beim Auswürfeln der Initiative unsichtbar bist, so bist du bei diesem Wurf im Vorteil.\n\n**Verborgen.** Du bist nicht von Effekten betroffen, die erfordern, dass du gesehen wirst, sofern der Effektwirker keine Möglichkeiten hat, dich trotz deiner Unsichtbarkeit zu sehen. Ausrüstung, die du trägst oder hältst, ist ebenfalls verborgen.\n\n**Beeinträchtigte Angriffe.** Angriffswürfe gegen dich sind im Nachteil, und du bist bei deinen Angriffswürfen im Vorteil. Wenn eine Kreatur Möglichkeiten hat, dich trotz deiner Unsichtbarkeit zu sehen, erhältst du diesen Vorzug gegen diese Kreatur nicht.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/jumping",
+      "titel": "Springen",
+      "kategorie": "mechanik",
+      "aliase": [
+        "Sprung"
+      ],
+      "tags": [
+        "bewegung"
+      ],
+      "kurzfassung": [
+        "Weitsprung: bis zu ⅓ des Stärkewerts in Metern (mit 3 m Anlauf), aus dem Stand halb so weit",
+        "Hochsprung: ⅓ von (Stärkemodifikator + 3) in Metern (mit 3 m Anlauf), aus dem Stand halb so hoch",
+        "Jeder gesprungene Meter kostet einen Meter Bewegungsrate"
+      ],
+      "details": "Beim Springen kannst du entweder einen Hochsprung (vertikal) oder einen Weitsprung (horizontal) ausführen. Siehe auch Hochsprung und Weitsprung.",
+      "verweise": [
+        "srd521:rule/high-jump",
+        "srd521:rule/long-jump"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/knocking-out-a-creature",
+      "titel": "Kreaturen in den Zustand Bewusstlos versetzen",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Wenn du die Trefferpunkte einer Kreatur mit einem Nahkampfangriff auf 0 senken würdest, kannst du sie stattdessen auf 1 Trefferpunkt senken.",
+        "In diesem Fall hat die Kreatur den Zustand Bewusstlos und beginnt eine kurze Rast."
+      ],
+      "details": "Wenn du die Trefferpunkte einer Kreatur mit einem Nahkampfangriff auf 0 senken würdest, kannst du sie stattdessen auf 1 Trefferpunkt senken. In diesem Fall hat die Kreatur den Zustand Bewusstlos und beginnt eine kurze Rast.\n\nDie Kreatur bleibt bewusstlos, bis sie Trefferpunkte zurückerhält, oder bis ihr jemand mit einer Aktion und einem erfolgreichen SG-10-Weisheitswurf (Heilkunde) Erste Hilfe leistet.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/lightly-obscured",
+      "titel": "Leicht verschleiert",
+      "kategorie": "mechanik",
+      "aliase": [
+        "leicht verdeckt",
+        "Zwielicht"
+      ],
+      "tags": [
+        "sicht",
+        "erkundung"
+      ],
+      "kurzfassung": [
+        "Du bist bei Weisheitswürfen (Wahrnehmung) im Nachteil, die du ausführst, um etwas in einem leicht verschleierten Bereich zu sehen."
+      ],
+      "details": "Du bist bei Weisheitswürfen (Wahrnehmung) im Nachteil, die du ausführst, um etwas in einem leicht verschleierten Bereich zu sehen. Siehe auch Dämmriges Licht und Die Spielregeln (Erkundung).",
+      "verweise": [
+        "srd521:rule/dim-light"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:area/line",
+      "titel": "Linie",
+      "kategorie": "mechanik",
+      "unterkategorie": "Wirkungsbereich",
+      "kurzfassung": [
+        "Eine Linie ist ein Wirkungsbereich, der in gerader Linie von einem Ursprungspunkt ausgeht.",
+        "Länge und Breite dieses Wirkungsbereichs sind in der Beschreibung definiert."
+      ],
+      "details": "Eine Linie ist ein Wirkungsbereich, der in gerader Linie von einem Ursprungspunkt ausgeht. Länge und Breite dieses Wirkungsbereichs sind in der Beschreibung definiert. Der Effekt, der die Linie erzeugt, definiert ihre Länge und Breite.\n\nDer Ursprungspunkt einer Linie ist nicht im Wirkungsbereich enthalten, es sei denn, der Wirker beschließt dies.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/long-jump",
+      "titel": "Weitsprung",
+      "kategorie": "mechanik",
+      "aliase": [
+        "Weite springen"
+      ],
+      "tags": [
+        "bewegung"
+      ],
+      "kurzfassung": [
+        "Bis zu ⅓ deines Stärkewerts in Metern mit mindestens 3 m Anlauf, aus dem Stand halb so weit",
+        "Jeder gesprungene Meter kostet einen Meter Bewegungsrate",
+        "Landung in schwierigem Gelände: SG-10-Geschicklichkeitswurf (Akrobatik), sonst Liegend",
+        "Niedriges Hindernis (≤ ¼ der Sprungweite): SL kann SG-10-Stärkewurf (Athletik) verlangen"
+      ],
+      "details": "Bei einem Weitsprung springst du bis zu einer Anzahl von Metern, die einem Drittel deines Stärkewerts entspricht, sofern du unmittelbar vor dem Sprung mindestens drei Meter zurückgelegt hast. Bei einem Weitsprung aus dem Stand kannst du nur halb so weit springen. In beiden Fällen kostet dich jeder gesprungene Meter einen Meter deiner Bewegungsrate.\n\nWenn du in schwierigem Gelände landest, musst du einen SG-10-Geschicklichkeitswurf (Akrobatik) bestehen, um auf den Füßen zu landen. Bei einem Misserfolg hast du den Zustand Liegend.\n\nDiese Weitsprung-Regel geht davon aus, dass die Höhe des Sprungs keine Rolle spielt (wie bei einem Sprung über einen Fluss oder eine Felsspalte). Der SL kann einen erfolgreichen SG-10-Stärkewurf (Athletik) von dir verlangen, wenn du ein niedriges Hindernis wie eine Hecke oder eine niedrige Mauer (nicht höher als ein Viertel deiner Sprungdistanz) überwinden willst. Misslingt der Wurf, so kollidierst du mit dem Hindernis.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/long-rest",
+      "titel": "Lange Rast",
+      "kategorie": "mechanik",
+      "aliase": [
+        "Rast",
+        "Nachtruhe",
+        "Schlafen"
+      ],
+      "tags": [
+        "rast",
+        "heilung"
+      ],
+      "kurzfassung": [
+        "Eine lange Rast ist eine ausgedehnte Ruhepause von mindestens acht Stunden, die jeder Kreatur zur Verfügung steht.",
+        "Vorzüge der Rast: Du musst mindestens einen Trefferpunkt haben, um eine lange Rast zu beginnen.",
+        "Alle TP zurückerhalten: Du erhältst alle verlorenen Trefferpunkte und alle verbrauchten Trefferpunktewürfel zurück.",
+        "Attributswerte wiederhergestellt: Wenn deine Attributswerte verringert waren, sind sie jetzt wieder normal.",
+        "Erschöpfung verringert: Wenn du Erschöpfungsstufen hattest, werden diese um eine Stufe verringert.",
+        "Besonderes Merkmal: Manche Merkmale werden durch eine lange Rast aufgeladen."
+      ],
+      "details": "Eine lange Rast ist eine ausgedehnte Ruhepause von mindestens acht Stunden, die jeder Kreatur zur Verfügung steht. Während einer langen Rast schläfst du mindestens sechs Stunden lang und führst höchstens zwei Stunden lang leichte Aktivitäten wie Lesen, Reden, Essen oder Wache halten aus.\n\nWährend du schläfst, hast du den Zustand Bewusstlos. Hast du eine lange Rast beendet, so musst du mindestens 16 Stunden warten, ehe du die nächste beginnst.\n\n**Vorzüge der Rast.** Du musst mindestens einen Trefferpunkt haben, um eine lange Rast zu beginnen. Wenn du die Rast beendest, erhältst du die folgenden Vorzüge:\n\n- **Alle TP zurückerhalten.** Du erhältst alle verlorenen Trefferpunkte und alle verbrauchten Trefferpunktewürfel zurück. Wenn dein Trefferpunktemaximum verringert wurde, ist es jetzt wieder normal.\n- **Attributswerte wiederhergestellt.** Wenn deine Attributswerte verringert waren, sind sie jetzt wieder normal.\n- **Erschöpfung verringert.** Wenn du Erschöpfungsstufen hattest, werden diese um eine Stufe verringert.\n- **Besonderes Merkmal.** Manche Merkmale werden durch eine lange Rast aufgeladen. Wenn du ein solches Merkmal hast, wird es wie in seiner Beschreibung angegeben aufgeladen.\n\n**Die Rast unterbrechen.** Eine lange Rast kann auf folgende Arten unterbrochen werden: Initiative auswürfeln, einen Zauber wirken, der kein Zaubertrick ist, Schaden erleiden, oder eine Stunde lang gehen oder andere körperliche Anstrengungen unternehmen. Wenn du vor der Unterbrechung mindestens eine Stunde lang gerastet hast, erhältst du die Vorzüge einer kurzen Rast. Siehe auch Kurze Rast.\n\nDu kannst die lange Rast unmittelbar nach der Unterbrechung fortsetzen. In diesem Fall ist pro Unterbrechung eine zusätzliche Stunde Rast erforderlich, um diese zu beenden.",
+      "verweise": [
+        "srd521:rule/short-rest"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:action/magic",
+      "titel": "Magie",
+      "kategorie": "aktion",
+      "unterkategorie": "Aktion",
+      "aliase": [
+        "Zauber wirken",
+        "magische Aktion"
+      ],
+      "tags": [
+        "zauber"
+      ],
+      "kurzfassung": [
+        "Zauber mit Zeitaufwand 1 Aktion wirken oder Merkmal/magischen Gegenstand mit magischer Aktion aktivieren",
+        "Zeitaufwand ab 1 Minute: jede Runde die magische Aktion ausführen und Konzentration halten",
+        "Bricht die Konzentration dabei ab, misslingt der Zauber – der Zauberplatz wird nicht verbraucht"
+      ],
+      "details": "Wenn du eine magische Aktion ausführst, wirkst du einen Zauber mit dem Zeitaufwand von einer Aktion oder verwendest ein Merkmal oder einen magischen Gegenstand, bei dem eine magische Aktion zum Aktivieren erforderlich ist.\n\nWenn du einen Zauber wirkst, dessen Zeitaufwand mindestens eine Minute beträgt, musst du die magische Aktion in jedem Zug während des Zeitaufwands ausführen und währenddessen deine Konzentration aufrechterhalten. Wird deine Konzentration unterbrochen, so misslingt der Zauber. In diesem Fall wird der Zauberplatz nicht verbraucht. Siehe auch Konzentration.",
+      "verweise": [
+        "srd521:rule/concentration"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/magical-effect",
+      "titel": "Magischer Effekt",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Ein Effekt ist magisch, wenn er durch einen Zauber, einen magischen Gegenstand oder ein Phänomen erzeugt wird, das durch eine Regel als magisch klassifiziert…"
+      ],
+      "details": "Ein Effekt ist magisch, wenn er durch einen Zauber, einen magischen Gegenstand oder ein Phänomen erzeugt wird, das durch eine Regel als magisch klassifiziert ist.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:hazard/malnutrition",
+      "titel": "Unterernährung",
+      "kategorie": "mechanik",
+      "unterkategorie": "Gefahr",
+      "kurzfassung": [
+        "Kreaturen benötigen täglich eine gewisse Menge von Nahrung je nach ihrer Größe, wie in der Tabelle „Täglicher Nahrungsbedarf\" dargestellt.",
+        "Täglicher Nahrungsbedarf"
+      ],
+      "details": "Kreaturen benötigen täglich eine gewisse Menge von Nahrung je nach ihrer Größe, wie in der Tabelle „Täglicher Nahrungsbedarf\" dargestellt. Eine Kreatur, die weniger als die Hälfte der täglich erforderlichen Nahrungsmenge zu sich nimmt, muss einen SG-10-Konstitutionsrettungswurf bestehen, oder sie erhält am Ende des Tages eine Erschöpfungsstufe. Eine Kreatur, die fünf Tage lang nichts isst, erhält am Ende des fünften Tages automatisch eine Erschöpfungsstufe sowie am Ende jedes weiteren Tages ohne Nahrung eine zusätzliche Erschöpfungsstufe.\n\nErschöpfung durch Unterernährung kann nicht entfernt werden, ehe die Kreatur nicht die vollständige Tagesmenge an Nahrung zu sich nimmt. Siehe auch [[Erschöpfung_[Zustand]|Erschöpfung]].\n\n**Täglicher Nahrungsbedarf**\n\n| Größe | Nahrung |\n|---|---|\n| Winzig | 125 Gramm |\n| Klein | 500 Gramm |\n| Mittel | 500 Gramm |\n| Groß | 2 Kilogramm |\n| Riesig | 8 Kilogramm |\n| Gigantisch | 32 Kilogramm |",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/monster",
+      "titel": "Monster",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Ein Monster ist eine vom SL kontrollierte Kreatur – auch dann, wenn die Kreatur wohlwollend ist."
+      ],
+      "details": "Ein Monster ist eine vom SL kontrollierte Kreatur – auch dann, wenn die Kreatur wohlwollend ist. Siehe auch Kreatur und NSC.",
+      "verweise": [
+        "srd521:rule/creature",
+        "srd521:rule/nonplayer-character"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/nonplayer-character",
+      "titel": "Nichtspielercharakter",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Ein Nichtspielercharakter (NSC) ist ein Monster, das einen Personennamen und eine eigene Persönlichkeit hat."
+      ],
+      "details": "Ein Nichtspielercharakter (NSC) ist ein Monster, das einen Personennamen und eine eigene Persönlichkeit hat. Siehe auch Monster.",
+      "verweise": [
+        "srd521:rule/monster"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/object",
+      "titel": "Gegenstand",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Ein Gegenstand ist ein unbelebtes, klar abgrenzbares Ding.",
+        "Zusammengesetzte Dinge wie Gebäude bestehen aus mehr als einem Gegenstand."
+      ],
+      "details": "Ein Gegenstand ist ein unbelebtes, klar abgrenzbares Ding. Zusammengesetzte Dinge wie Gebäude bestehen aus mehr als einem Gegenstand. Siehe auch Gegenstände zerstören.",
+      "verweise": [
+        "srd521:rule/breaking-objects"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/occupied-space",
+      "titel": "Besetzter Bereich",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Ein Bereich ist besetzt, wenn sich eine Kreatur darin befindet oder er vollständig mit Gegenständen angefüllt ist."
+      ],
+      "details": "Ein Bereich ist besetzt, wenn sich eine Kreatur darin befindet oder er vollständig mit Gegenständen angefüllt ist.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/opportunity-attacks",
+      "titel": "Gelegenheitsangriffe",
+      "kategorie": "aktion",
+      "unterkategorie": "Reaktion",
+      "aliase": [
+        "Gelegenheitsangriff",
+        "AoO",
+        "Opportunity Attack"
+      ],
+      "tags": [
+        "kampf",
+        "reaktion",
+        "bewegung"
+      ],
+      "kurzfassung": [
+        "Auslöser: Eine Kreatur, die du sehen kannst, verlässt deine Reichweite (per Aktion, Bonusaktion, Reaktion oder Bewegung)",
+        "Kosten: deine Reaktion – ein Nahkampfangriff mit Waffe oder waffenloser Angriff",
+        "Erfolgt unmittelbar, bevor die Kreatur deine Reichweite verlässt",
+        "Kein Auslöser bei Rückzug-Aktion"
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Kosten",
+          "effekt": "Reaktion"
+        },
+        {
+          "betrifft": "Auslöser",
+          "effekt": "Ziel verlässt Reichweite",
+          "bedingung": "Ziel ist sichtbar"
+        }
+      ],
+      "details": "Wenn eine Kreatur, die du sehen kannst, mithilfe ihrer Aktion, ihrer Bonusaktion, ihrer Reaktion oder einer ihrer Bewegungsraten deine Reichweite verlässt, kannst du einen Gelegenheitsangriff ausführen. Nutze dazu eine Reaktion, um einen Nahkampfangriff mit einer Waffe oder einen waffenlosen Angriff gegen die provozierende Kreatur auszuführen. Der Angriff erfolgt unmittelbar, bevor die Kreatur deine Reichweite verlässt. Siehe auch Die Spielregeln (Kampf).",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:condition/paralyzed",
+      "titel": "Gelähmt",
+      "kategorie": "zustand",
+      "unterkategorie": "Zustand",
+      "kurzfassung": [
+        "Kampfunfähig: Du hast den Zustand Kampfunfähig.",
+        "Keine Bewegungsrate: Deine Bewegungsrate beträgt 0 und kann nicht erhöht werden.",
+        "Beeinträchtigte Rettungswürfe: Du scheiterst bei Stärke- und Geschicklichkeitsrettungswürfen automatisch.",
+        "Beeinträchtigte Angriffe: Angriffswürfe gegen dich sind im Vorteil.",
+        "Automatische kritische Treffer: Jeder Angriffswurf, der dich trifft, ist ein kritischer Treffer, sofern der Angreifer sich im Abstand von bis zu 1,5 Metern…"
+      ],
+      "details": "Wenn du den Zustand Gelähmt hast, wirken folgende Effekte auf dich:\n\n**Kampfunfähig.** Du hast den Zustand Kampfunfähig.\n\n**Keine Bewegungsrate.** Deine Bewegungsrate beträgt 0 und kann nicht erhöht werden.\n\n**Beeinträchtigte Rettungswürfe.** Du scheiterst bei Stärke- und Geschicklichkeitsrettungswürfen automatisch.\n\n**Beeinträchtigte Angriffe.** Angriffswürfe gegen dich sind im Vorteil.\n\n**Automatische kritische Treffer.** Jeder Angriffswurf, der dich trifft, ist ein kritischer Treffer, sofern der Angreifer sich im Abstand von bis zu 1,5 Metern von dir befindet.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/passive-perception",
+      "titel": "Passive Wahrnehmung",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Passive Wahrnehmung ist ein Wert, der für die allgemeine Aufmerksamkeit einer Kreatur ihrer Umgebung gegenüber steht.",
+        "Der SL verwendet diesen Wert, um zu ermitteln, ob eine Kreatur etwas bemerkt, ohne dazu einen Weisheitswurf (Wahrnehmung) auszuführen."
+      ],
+      "details": "Passive Wahrnehmung ist ein Wert, der für die allgemeine Aufmerksamkeit einer Kreatur ihrer Umgebung gegenüber steht. Der SL verwendet diesen Wert, um zu ermitteln, ob eine Kreatur etwas bemerkt, ohne dazu einen Weisheitswurf (Wahrnehmung) auszuführen.\n\nDie passive Wahrnehmung einer Kreatur entspricht 10 plus ihrem Bonus auf Weisheitswürfe (Wahrnehmung). Wenn die Kreatur bei solchen Würfen im Vorteil ist, erhöhe den Wert um 5. Wenn die Kreatur bei solchen Würfen im Nachteil ist, verringere den Wert um 5. Beispiel: Ein Charakter der 1. Stufe mit einem Weisheitswert von 15 und Übung in Wahrnehmung hat eine passive Wahrnehmung von 14 (10+2+2). Wenn dieser Charakter bei Weisheitswürfen (Wahrnehmung) im Vorteil ist, beträgt der Wert 19.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/per-day",
+      "titel": "Pro Tag",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Wenn eine Regel besagt, dass du etwas eine bestimmte Anzahl von Malen pro Tag anwenden kannst, so bedeutet dies, dass du nach Verbrauch dieser Anzahl eine…"
+      ],
+      "details": "Wenn eine Regel besagt, dass du etwas eine bestimmte Anzahl von Malen pro Tag anwenden kannst, so bedeutet dies, dass du nach Verbrauch dieser Anzahl eine lange Rast beenden musst, um es erneut anwenden zu können.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:condition/petrified",
+      "titel": "Versteinert",
+      "kategorie": "zustand",
+      "unterkategorie": "Zustand",
+      "kurzfassung": [
+        "In unbelebte Substanz verwandelt: Du wirst mit allen nichtmagischen Gegenständen, die du trägst oder hältst, in eine massive unbelebte Substanz (normalerweise…",
+        "Kampfunfähig: Du hast den Zustand Kampfunfähig.",
+        "Keine Bewegungsrate: Deine Bewegungsrate beträgt 0 und kann nicht erhöht werden.",
+        "Beeinträchtigte Angriffe: Angriffswürfe gegen dich sind im Vorteil.",
+        "Beeinträchtigte Rettungswürfe: Du scheiterst bei Stärke- und Geschicklichkeitsrettungswürfen automatisch.",
+        "Resistenz gegen Schaden: Du bist gegen alle Schadensarten resistent."
+      ],
+      "details": "Wenn du den Zustand Versteinert hast, wirken folgende Effekte auf dich:\n\n**In unbelebte Substanz verwandelt.** Du wirst mit allen nichtmagischen Gegenständen, die du trägst oder hältst, in eine massive unbelebte Substanz (normalerweise Stein) verwandelt. Dein Gewicht erhöht sich auf das Zehnfache, und du hörst auf zu altern.\n\n**Kampfunfähig.** Du hast den Zustand Kampfunfähig.\n\n**Keine Bewegungsrate.** Deine Bewegungsrate beträgt 0 und kann nicht erhöht werden.\n\n**Beeinträchtigte Angriffe.** Angriffswürfe gegen dich sind im Vorteil.\n\n**Beeinträchtigte Rettungswürfe.** Du scheiterst bei Stärke- und Geschicklichkeitsrettungswürfen automatisch.\n\n**Resistenz gegen Schaden.** Du bist gegen alle Schadensarten resistent.\n\n**Immunität gegen Gift.** Du bist gegen den Zustand Vergiftet immun.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/player-character",
+      "titel": "Spielercharakter",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Ein Spielercharakter ist ein Charakter, der von einem Spieler kontrolliert wird."
+      ],
+      "details": "Ein Spielercharakter ist ein Charakter, der von einem Spieler kontrolliert wird. Siehe auch Charaktererstellung.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:condition/poisoned",
+      "titel": "Vergiftet",
+      "kategorie": "zustand",
+      "unterkategorie": "Zustand",
+      "aliase": [
+        "Gift",
+        "Vergiftung"
+      ],
+      "tags": [
+        "kampf",
+        "nachteil"
+      ],
+      "kurzfassung": [
+        "Beeinträchtigte Attributs- und Angriffswürfe: Du bist bei Angriffs- und Attributswürfen im Nachteil."
+      ],
+      "mechanik": [
+        {
+          "betrifft": "Angriffswürfe",
+          "effekt": "Nachteil"
+        },
+        {
+          "betrifft": "Attributswürfe",
+          "effekt": "Nachteil"
+        }
+      ],
+      "beispiele": [
+        "Nach einem Spinnenbiss greift die Kämpferin mit Nachteil an, bis der Zustand endet."
+      ],
+      "details": "Wenn du den Zustand Vergiftet hast, wirkt folgender Effekt auf dich:\n\n**Beeinträchtigte Attributs- und Angriffswürfe.** Du bist bei Angriffs- und Attributswürfen im Nachteil.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/possession",
+      "titel": "Besessenheit",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Manche Effekte bewirken, dass eine Kreatur von einem anderen Wesen besessen ist.",
+        "Der Effekt der Inbesitznahme definiert, wie die Besessenheit funktioniert."
+      ],
+      "details": "Manche Effekte bewirken, dass eine Kreatur von einem anderen Wesen besessen ist. Der Effekt der Inbesitznahme definiert, wie die Besessenheit funktioniert. Besessenheit kann durch den Zauber Schutz vor Gut und Böse verhindert und durch den Zauber Gutes und Böses bannen beendet werden.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/proficiency",
+      "titel": "Übung",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Wenn du Übung in etwas hast, kannst du jeder W20-Prüfung, die du damit ausführst, deinen Übungsbonus hinzufügen.",
+        "Eine Kreatur könnte Übung in einer Fertigkeit, einem Rettungswurf oder im Umgang mit einer Waffe oder einem Werkzeug haben."
+      ],
+      "details": "Wenn du Übung in etwas hast, kannst du jeder W20-Prüfung, die du damit ausführst, deinen Übungsbonus hinzufügen. Eine Kreatur könnte Übung in einer Fertigkeit, einem Rettungswurf oder im Umgang mit einer Waffe oder einem Werkzeug haben. Siehe auch Die Spielregeln (Übung).",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:condition/prone",
+      "titel": "Liegend",
+      "kategorie": "zustand",
+      "unterkategorie": "Zustand",
+      "aliase": [
+        "umgestoßen",
+        "am Boden"
+      ],
+      "tags": [
+        "kampf",
+        "bewegung"
+      ],
+      "kurzfassung": [
+        "Eingeschränkte Bewegung: Deine einzigen Bewegungsmöglichkeiten bestehen darin, entweder zu kriechen oder Bewegung in Höhe der Hälfte deiner Bewegungsrate…",
+        "Beeinträchtigte Angriffe: Du bist bei Angriffswürfen im Nachteil."
+      ],
+      "details": "Wenn du den Zustand Liegend hast, wirken folgende Effekte auf dich:\n\n**Eingeschränkte Bewegung.** Deine einzigen Bewegungsmöglichkeiten bestehen darin, entweder zu kriechen oder Bewegung in Höhe der Hälfte deiner Bewegungsrate (abgerundet) zu verbrauchen, um aufzustehen und den Zustand damit zu beenden. Wenn deine Bewegungsrate 0 beträgt, kannst du nicht aufstehen.\n\n**Beeinträchtigte Angriffe.** Du bist bei Angriffswürfen im Nachteil. Angriffswürfe gegen dich sind im Vorteil, wenn der Angreifer sich im Abstand von bis zu 1,5 Metern von dir befindet. Anderenfalls sind Angriffswürfe gegen dich im Nachteil.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/reaction",
+      "titel": "Reaktion",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Eine Reaktion ist eine besondere Aktion, die als Antwort auf einen in der Beschreibung der Reaktion definierten Auslöser erfolgt.",
+        "Du kannst eine Reaktion auch während des Zugs einer anderen Kreatur ausführen."
+      ],
+      "details": "Eine Reaktion ist eine besondere Aktion, die als Antwort auf einen in der Beschreibung der Reaktion definierten Auslöser erfolgt. Du kannst eine Reaktion auch während des Zugs einer anderen Kreatur ausführen. Wenn du sie in deinem Zug ausführst, kannst du dies auch dann tun, wenn du bereits eine Aktion, eine Bonusaktion oder beides ausgeführt hast. Wenn du eine Reaktion ausgeführt hast, kannst du bis zum Beginn deines nächsten Zugs keine weitere Reaktion ausführen. Der Gelegenheitsangriff ist eine Reaktion, die allen Kreaturen zur Verfügung steht. Siehe auch Gelegenheitsangriffe und Die Spielregeln (Aktionen).",
+      "verweise": [
+        "srd521:rule/opportunity-attacks"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:action/ready",
+      "titel": "Vorbereiten",
+      "kategorie": "aktion",
+      "unterkategorie": "Aktion",
+      "aliase": [
+        "Vorbereitete Aktion",
+        "Ready"
+      ],
+      "tags": [
+        "kampf",
+        "reaktion"
+      ],
+      "kurzfassung": [
+        "Wahrnehmbaren Auslöser und Handlung festlegen (Aktion oder Bewegung bis zur vollen Bewegungsrate)",
+        "Tritt der Auslöser vor deinem nächsten Zug ein, handelst du mit deiner Reaktion – oder ignorierst ihn",
+        "Zauber: nur mit Zeitaufwand 1 Aktion; jetzt wirken, Effekt per Reaktion freisetzen; erfordert Konzentration bis zu deinem nächsten Zug",
+        "Wird die Konzentration unterbrochen, misslingt der Zauber (Ressourcen sind verbraucht)"
+      ],
+      "details": "Du führst die Vorbereiten-Aktion aus, um auf bestimmte Umstände zu warten, ehe du handelst. Dazu führst du in deinem Zug diese Aktion aus, die dich dann vor Beginn deines nächstes Zugs handeln lässt, indem du deine Reaktion ausführst.\n\nZunächst musst du festlegen, welcher wahrnehmbare Umstand deine Reaktion auslösen soll. Dann legst du fest, welche Handlung du vollziehen willst, wenn der Umstand eintritt. Dies kann eine Aktion, aber auch eine Bewegung bis zum vollen Umfang deiner Bewegungsrate sein. Beispiel: „Wenn der Kultist die Falltür betritt, bediene ich den Hebel, der sie öffnet\". Oder: „Wenn der Zombie sich neben mich stellt, bewege ich mich weg.\"\n\nWenn der Auslöser eintritt, kannst du entweder deine Reaktion unmittelbar danach ausführen oder den Auslöser ignorieren.\n\nBereitest du einen Zauberspruch vor, so wirkst du ihn wie gewohnt (und verbrauchst dabei die erforderlichen Ressourcen), setzt seinen Effekt aber erst dann mit deiner Reaktion frei, wenn der Auslöser eintritt. Es können nur Zauber mit einem Zeitaufwand von einer Aktion vorbereitet werden, und das Aufrechterhalten ihrer Magie erfordert Konzentration, die du bis zum Beginn deines nächsten Zugs aufrechterhalten kannst. Wenn deine Konzentration unterbrochen wird, misslingt der Zauber.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/resistance",
+      "titel": "Resistenz",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Wenn du gegen eine Schadensart resistent bist, ist der Schaden dieser Art gegen dich halbiert (abgerundet).",
+        "Die Resistenz wird pro Instanz des Schadens nur einmal angewendet."
+      ],
+      "details": "Wenn du gegen eine Schadensart resistent bist, ist der Schaden dieser Art gegen dich halbiert (abgerundet). Die Resistenz wird pro Instanz des Schadens nur einmal angewendet. Siehe auch Die Spielregeln (Schaden und Heilung).",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:condition/restrained",
+      "titel": "Festgesetzt",
+      "kategorie": "zustand",
+      "unterkategorie": "Zustand",
+      "kurzfassung": [
+        "Keine Bewegungsrate: Deine Bewegungsrate beträgt 0 und kann nicht erhöht werden.",
+        "Beeinträchtigte Angriffe: Angriffswürfe gegen dich sind im Vorteil, und deine Angriffswürfe sind im Nachteil.",
+        "Beeinträchtigte Rettungswürfe: Du bist bei Geschicklichkeitsrettungswürfen im Nachteil."
+      ],
+      "details": "Wenn du den Zustand Festgesetzt hast, wirken folgende Effekte auf dich:\n\n**Keine Bewegungsrate.** Deine Bewegungsrate beträgt 0 und kann nicht erhöht werden.\n\n**Beeinträchtigte Angriffe.** Angriffswürfe gegen dich sind im Vorteil, und deine Angriffswürfe sind im Nachteil.\n\n**Beeinträchtigte Rettungswürfe.** Du bist bei Geschicklichkeitsrettungswürfen im Nachteil.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/ritual",
+      "titel": "Ritual",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Wenn du einen Zauber vorbereitet hast, der als Ritual gekennzeichnet ist, kannst du diesen Zauber als Ritual wirken.",
+        "Es dauert zehn Minuten länger als sonst, die Ritualversion eines Zaubers zu wirken."
+      ],
+      "details": "Wenn du einen Zauber vorbereitet hast, der als Ritual gekennzeichnet ist, kannst du diesen Zauber als Ritual wirken. Es dauert zehn Minuten länger als sonst, die Ritualversion eines Zaubers zu wirken. Außerdem wird kein Zauberplatz verbraucht, was bedeutet, dass die Ritualversion nicht auf höheren Graden gewirkt werden kann. Siehe auch Zauber.",
+      "verweise": [
+        "srd521:rule/spell"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/round-down",
+      "titel": "Abrunden",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Wenn eine Zahl im Spiel multipliziert oder geteilt wird, rundest du das Ergebnis gegebenenfalls ab.",
+        "Selbst bei Dezimalstellen größer als fünf wird abgerundet."
+      ],
+      "details": "Wenn eine Zahl im Spiel multipliziert oder geteilt wird, rundest du das Ergebnis gegebenenfalls ab. Selbst bei Dezimalstellen größer als fünf wird abgerundet. Manche Regeln machen eine Ausnahme und besagen, dass du aufrunden sollst.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/save",
+      "titel": "RW",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "\"RW\" ist die Abkürzung von \"Rettungswurf\"."
+      ],
+      "details": "\"RW\" ist die Abkürzung von \"Rettungswurf\". Siehe auch Rettungswurf.",
+      "verweise": [
+        "srd521:rule/saving-throw"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/saving-throw",
+      "titel": "Rettungswurf",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Ein Rettungswurf (RW) repräsentiert den Versuch, Gefahren zu entgehen oder zu widerstehen.",
+        "Normalerweise führst du nur dann einen Rettungswurf aus, wenn eine Regel dies erfordert."
+      ],
+      "details": "Ein Rettungswurf (RW) repräsentiert den Versuch, Gefahren zu entgehen oder zu widerstehen. Normalerweise führst du nur dann einen Rettungswurf aus, wenn eine Regel dies erfordert. Du kannst beschließen, den Rettungswurf misslingen zu lassen, ohne zu würfeln. Das Ergebnis eines Rettungswurfs ist im Effekt beschrieben, der ihn stattfinden lässt. Wenn ein Ziel zu einem Rettungswurf gezwungen wird, den entsprechenden Attributswert jedoch nicht hat, misslingt der Rettungswurf automatisch. Siehe auch Die Spielregeln (W20-Prüfungen).",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:action/search",
+      "titel": "Suchen",
+      "kategorie": "aktion",
+      "unterkategorie": "Aktion",
+      "tags": [
+        "erkundung",
+        "wahrnehmung"
+      ],
+      "kurzfassung": [
+        "Weisheitswurf, um etwas Nicht-Offensichtliches zu finden",
+        "Heilkunde: Krankheit oder Todesursache · Motiv erkennen: Geisteszustand",
+        "Überlebenskunst: Spuren oder Nahrung · Wahrnehmung: verborgene Kreatur oder Gegenstand"
+      ],
+      "details": "Wenn du die Suchen-Aktion ausführst, führst du einen Weisheitswurf aus, um etwas zu finden oder zu erfahren, was nicht offenkundig ist. In der Tabelle „Suchen\" findest du Vorschläge, welche Fertigkeiten bei dieser Aktion gelten – je nachdem, was du finden willst.\n\n**Suchen**\n\n| Fertigkeit | Suche nach ... |\n|---|---|\n| Heilkunde | Krankheit oder Todesursache einer Kreatur |\n| Motiv erkennen | Geisteszustand einer Kreatur |\n| Überlebenskunst | Spuren oder Nahrung |\n| Wahrnehmung | Verborgene Kreatur/verborgener Gegenstand |",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/shape-shifting",
+      "titel": "Gestaltwandeln",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Wenn ein Effekt dich verwandelt, beispielsweise Tiergestalt oder der Zauber Verwandlung, ist in der Beschreibung des Effekts angegeben, was mit dir geschieht.",
+        "Sofern in der Beschreibung nicht anders angegeben, werden alle Effekte, die gerade auf dich wirken – Zustände, Zauber, Flüche und dergleichen – von einer…"
+      ],
+      "details": "Wenn ein Effekt dich verwandelt, beispielsweise Tiergestalt oder der Zauber Verwandlung, ist in der Beschreibung des Effekts angegeben, was mit dir geschieht. Sofern in der Beschreibung nicht anders angegeben, werden alle Effekte, die gerade auf dich wirken – Zustände, Zauber, Flüche und dergleichen – von einer Gestalt auf die andere übertragen. Wenn du stirbst, verwandelst du dich in deine wahre Gestalt zurück.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/short-rest",
+      "titel": "Kurze Rast",
+      "kategorie": "mechanik",
+      "aliase": [
+        "Rast",
+        "Verschnaufpause"
+      ],
+      "tags": [
+        "rast",
+        "heilung"
+      ],
+      "kurzfassung": [
+        "1 Stunde leichte Aktivität; mindestens 1 TP nötig",
+        "Trefferpunktewürfel einzeln verbrauchen: Wurf + KON-Modifikator (mindestens 1) TP zurück",
+        "Merkmale mit Aufladung durch kurze Rast werden aufgeladen",
+        "Unterbrochen durch: Initiative, Zauber (außer Zaubertrick) oder Schaden – dann kein Vorzug"
+      ],
+      "details": "Eine kurze Rast ist eine einstündige Ruhepause, während der eine Kreatur höchstens leichte Aktivitäten wie Lesen, Reden, Essen oder Wache halten ausführt. Du musst mindestens einen Trefferpunkt haben, um eine kurze Rast zu beginnen.\n\n**Vorzüge der Rast.** Wenn du die Rast beendest, erhältst du die folgenden Vorzüge:\n\n- **Trefferpunktewürfel verbrauchen.** Du kannst mindestens einen deiner Trefferpunktewürfel verbrauchen, um Trefferpunkte zurückzuerhalten. Würfle mit jedem Trefferpunktewürfel, den du auf diese Art verbrauchst, und füge dem Ergebnis deinen Konstitutionsmodifikator hinzu. Du erhältst Trefferpunkte in der Höhe des Gesamtergebnisses zurück (mindestens 1). Du kannst nach jedem Wurf entscheiden, ob du einen weiteren Trefferpunktewürfel verbrauchen willst.\n- **Besonderes Merkmal.** Manche Merkmale werden durch eine kurze Rast aufgeladen. Wenn du ein solches Merkmal hast, wird es wie in seiner Beschreibung angegeben aufgeladen.\n\n**Die Rast unterbrechen.** Eine kurze Rast kann auf folgende Arten unterbrochen werden: Initiative auswürfeln, einen Zauber wirken, der kein Zaubertrick ist, oder Schaden erleiden. Eine unterbrochene kurze Rast gewährt keine Vorzüge.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/simultaneous-effects",
+      "titel": "Gleichzeitige Effekte",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Wenn in einem Zug mehrere Dinge zugleich passieren, entscheidet die Person am Spieltisch, die gerade am Zug ist – Spieler oder SL –, in welcher Reihenfolge…",
+        "Beispiel: Wenn zu Beginn des Zugs eines Spielercharakters zwei Effekte auftreten, entscheidet der Spieler, welcher Effekt sich zuerst ereignet."
+      ],
+      "details": "Wenn in einem Zug mehrere Dinge zugleich passieren, entscheidet die Person am Spieltisch, die gerade am Zug ist – Spieler oder SL –, in welcher Reihenfolge diese Dinge geschehen. Beispiel: Wenn zu Beginn des Zugs eines Spielercharakters zwei Effekte auftreten, entscheidet der Spieler, welcher Effekt sich zuerst ereignet.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/size",
+      "titel": "Größe",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Kreaturen sowie Gegenstände gehören jeweils zu einer Größenkategorie: Winzig, Klein, Mittelgroß, Groß, Riesig oder Gigantisch.",
+        "Die Größe einer Kreatur bestimmt, wie viel Platz die Kreatur im Kampf einnimmt."
+      ],
+      "details": "Kreaturen sowie Gegenstände gehören jeweils zu einer Größenkategorie: Winzig, Klein, Mittelgroß, Groß, Riesig oder Gigantisch. Die Größe einer Kreatur bestimmt, wie viel Platz die Kreatur im Kampf einnimmt. Die Größe eines Gegenstands beeinflusst seine Trefferpunkte. Siehe auch Gegenstände zerstören und Die Spielregeln (Kampf).",
+      "verweise": [
+        "srd521:rule/breaking-objects"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/skill",
+      "titel": "Fertigkeit",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Eine Fertigkeit ist ein Spezialgebiet, das mit einem Attributswurf assoziiert ist.",
+        "Wenn du Übung in einer Fertigkeit hast und einen Attributswurf ausführst, der mit dieser Fertigkeit assoziiert ist, kannst du dem Ergebnis deinen Übungsbonus…"
+      ],
+      "details": "Eine Fertigkeit ist ein Spezialgebiet, das mit einem Attributswurf assoziiert ist. Wenn du Übung in einer Fertigkeit hast und einen Attributswurf ausführst, der mit dieser Fertigkeit assoziiert ist, kannst du dem Ergebnis deinen Übungsbonus hinzufügen. Siehe auch Die Spielregeln (Übung).",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/speed",
+      "titel": "Bewegungsrate",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Eine Kreatur hat eine Bewegungsrate.",
+        "Besondere Bewegungsraten: Manche Kreaturen haben besondere Bewegungsraten wie eine Flug-, Grab-, Kletter- oder Schwimmbewegungsrate, wie jeweils in diesem…",
+        "Änderungen deiner Bewegungsraten: Wenn ein Effekt deine Bewegungsrate vorübergehend erhöht oder verringert, werden besondere Bewegungsraten für die gleiche…"
+      ],
+      "details": "Eine Kreatur hat eine Bewegungsrate. Diese ist die Strecke in Metern, die die Kreatur höchstens zurücklegen kann, wenn sie sich in ihrem Zug bewegt. Siehe auch Fliegen, Klettern, Kriechen, Schwimmen, Springen und Die Spielregeln (Kampf).\n\n**Besondere Bewegungsraten.** Manche Kreaturen haben besondere Bewegungsraten wie eine Flug-, Grab-, Kletter- oder Schwimmbewegungsrate, wie jeweils in diesem Glossar definiert. Wenn du mehrere Bewegungsraten hast, wähle eine aus, wenn du dich bewegst. Du kannst in deinem Zug zwischen deinen Bewegungsraten wechseln. Ziehe bei jedem Wechsel die Entfernung, die du bereits zurückgelegt hast, von der neuen Bewegungsrate ab. Das Ergebnis bestimmt, wie weit du dich noch bewegen kannst. Ist das Ergebnis 0 oder negativ, so kannst du dich im aktuellen Zug nicht mehr bewegen. Beispiel: Falls du über eine Bewegungsrate von neun Metern und eine Flugbewegungsrate von zwölf Metern verfügst, könntest du drei Meter weit fliegen, drei Meter weit gehen und dich dann wieder in die Luft erheben, um sechs Meter weit zu fliegen.\n\n**Änderungen deiner Bewegungsraten.** Wenn ein Effekt deine Bewegungsrate vorübergehend erhöht oder verringert, werden besondere Bewegungsraten für die gleiche Dauer um den gleichen Betrag erhöht oder verringert. Beispiel: Wenn deine Bewegungsrate auf 0 verringert ist und du eine Kletterbewegungsrate hast, wird diese ebenfalls auf 0 verringert. Wenn deine Bewegungsrate halbiert wird und du über eine Flugbewegungsrate verfügst, wird diese ebenfalls halbiert.",
+      "verweise": [
+        "srd521:rule/flying",
+        "srd521:rule/climbing",
+        "srd521:rule/crawling",
+        "srd521:rule/swimming",
+        "srd521:rule/jumping"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/spell",
+      "titel": "Zauber",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Ein Zauber ist ein magischer Effekt mit den unter „Zauber\" beschriebenen Eigenschaften."
+      ],
+      "details": "Ein Zauber ist ein magischer Effekt mit den unter „Zauber\" beschriebenen Eigenschaften.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/spell-attack",
+      "titel": "Zauberangriff",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Ein Zauberangriff ist ein Angriffswurf, der im Rahmen eines Zaubers oder eines anderen magischen Effekts ausgeführt wird."
+      ],
+      "details": "Ein Zauberangriff ist ein Angriffswurf, der im Rahmen eines Zaubers oder eines anderen magischen Effekts ausgeführt wird. Siehe auch Zauber (Zauber wirken).",
+      "verweise": [
+        "srd521:rule/spell"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/spellcasting-focus",
+      "titel": "Zauberfokus",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Ein Zauberfokus ist ein Gegenstand, den bestimmte Kreaturen anstelle der Materialkomponenten eines Zaubers verwenden können, sofern diese Materialien vom…",
+        "Manche Klassen erlauben ihren Mitgliedern, bestimmte Arten von Zauberfokussen zu verwenden."
+      ],
+      "details": "Ein Zauberfokus ist ein Gegenstand, den bestimmte Kreaturen anstelle der Materialkomponenten eines Zaubers verwenden können, sofern diese Materialien vom Zauber nicht verbraucht werden und keine Kosten für sie angegeben sind. Manche Klassen erlauben ihren Mitgliedern, bestimmte Arten von Zauberfokussen zu verwenden. Siehe auch Zauber (Zauber wirken).",
+      "verweise": [
+        "srd521:rule/spell"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:area/sphere",
+      "titel": "Kugel",
+      "kategorie": "mechanik",
+      "unterkategorie": "Wirkungsbereich",
+      "kurzfassung": [
+        "Eine Kugel ist ein Wirkungsbereich, der von einem Ursprungspunkt in geraden Linien in alle Richtungen ausgeht.",
+        "Der Effekt, der die Kugel erzeugt, definiert die Wirkungsdistanz als Radius der Kugel."
+      ],
+      "details": "Eine Kugel ist ein Wirkungsbereich, der von einem Ursprungspunkt in geraden Linien in alle Richtungen ausgeht. Der Effekt, der die Kugel erzeugt, definiert die Wirkungsdistanz als Radius der Kugel.\n\nDer Ursprungspunkt der Kugel ist im Wirkungsbereich des Zaubers enthalten.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/stable",
+      "titel": "Stabil",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Eine Kreatur ist stabil, wenn sie zwar 0 Trefferpunkte hat, aber keine Todesrettungswürfe ausführen muss."
+      ],
+      "details": "Eine Kreatur ist stabil, wenn sie zwar 0 Trefferpunkte hat, aber keine Todesrettungswürfe ausführen muss. Siehe auch Die Spielregeln (Schaden und Heilung).",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/stat-block",
+      "titel": "Wertekasten",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Ein Wertekasten enthält die Spielwerte eines Monsters.",
+        "Größe: Die möglichen Größenkategorien lauten Winzig, Klein, Mittelgroß, Groß, Riesig und Gigantisch.",
+        "Kreaturentyp: In diesem Eintrag ist die Kreaturenfamilie des Monsters angegeben, gegebenenfalls mit beschreibenden Bezeichnungen.",
+        "Gesinnung: Die Gesinnung ist ein Vorschlag für das Monster.",
+        "RK, Initiative und TP: Diese Einträge nennen Rüstungsklasse, Initiative und Trefferpunkte des Monsters, jeweils unter „Die Spielregeln\" beschrieben.",
+        "Bewegungsrate: Hier sind Bewegungsrate und vorhandene besondere Bewegungsraten des Monsters aufgeführt."
+      ],
+      "details": "Ein Wertekasten enthält die Spielwerte eines Monsters. Jeder Wertekasten enthält nach dem Namen des Monsters folgende Informationen:\n\n**Größe.** Die möglichen Größenkategorien lauten Winzig, Klein, Mittelgroß, Groß, Riesig und Gigantisch. Siehe auch Größe.\n\n**Kreaturentyp.** In diesem Eintrag ist die Kreaturenfamilie des Monsters angegeben, gegebenenfalls mit beschreibenden Bezeichnungen. Siehe auch Kreaturentyp.\n\n**Gesinnung.** Die Gesinnung ist ein Vorschlag für das Monster. Der SL bestimmt seine tatsächliche Gesinnung. Siehe auch Gesinnung.\n\n**RK, Initiative und TP.** Diese Einträge nennen Rüstungsklasse, Initiative und Trefferpunkte des Monsters, jeweils unter „Die Spielregeln\" beschrieben. Hinter den Trefferpunkten sind die Trefferpunktewürfel des Monsters in Klammern angegeben, außerdem gegebenenfalls der Beitrag seiner Konstitution zu seinen Trefferpunkten. Nach dem Initiativemodifikator ist ein Initiativewert genannt. Manche Kreaturen, die auf magische Art erzeugt wurden, haben weder Trefferwürfel- noch Initiativeinformationen.\n\n**Bewegungsrate.** Hier sind Bewegungsrate und vorhandene besondere Bewegungsraten des Monsters aufgeführt. Siehe auch Flugbewegungsrate, Grabbewegungsrate, Kletterbewegungsrate und Schwimmbewegungsrate.\n\n**Attributswerte.** Die Attributswerte, Modifikatoren und Rettungswurfmodifikatoren eines Monsters, jeweils unter „Die Spielregeln\" beschrieben, lassen sich einer Tabelle entnehmen.\n\n**Fertigkeiten.** Dieser Eintrag führt Fertigkeiten und vorhandene Übungen des Monsters auf. Siehe auch Die Spielregeln (Übung).\n\n**Resistenzen und Anfälligkeiten.** Diese Einträge listen die vorhandenen Resistenzen und Anfälligkeiten des Monsters auf. Siehe auch Resistenz und Anfälligkeit.\n\n**Immunitäten.** In diesem Abschnitt sind die Schadens- und Zustandsimmunitäten eines Monsters angegeben, sofern vorhanden. Siehe auch Immunität.\n\n**Ausrüstung.** Wenn das Monster über Ausrüstung verfügt, die weggegeben oder genommen werden kann, ist sie in diesem Eintrag aufgeführt.\n\n**Sinne.** Dieser Eintrag nennt die Spezialsinne des Monsters, beispielsweise Dunkelsicht, sowie seine passive Wahrnehmung. Siehe auch Passive Wahrnehmung.\n\n**Sprachen.** In diesem Eintrag sind alle Sprachen aufgeführt, die das Monster kennt.\n\n**HG.** Der Herausforderungsgrad fasst zusammen, wie groß die Bedrohung durch das Monster ist. Unter „Monster\" ist dieser Wert genauer beschrieben. Danach sind die Erfahrungspunkte, die Charaktere bei einem Sieg über das Monster erhalten, sowie der Übungsbonus des Monsters aufgeführt. Manche Kreaturen, die auf magische Art erzeugt wurden, haben keinen HG. Siehe auch Herausforderungsgrad und Erfahrungspunkte.\n\n**Merkmale.** Hierbei handelt es sich um Merkmale des Monsters, die entweder immer oder in bestimmten Situationen aktiv sind.\n\n**Aktionen.** Das Monster kann die hier aufgeführten Aktionen zusätzlich zu den in diesem Glossar beschriebenen ausführen. Siehe auch Die Spielregeln (Aktionen).\n\n**Bonusaktionen.** Wenn dem Monster Bonusaktionen zur Verfügung stehen, sind diese hier aufgeführt.\n\n**Reaktionen.** Wenn das Monster besondere Reaktionen ausführen kann, sind diese hier aufgeführt.\n\n**Angriffsnotation.** Der Eintrag zu einem Monsterangriff beginnt mit der Information, ob es sich um einen Nahkampf- oder einen Fernkampfangriff handelt, gefolgt vom Bonus des Angriffswurfs, den Reichweiten und der Wirkung eines Treffers. Ein Angriff wird jeweils gegen ein Ziel ausgeführt, sofern es in seinem Eintrag nicht anders vermerkt ist.\n\n**Rettungswurf-Effektnotation.** Wenn ein Effekt einen Rettungswurf erzwingt, werden im Eintrag des Effekts zunächst Art und SG des erforderlichen Rettungswurfs genannt, dann wird beschrieben, welche Kreaturen den Rettungswurf ausführen müssen und was geschieht, wenn sie den Rettungswurf bestehen oder dabei scheitern.\n\n**Schadensnotation.** Im Wertekasten werden für jede Schadensinstanz üblicherweise sowohl eine fixe Zahl als auch ein Würfelausdruck angegeben. Beispiel: Ein Angriff könnte bei einem Treffer 4 (1W4+2) Schaden bewirken. Der SL bestimmt, ob die fixe Zahl oder der Würfelausdruck in Klammern verwendet werden. Es wird nicht beides verwendet.",
+      "verweise": [
+        "srd521:rule/size",
+        "srd521:rule/creature-type",
+        "srd521:rule/alignment",
+        "srd521:rule/fly-speed",
+        "srd521:rule/burrow-speed",
+        "srd521:rule/climb-speed",
+        "srd521:rule/swim-speed",
+        "srd521:rule/resistance",
+        "srd521:rule/vulnerability",
+        "srd521:rule/immunity",
+        "srd521:rule/passive-perception",
+        "srd521:rule/challenge-rating",
+        "srd521:rule/experience-points"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:action/study",
+      "titel": "Studieren",
+      "kategorie": "aktion",
+      "unterkategorie": "Aktion",
+      "aliase": [
+        "Wissen",
+        "Erinnern"
+      ],
+      "tags": [
+        "erkundung",
+        "wissen"
+      ],
+      "kurzfassung": [
+        "Intelligenzwurf, um Erinnerung, Buch, Hinweis oder andere Wissensquelle auszuwerten",
+        "Arkane Kunde: Magie, Ebenen, Aberrationen, Elementare, Feen, Konstrukte, Monstrositäten",
+        "Geschichte: Ereignisse, Zivilisationen, Riesen, Humanoide · Nachforschungen: Fallen, Rätsel, Apparaturen",
+        "Naturkunde: Gelände, Wetter, Drachen, Pflanzen, Schlicke, Tiere · Religion: Götter, Kulte, Celestische, Unholde, Untote"
+      ],
+      "details": "Wenn du die Studieren-Aktion ausführst, führst du einen Intelligenzwurf aus, um deine Erinnerung, ein Buch, einen Hinweis oder eine andere Wissensquelle zu studieren und Erkenntnisse über wichtige Informationen zu erzielen.\n\nDie Tabelle „Wissensgebiete\" enthält Vorschläge, welche Fertigkeiten zu den verschiedenen Wissensgebieten passen.\n\n**Wissensgebiete**\n\n| Fertigkeit | Gebiete |\n|---|---|\n| Arkane Kunde | Zauber, magische Gegenstände, mystische Symbole, magische Traditionen, Existenzebenen und bestimmte Kreaturen (Aberrationen, Elementare, Feenwesen, Konstrukte und Monstrositäten) |\n| Geschichte | Historische Ereignisse und Völker, vergangene Zivilisationen, Kriege und bestimmte Kreaturen (Riesen und Humanoiden) |\n| Nachforschungen | Fallen, Geheimschriften, Rätsel und Apparaturen |\n| Naturkunde | Gelände, Flora, Wetter und bestimmte Kreaturen (Drachen, Pflanzen, Schlicke, Tiere) |\n| Religion | Gottheiten, religiöse Hierarchien und Riten, heilige Symbole, Kulte und bestimmte Kreaturen (celestische Wesen, Unholde und Untote) |",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:condition/stunned",
+      "titel": "Betäubt",
+      "kategorie": "zustand",
+      "unterkategorie": "Zustand",
+      "kurzfassung": [
+        "Kampfunfähig: Du hast den Zustand Kampfunfähig.",
+        "Beeinträchtigte Rettungswürfe: Du scheiterst bei Stärke- und Geschicklichkeitsrettungswürfen automatisch.",
+        "Beeinträchtigte Angriffe: Angriffswürfe gegen dich sind im Vorteil."
+      ],
+      "details": "Wenn du den Zustand Betäubt hast, wirken folgende Effekte auf dich:\n\n**Kampfunfähig.** Du hast den Zustand Kampfunfähig.\n\n**Beeinträchtigte Rettungswürfe.** Du scheiterst bei Stärke- und Geschicklichkeitsrettungswürfen automatisch.\n\n**Beeinträchtigte Angriffe.** Angriffswürfe gegen dich sind im Vorteil.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:hazard/suffocation",
+      "titel": "Erstickung",
+      "kategorie": "mechanik",
+      "unterkategorie": "Gefahr",
+      "kurzfassung": [
+        "Eine Kreatur kann für eine Zeitspanne die Luft anhalten, die ihrem Konstitutionsmodifikator plus 1 in Minuten entspricht (mindestens 30 Sekunden).",
+        "Danach setzt die Erstickung ein."
+      ],
+      "details": "Eine Kreatur kann für eine Zeitspanne die Luft anhalten, die ihrem Konstitutionsmodifikator plus 1 in Minuten entspricht (mindestens 30 Sekunden). Danach setzt die Erstickung ein. Solange eine Kreatur keine Luft bekommt oder erstickt, erhält sie am Ende jedes ihrer Züge eine Erschöpfungsstufe. Sobald sie wieder atmen kann, werden alle Erschöpfungsstufen entfernt, die sie durch die Erstickung erhalten hat.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/surprise",
+      "titel": "Überraschung",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Wenn eine Kreatur nicht mit einem Kampf gerechnet hat, wird sie überrascht und damit bei ihrem Initiativewurf im Nachteil."
+      ],
+      "details": "Wenn eine Kreatur nicht mit einem Kampf gerechnet hat, wird sie überrascht und damit bei ihrem Initiativewurf im Nachteil. Siehe auch Die Spielregeln (Kampf).",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/swim-speed",
+      "titel": "Schwimmbewegungsrate",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Eine Schwimmbewegungsrate kann verwendet werden, um zu schwimmen, ohne die zusätzliche Bewegung zu benötigen, die dabei normalerweise anfällt."
+      ],
+      "details": "Eine Schwimmbewegungsrate kann verwendet werden, um zu schwimmen, ohne die zusätzliche Bewegung zu benötigen, die dabei normalerweise anfällt. Siehe auch Bewegungsrate und Schwimmen.",
+      "verweise": [
+        "srd521:rule/speed",
+        "srd521:rule/swimming"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/swimming",
+      "titel": "Schwimmen",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Beim Schwimmen kostet dich jeder Meter, den du zurücklegst, einen zusätzlichen Meter Bewegungsrate (zwei zusätzliche Meter in schwierigem Gelände).",
+        "Du kannst diese zusätzlichen Kosten ignorieren, wenn du über eine Schwimmbewegungsrate verfügst und sie beim Schwimmen verwendest."
+      ],
+      "details": "Beim Schwimmen kostet dich jeder Meter, den du zurücklegst, einen zusätzlichen Meter Bewegungsrate (zwei zusätzliche Meter in schwierigem Gelände). Du kannst diese zusätzlichen Kosten ignorieren, wenn du über eine Schwimmbewegungsrate verfügst und sie beim Schwimmen verwendest. Nach Ermessen des SL kann jede Strecke in rauem Gewässer einen erfolgreichen SG-15-Stärkewurf (Athletik) erfordern.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/target",
+      "titel": "Ziel",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Ziel sind Kreaturen oder Gegenstände, gegen die sich ein Angriffswurf richtet, die zu einem Rettungswurf gezwungen oder für die Effekte eines Zaubers oder…"
+      ],
+      "details": "Ziel sind Kreaturen oder Gegenstände, gegen die sich ein Angriffswurf richtet, die zu einem Rettungswurf gezwungen oder für die Effekte eines Zaubers oder sonstigen Phänomens ausgewählt werden.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/telepathy",
+      "titel": "Telepathie",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Telepathie ist eine magische Fähigkeit, die Kreaturen gestattet, auf eine bestimmte Reichweite mental mit anderen Kreaturen zu kommunizieren.",
+        "Sofern keine Regel etwas anderes besagt, muss die kontaktierte Kreatur keine Sprache mit dem Telepathen teilen, um die Kommunikation zu verstehen."
+      ],
+      "details": "Telepathie ist eine magische Fähigkeit, die Kreaturen gestattet, auf eine bestimmte Reichweite mental mit anderen Kreaturen zu kommunizieren. Sofern keine Regel etwas anderes besagt, muss die kontaktierte Kreatur keine Sprache mit dem Telepathen teilen, um die Kommunikation zu verstehen. Sie muss jedoch mindestens eine Sprache verstehen oder selbst telepathisch sein.\n\nDer Telepath braucht die kontaktierte Kreatur nicht zu sehen, und er kann den telepathischen Kontakt jederzeit herstellen oder beenden (keine Aktion erforderlich). Der telepathische Kontakt kann nicht begonnen werden oder bricht sofort ab, wenn der Telepath oder die andere Kreatur kampfunfähig wird. Der Kontakt bricht auch dann ab, wenn die kontaktierte Kreatur die Reichweite der Telepathie verlässt oder der Telepath eine andere Kreatur in Reichweite kontaktiert.\n\nKreaturen ohne Telepathie können telepathische Nachrichten empfangen, jedoch selbst kein telepathisches Gespräch beginnen. Wenn ein telepathisches Gespräch beginnt, kann der Nicht-Telepath mental mit dem Telepathen kommunizieren, bis die telepathische Verbindung endet.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/teleportation",
+      "titel": "Teleportation",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Teleportation ist eine besondere Art von magischem Transport.",
+        "Wenn du dich teleportierst, verschwindest du und erscheinst unmittelbar irgendwo anders, ohne dich durch den Raum dazwischen bewegt zu haben."
+      ],
+      "details": "Teleportation ist eine besondere Art von magischem Transport. Wenn du dich teleportierst, verschwindest du und erscheinst unmittelbar irgendwo anders, ohne dich durch den Raum dazwischen bewegt zu haben. Dieser Transport verbraucht keine Bewegung, sofern nicht eine Regel etwas anderes besagt. Teleportation provoziert niemals Gelegenheitsangriffe.\n\nWenn du dich teleportierst, wird jede Ausrüstung, die du trägst oder hältst, mit dir teleportiert. Berührst du während der Teleportation eine andere Kreatur, so wird diese Kreatur nicht mit dir teleportiert, sofern beim Teleportationseffekt nicht anders vermerkt.\n\nWenn der Zielbereich der Teleportation von einer anderen Kreatur besetzt oder von einem massiven Hindernis blockiert ist, erscheinst du stattdessen im nächsten freien Bereich deiner Wahl.\n\nIn der Beschreibung des Teleportationseffekts erfährst du, ob du den Zielort der Teleportation sehen können musst.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/temporary-hit-points",
+      "titel": "Temporäre Trefferpunkte",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Temporäre Trefferpunkte werden durch bestimmte Effekte gewährt.",
+        "Sie fungieren als Puffer, um weniger echte Trefferpunkte zu verlieren."
+      ],
+      "details": "Temporäre Trefferpunkte werden durch bestimmte Effekte gewährt. Sie fungieren als Puffer, um weniger echte Trefferpunkte zu verlieren. Siehe auch Die Spielregeln (Schaden und Heilung).",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/tremorsense",
+      "titel": "Erschütterungssinn",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Eine Kreatur mit Erschütterungssinn kennt den Ort von Kreaturen und bewegten Gegenständen innerhalb einer bestimmten Reichweite, sofern sie und die erkannten…",
+        "Erschütterungssinn kann keine Kreaturen oder Gegenstände in der Luft erspüren und zählt nicht als Form der Sicht."
+      ],
+      "details": "Eine Kreatur mit Erschütterungssinn kennt den Ort von Kreaturen und bewegten Gegenständen innerhalb einer bestimmten Reichweite, sofern sie und die erkannten Ziele beide in Kontakt mit derselben Oberfläche (dem Boden, einer Wand, einer Decke) oder derselben Flüssigkeit sind.\n\nErschütterungssinn kann keine Kreaturen oder Gegenstände in der Luft erspüren und zählt nicht als Form der Sicht.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/truesight",
+      "titel": "Wahrer Blick",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Wenn du über Wahrer Blick verfügst, ist dein Sehvermögen auf eine bestimmte Reichweite verbessert.",
+        "Dunkelheit: Du kannst in normaler sowie magischer Dunkelheit sehen.",
+        "Unsichtbarkeit: Du kannst Kreaturen und Gegenstände sehen, die den Zustand Unsichtbar haben.",
+        "Visuelle Illusionen: Visuelle Illusionen erscheinen dir durchsichtig, und Rettungswürfe gegen sie bestehst du automatisch.",
+        "Verwandlungen: Du erkennst die wahre Gestalt aller Kreaturen und Gegenstände, die du siehst und die durch Magie verwandelt wurden.",
+        "Ätherebene: Du kannst in die Ätherebene blicken."
+      ],
+      "details": "Wenn du über Wahrer Blick verfügst, ist dein Sehvermögen auf eine bestimmte Reichweite verbessert. Auf diese Reichweite durchdringt deine Sicht Folgendes:\n\n**Dunkelheit.** Du kannst in normaler sowie magischer Dunkelheit sehen.\n\n**Unsichtbarkeit.** Du kannst Kreaturen und Gegenstände sehen, die den Zustand Unsichtbar haben.\n\n**Visuelle Illusionen.** Visuelle Illusionen erscheinen dir durchsichtig, und Rettungswürfe gegen sie bestehst du automatisch.\n\n**Verwandlungen.** Du erkennst die wahre Gestalt aller Kreaturen und Gegenstände, die du siehst und die durch Magie verwandelt wurden.\n\n**Ätherebene.** Du kannst in die Ätherebene blicken.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/unarmed-strike",
+      "titel": "Waffenloser Angriff",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Anstatt einer Waffe kannst du als Nahkampfangriff auch einen Fausthieb, einen Tritt, einen Kopfstoß oder einen ähnlich kraftvollen Hieb einsetzen.",
+        "Schaden: Du führst einen Angriffswurf gegen das Ziel aus.",
+        "Packen: Das Ziel muss einen Stärke- oder Geschicklichkeitsrettungswurf (nach seiner Wahl) bestehen, oder es wird gepackt.",
+        "Stoßen: Das Ziel muss einen Stärke- oder Geschicklichkeitsrettungswurf (nach seiner Wahl) bestehen, anderenfalls stößt du es entweder 1,5 Meter von dir weg…"
+      ],
+      "details": "Anstatt einer Waffe kannst du als Nahkampfangriff auch einen Fausthieb, einen Tritt, einen Kopfstoß oder einen ähnlich kraftvollen Hieb einsetzen. Nach den Spielbegriffen ist dies ein waffenloser Angriff – ein Nahkampfangriff, bei dem du deinen Körper einsetzt, um einem Ziel im Abstand von bis zu 1,5 Metern von dir Schaden zuzufügen, um es zu packen oder zu stoßen.\n\nWann immer du deinen waffenlosen Angriff einsetzt, wähle als Effekt eine der folgenden Optionen aus:\n\n**Schaden.** Du führst einen Angriffswurf gegen das Ziel aus. Dein Bonus auf den Wurf entspricht deinem Stärkemodifikator plus deinem Übungsbonus. Bei einem Treffer erleidet das Ziel Wuchtschaden in Höhe von 1 plus deinem Stärkemodifikator.\n\n**Packen.** Das Ziel muss einen Stärke- oder Geschicklichkeitsrettungswurf (nach seiner Wahl) bestehen, oder es wird gepackt. Der SG für den Rettungswurf und alle Befreiungsversuche entspricht 8 plus deinem Stärkemodifikator plus deinem Übungsbonus. Du kannst ein Ziel nur dann packen, wenn es um höchstens eine Kategorie größer als du ist und du eine Hand frei hast, um damit zuzupacken. Siehe auch Gepackt halten.\n\n**Stoßen.** Das Ziel muss einen Stärke- oder Geschicklichkeitsrettungswurf (nach seiner Wahl) bestehen, anderenfalls stößt du es entweder 1,5 Meter von dir weg, oder du stößt es um, sodass es den Zustand Liegend hat. Der SG für den Rettungswurf entspricht 8 plus deinem Stärkemodifikator plus deinem Übungsbonus. Ein solcher Stoß ist nur dann möglich, wenn das Ziel um höchstens eine Kategorie größer als du ist.",
+      "verweise": [
+        "srd521:rule/grappling"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:condition/unconscious",
+      "titel": "Bewusstlos",
+      "kategorie": "zustand",
+      "unterkategorie": "Zustand",
+      "kurzfassung": [
+        "Inert: Du hast die Zustände Kampfunfähig und Liegend, und du lässt fallen, was immer du gehalten hast.",
+        "Keine Bewegungsrate: Deine Bewegungsrate beträgt 0 und kann nicht erhöht werden.",
+        "Beeinträchtigte Angriffe: Angriffswürfe gegen dich sind im Vorteil.",
+        "Beeinträchtigte Rettungswürfe: Du scheiterst bei Stärke- und Geschicklichkeitsrettungswürfen automatisch.",
+        "Automatische kritische Treffer: Jeder Angriffswurf, der dich trifft, ist ein kritischer Treffer, sofern der Angreifer sich im Abstand von bis zu 1,5 Metern…",
+        "Ohne Bewusstsein: Du nimmst deine Umgebung nicht wahr."
+      ],
+      "details": "Wenn du den Zustand Bewusstlos hast, wirken folgende Effekte auf dich:\n\n**Inert.** Du hast die Zustände Kampfunfähig und Liegend, und du lässt fallen, was immer du gehalten hast. Wenn dieser Zustand endet, bist du weiterhin liegend.\n\n**Keine Bewegungsrate.** Deine Bewegungsrate beträgt 0 und kann nicht erhöht werden.\n\n**Beeinträchtigte Angriffe.** Angriffswürfe gegen dich sind im Vorteil.\n\n**Beeinträchtigte Rettungswürfe.** Du scheiterst bei Stärke- und Geschicklichkeitsrettungswürfen automatisch.\n\n**Automatische kritische Treffer.** Jeder Angriffswurf, der dich trifft, ist ein kritischer Treffer, sofern der Angreifer sich im Abstand von bis zu 1,5 Metern von dir befindet.\n\n**Ohne Bewusstsein.** Du nimmst deine Umgebung nicht wahr.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/unoccupied-space",
+      "titel": "Freier Bereich",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Ein Bereich ist frei, wenn sich keine Kreaturen darin aufhalten und er nicht vollständig mit Gegenständen angefüllt ist."
+      ],
+      "details": "Ein Bereich ist frei, wenn sich keine Kreaturen darin aufhalten und er nicht vollständig mit Gegenständen angefüllt ist.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:action/utilize",
+      "titel": "Verwenden",
+      "kategorie": "aktion",
+      "unterkategorie": "Aktion",
+      "kurzfassung": [
+        "Normalerweise interagierst du im Rahmen einer anderen Aktion mit Gegenständen – wenn du beispielsweise im Rahmen der Angriffsaktion das Schwert ziehst.",
+        "Wenn eine Aktion erforderlich ist, um einen Gegenstand zu verwenden, führst du die Verwenden-Aktion aus."
+      ],
+      "details": "Normalerweise interagierst du im Rahmen einer anderen Aktion mit Gegenständen – wenn du beispielsweise im Rahmen der Angriffsaktion das Schwert ziehst. Wenn eine Aktion erforderlich ist, um einen Gegenstand zu verwenden, führst du die Verwenden-Aktion aus.",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/vulnerability",
+      "titel": "Anfälligkeit",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Wenn du anfällig für eine Schadensart bist, ist der Schaden dieser Art gegen dich verdoppelt.",
+        "Die Anfälligkeit wird pro Instanz des Schadens nur einmal angewendet."
+      ],
+      "details": "Wenn du anfällig für eine Schadensart bist, ist der Schaden dieser Art gegen dich verdoppelt. Die Anfälligkeit wird pro Instanz des Schadens nur einmal angewendet. Siehe auch Die Spielregeln (Schaden und Heilung).",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/weapon",
+      "titel": "Waffe",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Eine Waffe ist ein Gegenstand aus einer der Kategorien Einfache Waffe und Kriegswaffe."
+      ],
+      "details": "Eine Waffe ist ein Gegenstand aus einer der Kategorien Einfache Waffe und Kriegswaffe. Siehe auch Ausrüstung (Waffen).",
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "srd521:rule/weapon-attack",
+      "titel": "Waffenangriff",
+      "kategorie": "mechanik",
+      "kurzfassung": [
+        "Ein Waffenangriff ist ein Angriffswurf, der mit einer Waffe ausgeführt wird."
+      ],
+      "details": "Ein Waffenangriff ist ein Angriffswurf, der mit einer Waffe ausgeführt wird. Siehe auch Waffe.",
+      "verweise": [
+        "srd521:rule/weapon"
+      ],
+      "quelle": {
+        "typ": "srd",
+        "werk": "Systemreferenzdokument 5.2.1 (DE)",
+        "abschnitt": "Regelglossar",
+        "version": "5.2.1",
+        "lizenz": "CC-BY-4.0"
+      }
+    }
+  ]
+}

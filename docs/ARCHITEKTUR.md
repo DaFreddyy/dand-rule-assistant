@@ -109,7 +109,7 @@ Mit einem Präfix in der Eingabe (`z:` Zustand, `a:` Aktion, `m:` Mechanik, `zb:
 
 ## 4. JSON-Datenmodell
 
-Das vollständige Schema liegt in [`schema/rule.schema.json`](../schema/rule.schema.json), Beispiele in [`data/beispiele/`](../data/beispiele/).
+Das vollständige Schema liegt in [`schema/rule.schema.json`](../schema/rule.schema.json), echte Daten in [`data/srd/`](../data/srd/) (Herkunft: [`data/srd/QUELLEN.md`](../data/srd/QUELLEN.md)).
 
 ### Dateien
 
@@ -117,8 +117,10 @@ Das vollständige Schema liegt in [`schema/rule.schema.json`](../schema/rule.sch
 data/
   srd/
     id-map.csv               # feste Zuordnung ID ↔ Titel DE/EN
-    de/ zustaende.json aktionen.json mechaniken.json zauber.json ausruestung.json waffenmeisterschaften.json
+    de/ regelglossar.json       # Zustände, Aktionen, Grundmechaniken (154 Einträge)
+        zauber.json ausruestung.json waffenmeisterschaften.json   # Phase 6
     en/ (gleiche Dateinamen)
+    QUELLEN.md                 # Herkunft, Import-Anleitung, bekannte Lücken
   synonyme.de.json
   synonyme.en.json
   custom_rules.example.de.json  # Vorlage, echte Hausregeln liegen im Nutzerordner

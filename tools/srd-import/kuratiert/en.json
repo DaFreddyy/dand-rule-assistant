@@ -1,0 +1,289 @@
+{
+  "srd521:condition/poisoned": {
+    "aliase": ["Poison"],
+    "tags": ["combat", "disadvantage"],
+    "mechanik": [
+      { "betrifft": "Attack rolls", "effekt": "Disadvantage" },
+      { "betrifft": "Ability checks", "effekt": "Disadvantage" }
+    ],
+    "beispiele": [
+      "After a spider bite, the fighter attacks with Disadvantage until the condition ends."
+    ]
+  },
+  "srd521:condition/exhaustion": {
+    "aliase": ["Exhaustion level"],
+    "tags": ["rest", "d20"]
+  },
+  "srd521:condition/invisible": {
+    "tags": ["combat", "vision", "hiding"]
+  },
+  "srd521:condition/prone": {
+    "aliase": ["knocked down"],
+    "tags": ["combat", "movement"]
+  },
+  "srd521:action/dodge": {
+    "tags": ["combat", "defense"],
+    "kurzfassung": [
+      "Until the start of your next turn: attack rolls against you have Disadvantage if you can see the attacker",
+      "Advantage on Dexterity saving throws",
+      "Lost if you have the Incapacitated condition or your Speed is 0"
+    ],
+    "mechanik": [
+      {
+        "betrifft": "Attacks against you",
+        "effekt": "Disadvantage",
+        "bedingung": "you can see the attacker"
+      },
+      { "betrifft": "DEX saves", "effekt": "Advantage" }
+    ]
+  },
+  "srd521:action/help": {
+    "aliase": ["Aid", "Assist"],
+    "tags": ["combat", "advantage", "allies"],
+    "kurzfassung": [
+      "Assist an ability check: ally has Advantage on their next check with one of your skill or tool proficiencies",
+      "Assist an attack roll: distract an enemy within 5 feet – an ally's next attack roll against it has Advantage",
+      "The benefit is lost if not used before the start of your next turn",
+      "Also used to stabilize: DC 10 Wisdom (Medicine) check on a creature at 0 HP"
+    ]
+  },
+  "srd521:action/hide": {
+    "aliase": ["Hidden", "Stealth"],
+    "tags": ["combat", "vision", "stealth"],
+    "kurzfassung": [
+      "DC 15 Dexterity (Stealth) check",
+      "Requires Heavily Obscured or Three-Quarters/Total Cover, and out of any enemy's line of sight",
+      "Success: Invisible condition while hidden; your check total is the DC to find you (Wisdom/Perception)",
+      "Ends if you make a sound louder than a whisper, are found, make an attack roll, or cast a spell with a Verbal component"
+    ],
+    "mechanik": [
+      { "betrifft": "Check", "effekt": "DEX (Stealth) DC 15" },
+      { "betrifft": "Result", "effekt": "Invisible condition" }
+    ]
+  },
+  "srd521:action/ready": {
+    "aliase": ["Readied action"],
+    "tags": ["combat", "reaction"],
+    "kurzfassung": [
+      "Decide a perceivable trigger and a response (an action, or moving up to your Speed)",
+      "When the trigger occurs before your next turn, act with your Reaction – or ignore it",
+      "Spells: casting time of an action only; cast now, release with your Reaction; requires Concentration until your next turn",
+      "If Concentration is broken, the spell dissipates (resources are spent)"
+    ]
+  },
+  "srd521:action/influence": {
+    "aliase": ["Persuade", "Intimidate", "Deceive"],
+    "tags": ["social", "attitude"],
+    "kurzfassung": [
+      "DM determines whether the monster is willing, unwilling, or hesitant",
+      "Willing: no check, it complies its own way · Unwilling: no check, it refuses",
+      "Hesitant: ability check vs DC 15 or the monster's Intelligence score (whichever is higher), affected by its attitude",
+      "Checks: Charisma (Performance, Intimidation, Deception, Persuasion) or Wisdom (Animal Handling)",
+      "On a failure, wait 24 hours before trying to influence it that way again"
+    ]
+  },
+  "srd521:action/search": {
+    "tags": ["exploration", "perception"],
+    "kurzfassung": [
+      "Wisdom check to discern something that isn't obvious",
+      "Medicine: ailment or cause of death · Insight: state of mind",
+      "Survival: tracks or food · Perception: concealed creature or object"
+    ]
+  },
+  "srd521:action/study": {
+    "aliase": ["Recall", "Knowledge"],
+    "tags": ["exploration", "knowledge"],
+    "kurzfassung": [
+      "Intelligence check to study your memory, a book, a clue, or another source of knowledge",
+      "Arcana: magic, planes, aberrations, elementals, fey, constructs, monstrosities",
+      "History: events, civilizations, giants, humanoids · Investigation: traps, ciphers, riddles, gadgetry",
+      "Nature: terrain, weather, dragons, plants, oozes, beasts · Religion: deities, cults, celestials, fiends, undead"
+    ]
+  },
+  "srd521:action/magic": {
+    "aliase": ["Cast a spell", "Magic action"],
+    "tags": ["spell"],
+    "kurzfassung": [
+      "Cast a spell with a casting time of an action, or use a feature or magic item that requires a Magic action",
+      "Casting time of 1 minute or more: take the Magic action each turn and maintain Concentration",
+      "If Concentration is broken, the spell fails but the spell slot isn't expended"
+    ]
+  },
+  "srd521:rule/opportunity-attacks": {
+    "aliase": ["Opportunity Attack", "AoO"],
+    "tags": ["combat", "reaction", "movement"],
+    "kurzfassung": [
+      "Trigger: a creature you can see leaves your reach (using its action, Bonus Action, Reaction, or movement)",
+      "Cost: your Reaction – one melee attack with a weapon or an Unarmed Strike",
+      "Occurs right before the creature leaves your reach",
+      "Not triggered by the Disengage action"
+    ],
+    "mechanik": [
+      { "betrifft": "Cost", "effekt": "Reaction" },
+      {
+        "betrifft": "Trigger",
+        "effekt": "target leaves your reach",
+        "bedingung": "you can see it"
+      }
+    ]
+  },
+  "srd521:rule/concentration": {
+    "aliase": ["Concentration check", "Concentration save"],
+    "tags": ["spell", "saving-throw", "combat"],
+    "kurzfassung": [
+      "Only one Concentration effect at a time – starting another ends the first",
+      "When you take damage: Constitution save, DC 10 or half the damage (round down), whichever is higher, max DC 30",
+      "Ends if you have the Incapacitated condition or die",
+      "You can end Concentration at any time (no action required)"
+    ],
+    "mechanik": [
+      {
+        "betrifft": "Saving throw",
+        "effekt": "Constitution",
+        "bedingung": "each time you take damage"
+      },
+      { "betrifft": "DC", "effekt": "max(10, ½ damage), up to 30" }
+    ],
+    "beispiele": [
+      "The wizard takes 26 damage: DC 13. On a failure, the spell ends."
+    ]
+  },
+  "srd521:rule/cover": {
+    "aliase": ["Half Cover", "Three-Quarters Cover", "Total Cover"],
+    "tags": ["combat", "ac", "ranged"],
+    "kurzfassung": [
+      "Half Cover: +2 bonus to AC and Dexterity saving throws",
+      "Three-Quarters Cover: +5 bonus to AC and Dexterity saving throws",
+      "Total Cover: can't be targeted directly",
+      "Behind multiple sources of cover, only the most protective degree applies"
+    ],
+    "mechanik": [
+      {
+        "betrifft": "AC & DEX saves",
+        "effekt": "+2",
+        "bedingung": "Half Cover"
+      },
+      {
+        "betrifft": "AC & DEX saves",
+        "effekt": "+5",
+        "bedingung": "Three-Quarters Cover"
+      },
+      {
+        "betrifft": "Targeting",
+        "effekt": "impossible",
+        "bedingung": "Total Cover"
+      }
+    ],
+    "beispiele": [
+      "A goblin behind a low wall has Half Cover: AC 15 becomes 17."
+    ]
+  },
+  "srd521:rule/death-saving-throw": {
+    "aliase": [
+      "Death Save",
+      "Death Saves",
+      "0 Hit Points",
+      "Stabilize",
+      "Dying"
+    ],
+    "tags": ["death", "hit-points", "saving-throw"],
+    "kurzfassung": [
+      "Start your turn at 0 HP: roll a d20 – 10 or higher succeeds, otherwise fails (no ability modifier)",
+      "3 successes: Stable · 3 failures: dead (they don't need to be consecutive)",
+      "Natural 1: two failures · natural 20: regain 1 HP",
+      "Damage at 0 HP: one failure (Critical Hit: two); damage ≥ HP maximum: instant death",
+      "Stabilize: Help action + DC 10 Wisdom (Medicine) check; a Stable creature regains 1 HP after 1d4 hours"
+    ],
+    "mechanik": [
+      { "betrifft": "Success", "effekt": "d20 ≥ 10" },
+      { "betrifft": "d20 = 1", "effekt": "2 failures" },
+      { "betrifft": "d20 = 20", "effekt": "regain 1 HP" },
+      { "betrifft": "Damage at 0 HP", "effekt": "1 failure (crit: 2)" }
+    ]
+  },
+  "srd521:rule/grappling": {
+    "aliase": ["Grapple", "Escape a grapple"],
+    "tags": ["combat", "unarmed-strike"],
+    "kurzfassung": [
+      "Grapple with an Unarmed Strike: target makes a STR or DEX save (its choice) vs DC 8 + STR mod + Proficiency Bonus",
+      "Target can be no more than one size larger, and you need a free hand",
+      "Target has the Grappled condition; one grapple per hand (or body part)",
+      "Escape: action, Strength (Athletics) or Dexterity (Acrobatics) check vs the escape DC",
+      "Also ends if the grappler is Incapacitated or the distance exceeds the grapple's range"
+    ]
+  },
+  "srd521:rule/jumping": {
+    "aliase": ["Jump"],
+    "tags": ["movement"],
+    "kurzfassung": [
+      "Long Jump: up to your Strength score in feet (10-foot running start), half from a standing start",
+      "High Jump: 3 + Strength modifier in feet (10-foot running start), half from a standing start",
+      "Each foot jumped costs a foot of movement"
+    ]
+  },
+  "srd521:rule/long-jump": {
+    "tags": ["movement"],
+    "kurzfassung": [
+      "Up to your Strength score in feet with a 10-foot running start, half from a standing start",
+      "Each foot jumped costs a foot of movement",
+      "Landing in Difficult Terrain: DC 10 Dexterity (Acrobatics) check or Prone",
+      "Low obstacle (≤ ¼ of the jump distance): DM may call for a DC 10 Strength (Athletics) check"
+    ]
+  },
+  "srd521:rule/high-jump": {
+    "tags": ["movement"],
+    "kurzfassung": [
+      "Height in feet: 3 + your Strength modifier (min. 0) with a 10-foot running start, half from a standing start",
+      "Each foot jumped costs a foot of movement",
+      "Reach: jump height + 1½ times your height"
+    ]
+  },
+  "srd521:hazard/falling": {
+    "aliase": ["Fall damage"],
+    "tags": ["hazard", "damage"],
+    "kurzfassung": [
+      "1d6 Bludgeoning damage per 10 feet fallen, maximum 20d6",
+      "Lands Prone unless it avoids taking damage from the fall",
+      "Falling into water: Reaction + DC 15 Strength (Athletics) or Dexterity (Acrobatics) check halves the damage"
+    ],
+    "mechanik": [
+      { "betrifft": "Damage", "effekt": "1d6 per 10 ft, max 20d6" },
+      { "betrifft": "Condition", "effekt": "Prone" }
+    ]
+  },
+  "srd521:rule/short-rest": {
+    "aliase": ["Rest"],
+    "tags": ["rest", "healing"],
+    "kurzfassung": [
+      "1 hour of light activity; you need at least 1 Hit Point to start",
+      "Spend Hit Point Dice one at a time: roll + Constitution modifier (minimum 1) HP regained",
+      "Features that recharge on a Short Rest are recharged",
+      "Interrupted by rolling Initiative, casting a non-cantrip spell, or taking damage – no benefits"
+    ]
+  },
+  "srd521:rule/long-rest": {
+    "aliase": ["Rest", "Sleep"],
+    "tags": ["rest", "healing"]
+  },
+  "srd521:rule/difficult-terrain": {
+    "aliase": ["Terrain"],
+    "tags": ["movement"],
+    "kurzfassung": [
+      "Every foot of movement costs 1 extra foot (not cumulative)",
+      "E.g. undergrowth, ice, rubble, deep snow, slopes of 20° or more, shin- to waist-deep liquid",
+      "Also: creatures that aren't Tiny or your allies, furniture, narrow openings"
+    ]
+  },
+  "srd521:rule/heavily-obscured": {
+    "aliase": ["Fog", "Pitch black"],
+    "tags": ["vision", "exploration"]
+  },
+  "srd521:rule/lightly-obscured": {
+    "aliase": ["Dim", "Patchy fog"],
+    "tags": ["vision", "exploration"]
+  },
+  "srd521:rule/darkness": {
+    "aliase": ["Dark", "No light"],
+    "tags": ["vision", "light"]
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "srd521:condition/poisoned": {
+    "aliase": ["Gift", "Vergiftung"],
+    "tags": ["kampf", "nachteil"],
+    "mechanik": [
+      { "betrifft": "Angriffswürfe", "effekt": "Nachteil" },
+      { "betrifft": "Attributswürfe", "effekt": "Nachteil" }
+    ],
+    "beispiele": [
+      "Nach einem Spinnenbiss greift die Kämpferin mit Nachteil an, bis der Zustand endet."
+    ]
+  },
+  "srd521:condition/exhaustion": {
+    "aliase": ["Erschöpfungsstufe"],
+    "tags": ["rast", "w20"]
+  },
+  "srd521:condition/invisible": {
+    "aliase": ["unsichtbar sein"],
+    "tags": ["kampf", "sicht", "verstecken"]
+  },
+  "srd521:condition/prone": {
+    "aliase": ["umgestoßen", "am Boden"],
+    "tags": ["kampf", "bewegung"]
+  },
+  "srd521:action/dodge": {
+    "aliase": ["Ausweichaktion", "Dodge"],
+    "tags": ["kampf", "verteidigung"],
+    "kurzfassung": [
+      "Bis zum Beginn deines nächsten Zugs: Angriffswürfe gegen dich mit Nachteil, sofern du den Angreifer sehen kannst",
+      "Vorteil auf Geschicklichkeitsrettungswürfe",
+      "Endet sofort, wenn du kampfunfähig bist oder deine Bewegungsrate 0 beträgt"
+    ],
+    "mechanik": [
+      {
+        "betrifft": "Angriffswürfe gegen dich",
+        "effekt": "Nachteil",
+        "bedingung": "Angreifer sichtbar"
+      },
+      { "betrifft": "GES-Rettungswürfe", "effekt": "Vorteil" }
+    ]
+  },
+  "srd521:action/help": {
+    "aliase": ["Hilfe", "Unterstützen", "Help"],
+    "tags": ["kampf", "vorteil", "verbündete"],
+    "kurzfassung": [
+      "Attributswurf unterstützen: Verbündeter hat Vorteil beim nächsten Wurf mit einer deiner Fertigkeits- oder Werkzeugübungen",
+      "Angriffswurf unterstützen: Gegner im Abstand von bis zu 1,5 m ablenken – nächster Angriff eines Verbündeten gegen ihn mit Vorteil",
+      "Vorteil verfällt, wenn er nicht vor Beginn deines nächsten Zugs genutzt wird",
+      "Auch zum Stabilisieren: SG-10-Weisheitswurf (Heilkunde) bei einer Kreatur mit 0 TP"
+    ]
+  },
+  "srd521:action/hide": {
+    "aliase": ["versteckt", "Heimlichkeit", "Hide"],
+    "tags": ["kampf", "sicht", "heimlichkeit"],
+    "kurzfassung": [
+      "SG-15-Geschicklichkeitswurf (Heimlichkeit)",
+      "Voraussetzung: komplett verschleiert oder hinter Dreiviertel-/vollständiger Deckung und außerhalb der Sichtlinie von Gegnern",
+      "Erfolg: Zustand Unsichtbar, solange du versteckt bist; dein Wurfergebnis ist der SG zum Aufspüren (Weisheit/Wahrnehmung)",
+      "Endet bei Geräusch lauter als Flüstern, Entdeckung, Angriffswurf oder Zauber mit Verbalkomponente"
+    ],
+    "mechanik": [
+      { "betrifft": "Wurf", "effekt": "GES (Heimlichkeit) SG 15" },
+      { "betrifft": "Ergebnis", "effekt": "Zustand Unsichtbar" }
+    ]
+  },
+  "srd521:action/ready": {
+    "aliase": ["Vorbereitete Aktion", "Ready"],
+    "tags": ["kampf", "reaktion"],
+    "kurzfassung": [
+      "Wahrnehmbaren Auslöser und Handlung festlegen (Aktion oder Bewegung bis zur vollen Bewegungsrate)",
+      "Tritt der Auslöser vor deinem nächsten Zug ein, handelst du mit deiner Reaktion – oder ignorierst ihn",
+      "Zauber: nur mit Zeitaufwand 1 Aktion; jetzt wirken, Effekt per Reaktion freisetzen; erfordert Konzentration bis zu deinem nächsten Zug",
+      "Wird die Konzentration unterbrochen, misslingt der Zauber (Ressourcen sind verbraucht)"
+    ]
+  },
+  "srd521:action/influence": {
+    "aliase": ["Überreden", "Einschüchtern", "Täuschen"],
+    "tags": ["soziales", "haltung"],
+    "kurzfassung": [
+      "SL bestimmt: Monster ist bereitwillig, nicht bereitwillig oder zögerlich",
+      "Bereitwillig: kein Wurf, Monster folgt auf seine Art · Nicht bereitwillig: kein Wurf, Monster weigert sich",
+      "Zögerlich: Attributswurf gegen SG 15 oder Intelligenzwert des Monsters (höherer Wert), beeinflusst durch seine Haltung",
+      "Würfe: Charisma (Auftreten, Einschüchtern, Täuschen, Überzeugen) oder Weisheit (Mit Tieren umgehen)",
+      "Misserfolg: 24 Stunden warten, bevor du es erneut auf diese Art versuchst"
+    ]
+  },
+  "srd521:action/search": {
+    "tags": ["erkundung", "wahrnehmung"],
+    "kurzfassung": [
+      "Weisheitswurf, um etwas Nicht-Offensichtliches zu finden",
+      "Heilkunde: Krankheit oder Todesursache · Motiv erkennen: Geisteszustand",
+      "Überlebenskunst: Spuren oder Nahrung · Wahrnehmung: verborgene Kreatur oder Gegenstand"
+    ]
+  },
+  "srd521:action/study": {
+    "aliase": ["Wissen", "Erinnern"],
+    "tags": ["erkundung", "wissen"],
+    "kurzfassung": [
+      "Intelligenzwurf, um Erinnerung, Buch, Hinweis oder andere Wissensquelle auszuwerten",
+      "Arkane Kunde: Magie, Ebenen, Aberrationen, Elementare, Feen, Konstrukte, Monstrositäten",
+      "Geschichte: Ereignisse, Zivilisationen, Riesen, Humanoide · Nachforschungen: Fallen, Rätsel, Apparaturen",
+      "Naturkunde: Gelände, Wetter, Drachen, Pflanzen, Schlicke, Tiere · Religion: Götter, Kulte, Celestische, Unholde, Untote"
+    ]
+  },
+  "srd521:action/magic": {
+    "aliase": ["Zauber wirken", "magische Aktion"],
+    "tags": ["zauber"],
+    "kurzfassung": [
+      "Zauber mit Zeitaufwand 1 Aktion wirken oder Merkmal/magischen Gegenstand mit magischer Aktion aktivieren",
+      "Zeitaufwand ab 1 Minute: jede Runde die magische Aktion ausführen und Konzentration halten",
+      "Bricht die Konzentration dabei ab, misslingt der Zauber – der Zauberplatz wird nicht verbraucht"
+    ]
+  },
+  "srd521:rule/opportunity-attacks": {
+    "aliase": ["Gelegenheitsangriff", "AoO", "Opportunity Attack"],
+    "tags": ["kampf", "reaktion", "bewegung"],
+    "kurzfassung": [
+      "Auslöser: Eine Kreatur, die du sehen kannst, verlässt deine Reichweite (per Aktion, Bonusaktion, Reaktion oder Bewegung)",
+      "Kosten: deine Reaktion – ein Nahkampfangriff mit Waffe oder waffenloser Angriff",
+      "Erfolgt unmittelbar, bevor die Kreatur deine Reichweite verlässt",
+      "Kein Auslöser bei Rückzug-Aktion"
+    ],
+    "mechanik": [
+      { "betrifft": "Kosten", "effekt": "Reaktion" },
+      {
+        "betrifft": "Auslöser",
+        "effekt": "Ziel verlässt Reichweite",
+        "bedingung": "Ziel ist sichtbar"
+      }
+    ]
+  },
+  "srd521:rule/concentration": {
+    "aliase": ["Konzentrationswurf", "Konzentration halten"],
+    "tags": ["zauber", "rettungswurf", "kampf"],
+    "kurzfassung": [
+      "Nur ein Konzentrationseffekt gleichzeitig – ein neuer beendet den alten",
+      "Bei Schaden: Konstitutionsrettungswurf, SG 10 oder halber Schaden (abgerundet), höherer Wert, maximal SG 30",
+      "Endet, wenn du kampfunfähig wirst oder stirbst",
+      "Kann jederzeit ohne Aktion beendet werden"
+    ],
+    "mechanik": [
+      {
+        "betrifft": "Rettungswurf",
+        "effekt": "Konstitution",
+        "bedingung": "bei jedem erlittenen Schaden"
+      },
+      { "betrifft": "SG", "effekt": "max(10, ½ Schaden), höchstens 30" }
+    ],
+    "beispiele": [
+      "Der Magier erleidet 26 Schaden: SG 13. Bei Misserfolg endet sein Zauber."
+    ]
+  },
+  "srd521:rule/cover": {
+    "aliase": [
+      "Teildeckung",
+      "halbe Deckung",
+      "Dreivierteldeckung",
+      "vollständige Deckung",
+      "volle Deckung"
+    ],
+    "tags": ["kampf", "rk", "fernkampf"],
+    "kurzfassung": [
+      "Teildeckung: +2 auf RK und Geschicklichkeitsrettungswürfe",
+      "Dreivierteldeckung: +5 auf RK und Geschicklichkeitsrettungswürfe",
+      "Vollständige Deckung: Ziel kann nicht direkt anvisiert werden",
+      "Mehrere Deckungen: nur die mit dem höchsten Schutz zählt"
+    ],
+    "mechanik": [
+      {
+        "betrifft": "RK & GES-Rettungswürfe",
+        "effekt": "+2",
+        "bedingung": "Teildeckung"
+      },
+      {
+        "betrifft": "RK & GES-Rettungswürfe",
+        "effekt": "+5",
+        "bedingung": "Dreivierteldeckung"
+      },
+      {
+        "betrifft": "Anvisieren",
+        "effekt": "unmöglich",
+        "bedingung": "vollständige Deckung"
+      }
+    ],
+    "beispiele": [
+      "Ein Goblin hinter einer niedrigen Mauer hat Teildeckung: RK 15 wird zu 17."
+    ]
+  },
+  "srd521:rule/death-saving-throw": {
+    "aliase": [
+      "Todesrettungswürfe",
+      "Todeswurf",
+      "0 Trefferpunkte",
+      "Stabilisieren",
+      "Death Save"
+    ],
+    "tags": ["tod", "trefferpunkte", "rettungswurf"],
+    "kurzfassung": [
+      "Zu Beginn jedes Zugs mit 0 TP: 1W20, ab 10 Erfolg, sonst Misserfolg (kein Attributsmodifikator)",
+      "3 Erfolge: stabil · 3 Misserfolge: tot (müssen nicht aufeinanderfolgen)",
+      "Natürliche 1: zwei Misserfolge · natürliche 20: 1 TP zurück",
+      "Schaden bei 0 TP: ein Misserfolg (kritischer Treffer: zwei); Schaden ≥ TP-Maximum: sofort tot",
+      "Stabilisieren: Helfen-Aktion + SG-10-Weisheitswurf (Heilkunde); stabil ohne Heilung: nach 1W4 Stunden 1 TP"
+    ],
+    "mechanik": [
+      { "betrifft": "Erfolg", "effekt": "W20 ≥ 10" },
+      { "betrifft": "W20 = 1", "effekt": "2 Misserfolge" },
+      { "betrifft": "W20 = 20", "effekt": "1 TP zurück" },
+      { "betrifft": "Schaden bei 0 TP", "effekt": "1 Misserfolg (krit.: 2)" }
+    ]
+  },
+  "srd521:rule/grappling": {
+    "aliase": ["Packen", "Ringen", "Grapple", "Befreien"],
+    "tags": ["kampf", "waffenloser-angriff"],
+    "kurzfassung": [
+      "Packen per waffenlosem Angriff: Ziel macht STÄ- oder GES-Rettungswurf (seine Wahl) gegen SG 8 + STÄ-Mod + Übungsbonus",
+      "Nur gegen Ziele höchstens eine Größenkategorie größer, eine Hand muss frei sein",
+      "Ziel erhält den Zustand Gepackt; pro Hand (oder Körperteil) nur eine gepackte Kreatur",
+      "Befreien: Aktion, Stärkewurf (Athletik) oder Geschicklichkeitswurf (Akrobatik) gegen denselben SG",
+      "Endet auch, wenn der Packende kampfunfähig ist oder die Distanz die Reichweite des Griffs übersteigt"
+    ]
+  },
+  "srd521:rule/jumping": {
+    "aliase": ["Sprung"],
+    "tags": ["bewegung"],
+    "kurzfassung": [
+      "Weitsprung: bis zu ⅓ des Stärkewerts in Metern (mit 3 m Anlauf), aus dem Stand halb so weit",
+      "Hochsprung: ⅓ von (Stärkemodifikator + 3) in Metern (mit 3 m Anlauf), aus dem Stand halb so hoch",
+      "Jeder gesprungene Meter kostet einen Meter Bewegungsrate"
+    ]
+  },
+  "srd521:rule/long-jump": {
+    "aliase": ["Weite springen"],
+    "tags": ["bewegung"],
+    "kurzfassung": [
+      "Bis zu ⅓ deines Stärkewerts in Metern mit mindestens 3 m Anlauf, aus dem Stand halb so weit",
+      "Jeder gesprungene Meter kostet einen Meter Bewegungsrate",
+      "Landung in schwierigem Gelände: SG-10-Geschicklichkeitswurf (Akrobatik), sonst Liegend",
+      "Niedriges Hindernis (≤ ¼ der Sprungweite): SL kann SG-10-Stärkewurf (Athletik) verlangen"
+    ]
+  },
+  "srd521:rule/high-jump": {
+    "tags": ["bewegung"],
+    "kurzfassung": [
+      "Sprunghöhe in Metern: ⅓ von (Stärkemodifikator + 3) mit mindestens 3 m Anlauf, aus dem Stand halb so hoch",
+      "Jeder gesprungene Meter kostet einen Meter Bewegungsrate",
+      "Greifhöhe: Sprunghöhe + das 1,5-Fache deiner Körpergröße"
+    ]
+  },
+  "srd521:hazard/falling": {
+    "aliase": ["Fallschaden", "Fallen"],
+    "tags": ["gefahr", "schaden"],
+    "kurzfassung": [
+      "1W6 Wuchtschaden pro 3 m Sturz, höchstens 20W6",
+      "Danach Liegend, sofern der Schaden nicht vermieden wurde",
+      "Sturz ins Wasser: Reaktion + SG-15-Wurf (GES/Akrobatik oder STÄ/Athletik) halbiert den Schaden"
+    ],
+    "mechanik": [
+      { "betrifft": "Schaden", "effekt": "1W6 je 3 m, max. 20W6" },
+      { "betrifft": "Zustand", "effekt": "Liegend" }
+    ]
+  },
+  "srd521:rule/short-rest": {
+    "aliase": ["Rast", "Verschnaufpause"],
+    "tags": ["rast", "heilung"],
+    "kurzfassung": [
+      "1 Stunde leichte Aktivität; mindestens 1 TP nötig",
+      "Trefferpunktewürfel einzeln verbrauchen: Wurf + KON-Modifikator (mindestens 1) TP zurück",
+      "Merkmale mit Aufladung durch kurze Rast werden aufgeladen",
+      "Unterbrochen durch: Initiative, Zauber (außer Zaubertrick) oder Schaden – dann kein Vorzug"
+    ]
+  },
+  "srd521:rule/long-rest": {
+    "aliase": ["Rast", "Nachtruhe", "Schlafen"],
+    "tags": ["rast", "heilung"]
+  },
+  "srd521:rule/difficult-terrain": {
+    "aliase": ["Gelände"],
+    "tags": ["bewegung"],
+    "kurzfassung": [
+      "Jeder Meter Bewegung kostet einen zusätzlichen Meter (nicht kumulativ)",
+      "Z. B. Dickicht, Eis, Schutt, tiefer Schnee, Gefälle ab 20°, knöchel- bis hüfthohe Flüssigkeit",
+      "Auch: Kreaturen, die nicht winzig und nicht verbündet sind; Möbel; enge Öffnungen"
+    ]
+  },
+  "srd521:rule/heavily-obscured": {
+    "aliase": ["komplett verdeckt", "Nebel", "Finsternis"],
+    "tags": ["sicht", "erkundung"]
+  },
+  "srd521:rule/lightly-obscured": {
+    "aliase": ["leicht verdeckt", "Zwielicht"],
+    "tags": ["sicht", "erkundung"]
+  },
+  "srd521:rule/darkness": {
+    "aliase": ["dunkel", "kein Licht"],
+    "tags": ["sicht", "licht"]
+  }
+}
