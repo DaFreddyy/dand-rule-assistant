@@ -42,9 +42,6 @@ const VOLLTEXT_KATEGORIEN = new Set<string>([
   "aktion",
   "mechanik",
   "waffenmeisterschaft",
-  "klasse",
-  "herkunft",
-  "talent",
   "sonstiges",
 ]);
 /** Charakteroptionen werden am Tisch seltener gesucht als Regeln und Gegenstände – leicht zurückstufen. */
@@ -53,6 +50,8 @@ const KATEGORIE_GEWICHT: Record<string, number> = {
   herkunft: 0.8,
   talent: 0.8,
 };
+/** Zauberlisten und Klassen-Übersichten wiederholen nur Namen anderer Karten – Werte nicht indizieren. */
+const SAMMELKARTE = /^srd521:(class|spell-list)\//;
 const KOPF_FELDER = ["titel", "aliase", "fremdtitel", "tags", "titelTeile"];
 const TEXT_FELDER = ["kurzfassung", "details"];
 
@@ -147,7 +146,9 @@ export class RegelSuche {
           // Werteblöcke von Kreaturen (Zahlenkolonnen) würden jede Suche verwässern
           details: VOLLTEXT_KATEGORIEN.has(r.kategorie)
             ? (r.details ?? "")
-            : (r.mechanik ?? []).map((m) => m.effekt).join(" "),
+            : SAMMELKARTE.test(r.id)
+              ? ""
+              : (r.mechanik ?? []).map((m) => m.effekt).join(" "),
           titelTeile: titelSuffixe(r.titel).join(" "),
           kategorie: r.kategorie,
           unterkategorie: r.unterkategorie,

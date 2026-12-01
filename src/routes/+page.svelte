@@ -210,6 +210,7 @@
         : setTimeout(fn, 300);
     leerlauf(() => {
       werke[sprache].suche.vorbereiten();
+      document.documentElement.dataset.suchindex = "bereit"; // für Tests und Messungen
       leerlauf(() => werke[andereSprache].suche.vorbereiten());
     });
     if (!istTauri()) return () => window.removeEventListener("focus", beiFokus);
